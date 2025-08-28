@@ -1,0 +1,102 @@
+﻿<Page x:Class="Kiosk_Application.Pages.ExploreNearBy"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Kiosk_Application.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="ExploreNearBy">
+
+    <Grid Background="#f1f3f5">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="10">
+
+            <!-- Section: Nearby Places to Visit -->
+            <Border Background="#FFF8E1" CornerRadius="8" Padding="10" Margin="0,0,0,10">
+                <StackPanel Orientation="Horizontal">
+                    <Rectangle Fill="#FFC107" Width="4" RadiusX="2" RadiusY="2" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                    <TextBlock Text="Nearby Places to visit" FontSize="18" FontWeight="Bold" Foreground="#FFC107"/>
+                </StackPanel>
+            </Border>
+
+            <WrapPanel ItemWidth="200" ItemHeight="180" Margin="0,0,0,20">
+                <!-- Card 1 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel>
+                        <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Sinhagarh.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True" 
+                               Margin="0,0,0,5" 
+                               />
+                        <TextBlock Text="Sinhgad Fort" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Card 2 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel>
+                        <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Sinhagarh.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
+                               />
+                        <TextBlock Text="Pawana Lake" FontWeight="SemiBold"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Card 3 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel>
+                        <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Sinhagarh.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
+                              />
+                        <TextBlock Text="Karla Budha Caves" FontWeight="SemiBold"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Card 4 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel>
+                        <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Sinhagarh.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
+                               />
+                        <TextBlock Text="Shree Dagadusheth Ganesh M..." FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                    </StackPanel>
+                </Border>
+            </WrapPanel>
+
+            <!-- Section: Nearby Banks -->
+            <Border Background="#FFF8E1" CornerRadius="8" Padding="10" Margin="0,0,0,10">
+                <StackPanel Orientation="Horizontal">
+                    <Rectangle Fill="#FFC107" Width="4" RadiusX="2" RadiusY="2" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                    <TextBlock Text="Nearby Banks" FontSize="18" FontWeight="Bold" Foreground="#FFC107"/>
+                </StackPanel>
+            </Border>
+
+            <WrapPanel ItemWidth="200" ItemHeight="180">
+                <!-- Bank 1 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel>
+                        <Image Source="IC:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Bank.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
+                               />
+                        <TextBlock Text="ICICI Bank" FontWeight="SemiBold"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Bank 2 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel>
+                        <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Bank.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
+                               />
+                        <TextBlock Text="HDFC Bank" FontWeight="SemiBold"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Bank 3 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel>
+                        <Image Source="IC:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Bank.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
+                              />
+                        <TextBlock Text="Indian Bank ATM" FontWeight="SemiBold"/>
+                    </StackPanel>
+                </Border>
+            </WrapPanel>
+
+        </StackPanel>
+    </ScrollViewer>
+    </Grid>
+</Page>

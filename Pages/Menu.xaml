@@ -1,0 +1,70 @@
+<Window x:Class="Kiosk_Application.Menu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:Kiosk_Application"
+        Title="Station HQ Dehu Road"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized" ResizeMode="NoResize"
+        Height="700" Width="800">
+        <Window.Background>
+            <ImageBrush ImageSource="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\background.avif" Stretch="UniformToFill"   ></ImageBrush>
+        </Window.Background>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/> <!-- Logo and Title -->
+            <RowDefinition Height="*"/>    <!-- Center Image -->
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0" Grid.Column="0" Margin="5,0,0,0" HorizontalAlignment="Left">
+            <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\logo.jpg"
+                   Width="100"
+                   Height="100"
+                   Margin="0,0,0,50"/>
+                   </StackPanel>
+        <!-- Header: Logo and Company Name -->
+        <StackPanel Grid.Row="0" Margin="0,20,0,10" VerticalAlignment="Top" HorizontalAlignment="Center">          
+           
+            <TextBlock Text="{DynamicResource HelloText}" 
+                       FontSize="14"
+                       Foreground="Gray"
+                       Margin="10,0,0,10"/>
+            <TextBlock Text="{DynamicResource StationHQ}" 
+                       FontSize="24" 
+                       FontWeight="Bold"
+                       Foreground="#333"
+                       Margin="10,0,0,20"/>
+                      <ContentControl x:Name="UserControlHost"/>            
+        </StackPanel>
+
+        <!-- Center Image -->
+        <Grid Grid.Row="0" HorizontalAlignment="Center" Margin="0,100,0,20">
+           
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+           <StackPanel Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="20" >
+                <!--<local:RedRoundedButton x:Name="UserControlAboutus" Text="{DynamicResource AboutUsButton}" Margin="3" Padding="6" Icon="M135 381 c-98 -45 -140 -152 -96 -246 70 -151 272 -151 342 0 45 96 -1 207 -103 250 -49 20 -94 19 -143 -4z m138 -25 c103 -43 128 -177 48 -257 -112 -113 -296 -12 -267 146 18 94 128 150 219 111z M200 295 c0 -8 5 -15 10 -15 6 0 10 7 10 15 0 8 -4 15 -10 15 -5 0 -10 -7 -10 -15z M160 229 c0 -6 9 -13 20 -16 13 -4 20 -14 20 -30 0 -16 -7 -27 -20 -30 -37 -10 -20 -23 30 -23 50 0 67 13 30 23 -16 4 -20 14 -20 46 0 39 -2 41 -30 41 -16 0 -30 -5 -30 -11z"/>-->               
+                <ContentControl x:Name="UserControlAboutus" />
+                <ContentControl x:Name="UserControlInitiatives"/>
+                <ContentControl x:Name="UserControlEcoProjects"/>
+                <ContentControl x:Name="UserControlExploreNearBy"/>
+                <ContentControl x:Name="UserControlEvents"/>
+            </StackPanel>
+
+            <StackPanel Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="20">
+                <Button Width="60" Height="20">
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">                        
+                        <TextBlock Text="Home" Margin="8,0,0,0" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+                <ContentControl x:Name="UserControlAccommodation"/>
+                <ContentControl x:Name="UserControlCommunityEngagement"/>
+                <ContentControl x:Name="UserControlStationOverview"/>
+                <ContentControl x:Name="UserControlPhotoGallery"/>  
+                <ContentControl x:Name="UserControlAdministrator"/>          
+            </StackPanel>
+           
+        </Grid>
+    </Grid>
+</Window>
