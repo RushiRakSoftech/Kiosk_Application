@@ -1,0 +1,73 @@
+<Window x:Class="Kiosk_Application.UserManagementPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:local="clr-namespace:Kiosk_Application"
+      Title="User Management" WindowState="Maximized" ResizeMode="NoResize">
+<Window.Resources>
+    <Style x:Key="MenuButtonStyle" TargetType="Button">
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="Height" Value="40"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="BorderBrush" Value="Transparent"/>
+        <Setter Property="HorizontalContentAlignment" Value="Left"/>
+        <Setter Property="Padding" Value="20,0,0,0"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Border Background="{TemplateBinding Background}" 
+                            CornerRadius="5">
+                        <ContentPresenter VerticalAlignment="Center"/>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="#3E4E63"/>
+                        </Trigger>
+                        <Trigger Property="IsPressed" Value="True">
+                            <Setter Property="Background" Value="#1A2533"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</Window.Resources>
+    <Grid Background="#F9FAFB">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/> <!-- Sidebar -->
+            <ColumnDefinition Width="*"/>   <!-- Content -->
+        </Grid.ColumnDefinitions>
+
+        <!-- Sidebar Menu -->
+        <StackPanel Background="#2D3E50" Width="200">
+            <TextBlock Text="User Management"
+                       FontSize="16" FontWeight="Bold" 
+                       Foreground="White" Margin="10"
+                       TextAlignment="Center"/>
+
+            <!-- Menu Buttons -->
+            <!--<local:NavButton Navlink="/Controles/LoginControl.xaml" Text="  Administrator" Margin="3" Padding="6" Icon=""/>-->
+            <Button Content="Create User" 
+                    Style="{StaticResource MenuButtonStyle}" 
+                    Click="CreateUser_Click"/>
+            <Button Content="Manage Users" 
+                    Style="{StaticResource MenuButtonStyle}" 
+                    Click="ManageUsers_Click"/>
+            <Button Content="Roles" 
+                    Style="{StaticResource MenuButtonStyle}" 
+                    Click="Roles_Click"/>           
+            <Button Content="Manage Permissions" 
+                    Style="{StaticResource MenuButtonStyle}" 
+                    Click="Permissions_Click"/>
+            <Button Content="GuestHouse Entry" 
+                    Style="{StaticResource MenuButtonStyle}" 
+                    Click="GuestHouse_Click"/>
+        </StackPanel>
+
+        <!-- Content Frame -->
+        <Frame x:Name="ContentFrame" Grid.Column="1" 
+               NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>

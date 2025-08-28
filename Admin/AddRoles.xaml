@@ -1,0 +1,33 @@
+<Window x:Class="Kiosk_Application.AddRoles"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Add Roles" Height="220" Width="350" WindowStartupLocation="CenterScreen" WindowStyle="None">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Permission Name -->
+        <StackPanel Margin="0,0,0,10">
+            <TextBlock Text="Role Name" FontWeight="Bold"/>
+            <TextBox x:Name="txtRoleName" Width="250"/>
+        </StackPanel>
+
+        <!-- Description -->
+        <StackPanel Grid.Row="1" Margin="0,0,0,10">
+            <TextBlock Text="Description" FontWeight="Bold"/>
+            <TextBox x:Name="txtDescription" Width="250"/>
+        </StackPanel>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Save" Width="80" Margin="0,0,10,0" Background="#4CAF50" Foreground="White"
+                    Click="Save_Click"/>
+            <Button Content="Cancel" Width="80" Background="#C8102E" Foreground="White"
+                    Click="Cancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
