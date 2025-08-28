@@ -1,0 +1,53 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <sys:String x:Key="HelloText" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        आपका स्वागत है!
+    </sys:String>
+    <sys:String x:Key="StationHQ" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन मुख्यालय देहू रोड
+    </sys:String>
+    <sys:String x:Key="LanguageLabel" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        भाषा चुनें:
+    </sys:String>
+    <sys:String x:Key="ExploreButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       स्टेशन का अन्वेषण
+    </sys:String>
+    <sys:String x:Key="HomeButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        घर
+    </sys:String>
+    <sys:String x:Key="AboutUsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        हमारे बारे में
+    </sys:String>
+    <sys:String x:Key="InitiativesButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       पहल
+    </sys:String>
+    <sys:String x:Key="EcoProjectsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       इको प्रोजेक्ट्स
+    </sys:String>
+    <sys:String x:Key="ExploreNearByButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       आस-पास अन्वेषण करें
+    </sys:String>
+    <sys:String x:Key="EventsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+      घटनाएँ
+    </sys:String>
+    <sys:String x:Key="AccommodationButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        आवास
+    </sys:String>
+    <sys:String x:Key="CommunityEngagementButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       सामुदायिक सहभागिता
+    </sys:String>
+    <sys:String x:Key="StationOverviewButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन अवलोकन
+    </sys:String>
+    <sys:String x:Key="PhotoGalleryButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       फोटो गैलरी
+    </sys:String>
+    <sys:String x:Key="AdministratorButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        प्रशासक
+    </sys:String>
+     <sys:String x:Key="ExitButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ऐप बंद करें
+    </sys:String>
+
+</ResourceDictionary>

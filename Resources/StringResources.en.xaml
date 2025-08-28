@@ -1,1 +1,53 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
 
+    <sys:String x:Key="HelloText" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Welcome to
+    </sys:String>
+    <sys:String x:Key="StationHQ" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        STATION HQ DEHU ROAD
+    </sys:String>
+    <sys:String x:Key="LanguageLabel" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Select Language:
+    </sys:String>
+    <sys:String x:Key="ExploreButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Explore Station
+    </sys:String>
+     <sys:String x:Key="HomeButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Home
+    </sys:String>
+    <sys:String x:Key="AboutUsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        About Us
+    </sys:String>
+    <sys:String x:Key="InitiativesButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       Initiatives
+    </sys:String>
+    <sys:String x:Key="EcoProjectsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        EcoProjects
+    </sys:String>
+    <sys:String x:Key="ExploreNearByButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       Explore NearBy
+    </sys:String>
+    <sys:String x:Key="EventsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       Events
+    </sys:String>
+    <sys:String x:Key="AccommodationButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Accommodation
+    </sys:String>
+    <sys:String x:Key="CommunityEngagementButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       Community Engagement
+    </sys:String>
+    <sys:String x:Key="StationOverviewButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Station Overview
+    </sys:String>
+    <sys:String x:Key="PhotoGalleryButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       Photo Gallery
+    </sys:String>
+    <sys:String x:Key="AdministratorButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Administrator
+    </sys:String>
+    <sys:String x:Key="ExitButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Exit
+    </sys:String>
+
+</ResourceDictionary>
