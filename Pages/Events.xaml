@@ -44,7 +44,8 @@
             </Setter>
         </Style>
     </Page.Resources>
-     <Grid Margin="20">
+    <ScrollViewer VerticalScrollBarVisibility="Hidden" PanningMode="VerticalOnly">     
+        <Grid Margin="20">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
@@ -95,4 +96,5 @@
             </WrapPanel>
         </ScrollViewer>
     </Grid>
+    </ScrollViewer>
 </Page>

@@ -3,11 +3,10 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:local="clr-namespace:Kiosk_Application"
         Title="Station HQ Dehu Road"
-        WindowStartupLocation="CenterScreen"
-        WindowState="Maximized" ResizeMode="NoResize"
+        WindowState="Maximized" ResizeMode="NoResize" WindowStyle="None" ShowInTaskbar="True" WindowStartupLocation="CenterScreen"
         Height="700" Width="800">
         <Window.Background>
-            <ImageBrush ImageSource="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\background.avif" Stretch="UniformToFill"   ></ImageBrush>
+            <ImageBrush x:Name="bgBrush" Stretch="UniformToFill"   ></ImageBrush>
         </Window.Background>
     <Grid>
         <Grid.RowDefinitions>
@@ -15,10 +14,20 @@
             <RowDefinition Height="*"/>    <!-- Center Image -->
         </Grid.RowDefinitions>
         <StackPanel Grid.Row="0" Grid.Column="0" Margin="5,0,0,0" HorizontalAlignment="Left">
-            <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\logo.jpg"
-                   Width="100"
-                   Height="100"
-                   Margin="0,0,0,50"/>
+            <Image x:Name="Logo" Width="100" Height="100" Margin="0,0,0,50"/>
+             <Button Content="{DynamicResource HomeButton}" Width="90" Height="50" Margin="100,0,0,10" Background="#D70E13" Foreground="White" FontWeight="Bold" BorderBrush="Transparent" Click="HomeButton_Click">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                CornerRadius="30"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                            VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>        
                    </StackPanel>
         <!-- Header: Logo and Company Name -->
         <StackPanel Grid.Row="0" Margin="0,20,0,10" VerticalAlignment="Top" HorizontalAlignment="Center">          
@@ -32,7 +41,7 @@
                        FontWeight="Bold"
                        Foreground="#333"
                        Margin="10,0,0,20"/>
-                      <ContentControl x:Name="UserControlHost"/>            
+                      <ContentControl x:Name="UserControlHost"/>
         </StackPanel>
 
         <!-- Center Image -->
@@ -53,11 +62,7 @@
             </StackPanel>
 
             <StackPanel Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="20">
-                <Button Width="60" Height="20">
-                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">                        
-                        <TextBlock Text="Home" Margin="8,0,0,0" VerticalAlignment="Center"/>
-                    </StackPanel>
-                </Button>
+                
                 <ContentControl x:Name="UserControlAccommodation"/>
                 <ContentControl x:Name="UserControlCommunityEngagement"/>
                 <ContentControl x:Name="UserControlStationOverview"/>

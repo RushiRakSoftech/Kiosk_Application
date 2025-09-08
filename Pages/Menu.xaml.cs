@@ -16,18 +16,29 @@ using System.Windows.Shapes;
 namespace Kiosk_Application
 {
     public partial class Menu : Window
-    {        
+    {
         public Menu()
         {
             InitializeComponent();
-                        
+
+            string exePath = AppDomain.CurrentDomain.BaseDirectory;
+            string imagePath = System.IO.Path.Combine(exePath, "images", "Logo.png");
+            string imagebackground =System.IO.Path.Combine(exePath, "images", "background.avif");
+
+            if (System.IO.File.Exists(imagePath))
+            {
+                Logo.Source = new BitmapImage(new Uri(imagePath, UriKind.Absolute));
+                Uri uri = new Uri(imagebackground, UriKind.Absolute);     
+                bgBrush.ImageSource = new BitmapImage(uri);
+            }
+
             RedRoundedButton aboutus = new RedRoundedButton();
             aboutus.Text = FindResource("AboutUsButton").ToString();
             aboutus.Index = 1;
             aboutus.MenuButtonClicked += NavButton_ButtonClicked;
             aboutus.Icon = Geometry.Parse("M135 381 c-98 -45 -140 -152 -96 -246 70 -151 272 -151 342 0 45 96 -1 207 -103 250 -49 20 -94 19 -143 -4z m138 -25 c103 -43 128 -177 48 -257 -112 -113 -296 -12 -267 146 18 94 128 150 219 111z M200 295 c0 -8 5 -15 10 -15 6 0 10 7 10 15 0 8 -4 15 -10 15 -5 0 -10 -7 -10 -15z M160 229 c0 -6 9 -13 20 -16 13 -4 20 -14 20 -30 0 -16 -7 -27 -20 -30 -37 -10 -20 -23 30 -23 50 0 67 13 30 23 -16 4 -20 14 -20 46 0 39 -2 41 -30 41 -16 0 -30 -5 -30 -11z");
             UserControlAboutus.Content = aboutus;
-            
+
 
             RedRoundedButton stationOverview = new RedRoundedButton();
             stationOverview.Text = FindResource("StationOverviewButton").ToString();
@@ -72,7 +83,7 @@ namespace Kiosk_Application
             UserControlExploreNearBy.Content = exploreNearBy;
 
             RedRoundedButton photoGallery = new RedRoundedButton();
-            photoGallery.Text =FindResource("PhotoGalleryButton").ToString();
+            photoGallery.Text = FindResource("PhotoGalleryButton").ToString();
             photoGallery.Index = 8;
             photoGallery.MenuButtonClicked += NavButton_ButtonClicked;
             photoGallery.Icon = Geometry.Parse("M122 358 c-7 -7 -12 -17 -12 -22 0 -6 -14 -19 -30 -28 -30 -17 -30 -17 -30 -111 0 -127 1 -129 151 -125 104 3 115 5 123 24 5 11 22 28 38 37 28 16 28 17 28 110 0 126 -2 127 -146 127 -72 0 -114 -4 -122 -12z m238 -85 c0 -66 0 -66 -21 -47 -17 15 -23 16 -41 5 -18 -11 -25 -9 -60 26 l-39 38 -30 -32 c-16 -18 -31 -33 -34 -33 -8 0 -6 96 2 103 3 4 55 7 115 7 l108 0 0 -67z m-250 -52 c0 -91 13 -101 123 -101 50 0 76 -4 72 -10 -4 -6 -53 -10 -116 -10 l-109 0 0 88 c0 49 3 92 7 95 17 18 23 2 23 -62z m150 -26 c0 -7 -9 -20 -19 -29 -22 -20 -102 -19 -108 1 -2 6 13 30 33 53 l37 41 29 -27 c15 -15 28 -33 28 -39z m95 -26 c0 -9 -15 -15 -42 -17 -49 -4 -52 2 -21 35 19 21 24 22 42 9 12 -7 21 -20 21 -27z");
@@ -97,11 +108,18 @@ namespace Kiosk_Application
         }
 
         private void NavButton_ButtonClicked(object sender, MenuButtonClickedEventArgs e)
-        {            
+        {
             MainWindow main = new MainWindow(e.Index);
             main.Show();
             this.Close();
-         }     
+        } 
+
+         private void HomeButton_Click(object sender, RoutedEventArgs e)
+        {            
+            WelcomeWindow mainWin = new WelcomeWindow();
+            mainWin.Show();
+            this.Close();
+        }    
        
     }
 }

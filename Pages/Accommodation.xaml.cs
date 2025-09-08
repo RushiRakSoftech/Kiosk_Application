@@ -1,19 +1,9 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
-using System.Windows.Shapes;
 using Kiosk_Application.Data;
-using Kiosk_Application.Model;
 
 namespace Kiosk_Application.Pages
 {
@@ -21,15 +11,24 @@ namespace Kiosk_Application.Pages
     /// Interaction logic for Accommodation.xaml
     /// </summary>
     public partial class Accommodation : Page
-    {         
+    {
         public Accommodation()
         {
-            InitializeComponent();            
+            InitializeComponent(); 
+            string exePath = AppDomain.CurrentDomain.BaseDirectory;
+            string TempimagePath = System.IO.Path.Combine(exePath, "images", "TempGuestHouse.png");
+            string PermimagePath = System.IO.Path.Combine(exePath, "images", "PermGuestHouse.png");
+
+            if (System.IO.File.Exists(TempimagePath))
+            {
+                TempImage.Source = new BitmapImage(new Uri(TempimagePath, UriKind.RelativeOrAbsolute));
+                PermImage.Source = new BitmapImage(new Uri(PermimagePath, UriKind.RelativeOrAbsolute));
+            }           
         }
 
         private void LoadGuestHouses()
         {
-            var houses = DatabaseHelper.GetGuestHouses();
+            var houses = DatabaseHelper.GetAllGuestHouses();
         }
 
         private void TempGuestHouse_Click(object sender, RoutedEventArgs e)
@@ -37,9 +36,17 @@ namespace Kiosk_Application.Pages
             if (sender is Button button && button.Tag is string guestHouseName)
             {
                 // Navigate to details page and pass Guest House name
-                var houses = DatabaseHelper.GetGuestHouses();
-                var firstHouse = houses[0];
-                NavigationService.Navigate(new AccommodationDetails(firstHouse));
+                var houses = DatabaseHelper.GetGuestHouses("Temporary");
+                if (houses.Count > 0)
+                {
+                    var firstHouse = houses[0];
+                    NavigationService.Navigate(new AccommodationDetails(firstHouse));
+                }
+                else
+                {
+                    MessageBox.Show("Please enter a Guesthouse details.", "Validation", MessageBoxButton.OK, MessageBoxImage.Warning);
+                }
+                
             }
         }
 
@@ -48,9 +55,16 @@ namespace Kiosk_Application.Pages
             if (sender is Button button && button.Tag is string guestHouseName)
             {
                 // Navigate to details page and pass Guest House name
-                  var houses = DatabaseHelper.GetGuestHouses();
-                var firstHouse = houses[0];
-                NavigationService.Navigate(new PermanantAccommodationPage());
+                var houses = DatabaseHelper.GetGuestHouses("Permanent");
+                if (houses.Count > 0)
+                {
+                    var firstHouse = houses[0];
+                    NavigationService.Navigate(new PermanantAccommodationPage(firstHouse));
+                 }
+                else
+                {
+                    MessageBox.Show("Please enter a Guesthouse details.", "Validation", MessageBoxButton.OK, MessageBoxImage.Warning);
+                }
             }
         }
     }

@@ -37,7 +37,7 @@
                 <Border BorderBrush="Red" BorderThickness="2" CornerRadius="8" Margin="5" Background="White">
                     <Button Click="TempGuestHouse_Click" Tag="GuestHouse3" Background="Transparent" BorderThickness="0">
                         <StackPanel>
-                            <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Room.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True" />
+                            <Image x:Name="TempImage" Height="120" Stretch="UniformToFill" ClipToBounds="True" />
                             <TextBlock Text="Temporary Accommodation" HorizontalAlignment="Center" Margin="5" />
                         </StackPanel>
                     </Button>
@@ -47,7 +47,7 @@
                  <Border BorderBrush="Red" BorderThickness="2" CornerRadius="8" Margin="5" Background="White">
                     <Button Click="PermGuestHouse_Click" Tag="GuestHouse3" Background="Transparent" BorderThickness="0">
                         <StackPanel>
-                            <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Room.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True" />
+                            <Image x:Name="PermImage" Height="120" Stretch="UniformToFill" ClipToBounds="True" />
                             <TextBlock Text="Permanent Accommodation" HorizontalAlignment="Center" Margin="5" />
                         </StackPanel>
                     </Button>

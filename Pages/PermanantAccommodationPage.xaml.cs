@@ -1,28 +1,34 @@
+using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
+using System.Windows.Navigation;
+using Kiosk_Application.Data;
+using Kiosk_Application.Model;
 
 namespace Kiosk_Application.Pages
 {
     public partial class PermanantAccommodationPage : Page
     {
-        public PermanantAccommodationPage()
+        private GuestHouse _guestHouse;
+        List<GuestHouse> houses;
+        public PermanantAccommodationPage(GuestHouse guestHouse)
         {
             InitializeComponent();
+            _guestHouse = guestHouse;
             LoadAccommodationTypes();
         }
 
         private void LoadAccommodationTypes()
-        {
-            // Example data (in real case, load from DB)
-            var types = new List<string> { "Type 1", "Type 2", "Type 3", "Type 4" };
-
-            foreach (var type in types)
+        {            
+            houses = DatabaseHelper.GetGuestHouses(_guestHouse.GuestType);
+            foreach (var type in houses)
             {
                 Border border = new Border
                 {
-                    BorderBrush = Brushes.Red,
+                    BorderBrush = type.Status == "Vacant" ? Brushes.Green : type.Status == "Selected" ? Brushes.DarkRed : Brushes.LightGray,
                     BorderThickness = new Thickness(1.5),
                     CornerRadius = new CornerRadius(10),
                     Background = new SolidColorBrush(Color.FromRgb(255, 240, 240)),
@@ -39,7 +45,7 @@ namespace Kiosk_Application.Pages
                         {
                             new TextBlock
                             {
-                                Text = type,
+                                Text = type.Name,
                                 FontSize = 18,
                                 FontWeight = FontWeights.Bold,
                                 Foreground = Brushes.Red,
@@ -47,7 +53,14 @@ namespace Kiosk_Application.Pages
                             },
                             new TextBlock
                             {
-                                Text = "Quarter",
+                                Text = "Quarter :"+type.Type,
+                                FontSize = 14,
+                                Foreground = Brushes.Black,
+                                HorizontalAlignment = HorizontalAlignment.Center
+                            },
+                            new TextBlock
+                            {
+                                Text = "Status :"+type.Status,
                                 FontSize = 14,
                                 Foreground = Brushes.Black,
                                 HorizontalAlignment = HorizontalAlignment.Center
@@ -56,7 +69,7 @@ namespace Kiosk_Application.Pages
                     },
                     Background = Brushes.Transparent,
                     BorderThickness = new Thickness(0),
-                    Tag = type
+                    Tag = type.Id
                 };
 
                 button.Click += Type_Click;
@@ -71,9 +84,19 @@ namespace Kiosk_Application.Pages
             if (sender is Button btn)
             {
                 string selectedType = btn.Tag.ToString();
-                MessageBox.Show($"You selected: {selectedType}", "Accommodation Type");
-                // TODO: Navigate to next page with details
+                //MessageBox.Show($"You selected: {selectedType}", "Accommodation Type");
+                var house = houses.FirstOrDefault(h => h.Id == Convert.ToInt16(btn.Tag.ToString())); 
+                NavigationService.Navigate(new GuestHouseDetailsPage(house));                
             }
         }
+
+         private void BackButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (NavigationService != null && NavigationService.CanGoBack)
+            {
+                NavigationService.GoBack();
+            }
+        }
+
     }
 }

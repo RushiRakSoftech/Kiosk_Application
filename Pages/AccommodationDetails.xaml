@@ -7,8 +7,8 @@
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Title="Accommodation">
-
- <Grid Background="White" Margin="20">
+    <ScrollViewer VerticalScrollBarVisibility="Hidden" PanningMode="VerticalOnly">
+         <Grid Background="White" Margin="20">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
@@ -16,7 +16,7 @@
         </Grid.RowDefinitions>
 
         <!-- Title -->
-        <TextBlock Text="Accommodation"
+        <TextBlock Text="Temporary Accommodation"
                    FontSize="28"
                    FontWeight="Bold"
                    Foreground="#F5A623"
@@ -67,13 +67,12 @@
                 <TextBlock Text="Selected" VerticalAlignment="Center" Margin="5,0"/>
             </StackPanel>
         </StackPanel>
+                       
+        <!-- Guest House Card Example -->
+        <ScrollViewer Grid.Row="2" Margin="10" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <WrapPanel Grid.Row="2" x:Name="GuestHouseContainer" Orientation="Horizontal" Margin="10" ItemHeight="200" ItemWidth="260" HorizontalAlignment="Left"  />
+        </ScrollViewer>
 
-        <!-- Accommodation Grid 
-        <UniformGrid Grid.Row="2" Rows="2" Columns="4" Margin="10">-->
-            <!-- Guest House Card Example 
-           <ScrollViewer>-->
-    <WrapPanel Grid.Row="2" x:Name="GuestHouseContainer" Orientation="Horizontal" Margin="10" ItemHeight="200" ItemWidth="260" HorizontalAlignment="Left"  />
- <!--</ScrollViewer>
-        </UniformGrid>-->
     </Grid>
+    </ScrollViewer>
 </Page>
