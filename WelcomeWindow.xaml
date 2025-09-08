@@ -6,7 +6,7 @@
         ResizeMode="NoResize" Topmost="True" WindowStyle="None" ShowInTaskbar="True"   
         >
 <Window.Background>
-    <ImageBrush ImageSource="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\background.avif" Stretch="UniformToFill"   ></ImageBrush>
+    <ImageBrush x:Name="bgBrush" Stretch="UniformToFill"   ></ImageBrush>
 </Window.Background>
     <Grid>
         <Grid.RowDefinitions>
@@ -16,7 +16,7 @@
         </Grid.RowDefinitions>
         
         <StackPanel Grid.Row="0" Grid.Column="0" Margin="5,0,0,0" HorizontalAlignment="Left">
-            <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\logo.jpg"
+            <Image x:Name="Logo"
                    Width="100"
                    Height="100"
                    Margin="0,0,0,50"/>
@@ -42,7 +42,7 @@
             <ComboBoxItem Content="हिंदी" Tag="hi"/>
         </ComboBox>
     </StackPanel>
-            <Button  Content="{DynamicResource ExploreButton}" Width="160" Height="50" Margin="400,0,0,10" Background="#cb3437" Foreground="White" FontWeight="Bold" BorderBrush="Transparent" Click="ExploreButton_Click">
+            <Button  Content="{DynamicResource ExploreButton}" Width="160" Height="50" Margin="400,0,0,100" Background="#D70E13" Foreground="White" FontWeight="Bold" BorderBrush="Transparent" Click="ExploreButton_Click">
                 <Button.Template>
                     <ControlTemplate TargetType="Button">
                         <Border Background="{TemplateBinding Background}"
@@ -59,7 +59,7 @@
 
         <!-- Center Image -->
         <Grid Grid.Row="0" HorizontalAlignment="Center" Margin="0,100,0,20">
-            <Image Source="../../Images/Bank.jpg" Name="image1"
+            <Image x:Name="HQLogo"
                    Width="700"
                    Height="700"
                    Stretch="Uniform" Margin="0,0,0,20"/>

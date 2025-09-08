@@ -20,6 +20,18 @@ namespace Kiosk_Application
         public WelcomeWindow()
         {
             InitializeComponent();
+            string exePath = AppDomain.CurrentDomain.BaseDirectory;
+            string imagePath = System.IO.Path.Combine(exePath, "images", "Logo.png");
+            string imagePathHQ = System.IO.Path.Combine(exePath, "images", "HQ.png");
+            string imagebackground =System.IO.Path.Combine(exePath, "images", "background.avif");
+
+            if (System.IO.File.Exists(imagePath))
+            {
+                Logo.Source = new BitmapImage(new Uri(imagePath, UriKind.Absolute));
+                HQLogo.Source = new BitmapImage(new Uri(imagePathHQ, UriKind.Absolute));
+                Uri uri = new Uri(imagebackground, UriKind.Absolute);     
+                bgBrush.ImageSource = new BitmapImage(uri);
+            }
             LoadLanguage("en"); // Default English
             cmbLanguage.SelectedIndex = 0;
         }
@@ -28,10 +40,6 @@ namespace Kiosk_Application
         {
             // Open MainWindow
             Menu main = new Menu();
-            //MainWindow main = new MainWindow();
-            // LanguageWindow main = new LanguageWindow();
-            // LanguageSelector main = new LanguageSelector();
-            // Menu main = new Menu();
             main.Show();
             this.Close();
         }
@@ -64,8 +72,8 @@ namespace Kiosk_Application
             }
 
              Application.Current.Resources.MergedDictionaries.Add(dict);
-    }
         }
+    }
 
        
 }
