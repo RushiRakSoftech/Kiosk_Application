@@ -35,10 +35,10 @@ namespace Kiosk_Application
             ContentFrame.Navigate(new RolesPage());
         }
 
-//private void AddPermissions_Click(object sender, RoutedEventArgs e)
-//        {
-//            ContentFrame.Navigate(new AddPermissionPage());
-//        }
+        private void Reservation_Click(object sender, RoutedEventArgs e)
+        {
+            ContentFrame.Navigate(new ManageReservationsPage());
+        }
 
         private void Permissions_Click(object sender, RoutedEventArgs e)
         {

@@ -64,10 +64,12 @@
             <Button Content="GuestHouse Entry" 
                     Style="{StaticResource MenuButtonStyle}" 
                     Click="GuestHouse_Click"/>
+            <Button Content="Reservation Requests" 
+                    Style="{StaticResource MenuButtonStyle}" 
+                    Click="Reservation_Click"/>
         </StackPanel>
 
         <!-- Content Frame -->
-        <Frame x:Name="ContentFrame" Grid.Column="1" 
-               NavigationUIVisibility="Hidden"/>
+        <Frame x:Name="ContentFrame" Grid.Column="1" NavigationUIVisibility="Hidden"/>
     </Grid>
 </Window>

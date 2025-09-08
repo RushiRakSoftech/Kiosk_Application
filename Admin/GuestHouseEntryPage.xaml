@@ -2,7 +2,7 @@
       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       Title="Add Guest House">
-
+    <ScrollViewer VerticalScrollBarVisibility="Hidden" PanningMode="VerticalOnly">
     <Grid Background="#FFF9F9F9" Margin="20">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
@@ -31,6 +31,14 @@
                          Height="40" Padding="10" BorderBrush="#DDD" BorderThickness="1" 
                          FontSize="14" />
 
+                <!-- Temp & Perm -->
+                <StackPanel Margin="20">
+                    <TextBlock Text="Select Guest Type:" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>                
+                    <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+                        <RadioButton Content="Temporary Guest" GroupName="GuestType" x:Name="rbTemporary" Margin="0,0,20,0"/>                        
+                        <RadioButton Content="Permanent Guest" GroupName="GuestType" x:Name="rbPermanent"/>
+                    </StackPanel>
+                </StackPanel>
                 <!-- Beds & Balconies -->
                 <StackPanel Orientation="Horizontal" >
                     <TextBox x:Name="txtBeds" Width="150" GotFocus="txtBeds_GotFocus" LostFocus="txtBeds_LostFocus"
@@ -59,13 +67,28 @@
                 </ComboBox>
 
                 <!-- Description -->
-                <TextBox x:Name="txtDescription" AcceptsReturn="True" Height="80"
+                <TextBox x:Name="txtDescription" AcceptsReturn="True" Height="50"
                          TextWrapping="Wrap" Text="Enter Description..." GotFocus="txtDescription_GotFocus" LostFocus="txtDescription_LostFocus"
                          BorderBrush="#DDD" BorderThickness="1" Padding="10"/>
 
                 <!-- Image URL -->
-                <TextBox x:Name="txtImageUrl" Text="Enter Image Path/URL"
-                         Height="40" Padding="10" BorderBrush="#DDD" BorderThickness="1"/>
+                <TextBlock Text="Select an image:" FontWeight="Bold" Margin="0,0,0,8"/>
+                    <DockPanel>
+                        <TextBox x:Name="txtImageUrl" Width="350" Margin="0,0,8,0" IsReadOnly="True"/>
+                        <Button Content="Browse..." Width="80" Click="Browse_Click"/>
+                    </DockPanel>
+                      <ItemsControl x:Name="ImageList" Height="100">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <WrapPanel />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Image Source="{Binding}" Width="100" Height="100" Margin="5" Stretch="UniformToFill"/>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>            
 
                 <!-- Save Button -->
                 <Button x:Name="btnSave"
@@ -80,4 +103,5 @@
             </StackPanel>
         </Border>
     </Grid>
+</ScrollViewer>    
 </Page>
