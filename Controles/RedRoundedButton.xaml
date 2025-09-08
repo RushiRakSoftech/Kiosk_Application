@@ -19,8 +19,8 @@
                 
              <Button.Background>
                     <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
-                        <GradientStop Color="White" Offset="0"/>
-                        <GradientStop Color="#C8102E" Offset="1"/>
+                        <GradientStop Color="#D70E13" Offset="0"/>
+                        <GradientStop Color="#D70E13" Offset="1"/>
                     </LinearGradientBrush>
                 </Button.Background>
              <Button.Foreground>White</Button.Foreground>

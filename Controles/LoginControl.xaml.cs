@@ -11,6 +11,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using Kiosk_Application.Data;
 
 namespace Kiosk_Application
 {
@@ -47,11 +48,11 @@ namespace Kiosk_Application
                 passwordBox.Focus();
                 return;
             }
-            else if (Model.Authentication.AuthenticateUser(txtUserName.Text, passwordBox.Password))
+            else if (DatabaseHelper.AuthenticateUser(txtUserName.Text, passwordBox.Password))
             {                
                 // Hide or disable login layer
                 UserManagementPage userWindow = new UserManagementPage();
-                userWindow.Owner = Application.Current.MainWindow; // set parent
+                userWindow.Owner = Application.Current.MainWindow;
                 txtUserName.Text = "";
                 passwordBox.Password = "";
                 userWindow.ShowDialog();         
