@@ -10,6 +10,7 @@ namespace Kiosk_Application.Model
         public int Id { get; set; }
         public string Name { get; set; }
         public string Type { get; set; } // e.g., "2 BHK Villa"
+        public string GuestType { get; set; } // e.g., "Permanant"
         public int Beds { get; set; }
         public int Balconies { get; set; }
         public bool IsGatedCommunity { get; set; }
