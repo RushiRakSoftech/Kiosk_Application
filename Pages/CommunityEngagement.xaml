@@ -10,64 +10,64 @@
 
     <Grid Background="#f1f3f5">
         <ScrollViewer VerticalScrollBarVisibility="Auto">
-        <StackPanel Margin="20">
+            <StackPanel Margin="20">
 
-            <!-- Section Header -->
-            <Border Background="#FFFDEDD0" CornerRadius="4" Padding="10" Margin="0,0,0,20">
-                <TextBlock Text="Community Engagement"
-                           FontSize="22"
-                           FontWeight="Bold"
-                           Foreground="#F9A825" />
-            </Border>
-
-            <!-- Paragraph -->
-            <TextBlock Text="Involving the community in green initiatives fosters a sense of responsibility and encourages active participation in maintaining and promoting a sustainable environment."
-                       TextWrapping="Wrap"
-                       FontSize="14"
-                       Margin="0,0,0,15"/>
-
-            <!-- Subsection Header -->
-            <TextBlock Text="1. RWA’s formed  their Resp."
+                <!-- Section Header -->
+                <Border Background="White" CornerRadius="4" Padding="10" Margin="0,0,0,20">
+                    <TextBlock Text="Community Engagement"
+                       FontSize="22"
                        FontWeight="Bold"
-                       FontSize="16"
-                       Margin="0,0,0,8"/>
+                       Foreground="#d80f13" />
+                </Border>
 
-            <!-- Description -->
-            <TextBlock Text="There are five fwg RWAs in the stn which are mandated to look after the upkeep  maint of the Md accn, Children’s Park, walking areas, common areas, afforestation in their AoR :-"
-                       TextWrapping="Wrap"
-                       FontSize="14"
-                       Margin="0,0,0,12"/>
+                <!-- Paragraph -->
+                <TextBlock Text="Involving the community in green initiatives fosters a sense of responsibility and encourages active participation in maintaining and promoting a sustainable environment."
+                   TextWrapping="Wrap"
+                   FontSize="14"
+                   Margin="0,0,0,15"/>
 
-            <!-- Bullet list -->
-            <StackPanel>
-                <TextBlock Text="•  RWA Ashok Nagar            -  537 Qrs" FontSize="14"/>
-                <TextBlock Text="•  RWA Sarvrata Nagar        -  124 Qrs" FontSize="14"/>
-                <TextBlock Text="•  RWA Shivaji Enclave       -  124 Qrs" FontSize="14"/>
-                <TextBlock Text="•  RWA Garden City           -  104 Qrs" FontSize="14"/>
-                <TextBlock Text="•  RWA Nepal Lines           -  06 Qrs" FontSize="14"/>
-                <TextBlock Text="•  COD Road                  -  05 Qrs" FontSize="14"/>
-                <TextBlock Text="•  Sep Salunkey Vihar Marg   -  04 Qrs" FontSize="14"/>
+                <!-- Subsection Header -->
+                <TextBlock Text="1. RWA’s formed  their Resp."
+                   FontWeight="Bold"
+                   FontSize="16"
+                   Margin="0,0,0,8"/>
+
+                <!-- Description -->
+                <TextBlock Text="There are five fwg RWAs in the stn which are mandated to look after the upkeep  maint of the Md accn, Children’s Park, walking areas, common areas, afforestation in their AoR :-"
+                   TextWrapping="Wrap"
+                   FontSize="14"
+                   Margin="0,0,0,12"/>
+
+                <!-- Bullet list -->
+                <StackPanel>
+                    <TextBlock Text="•  RWA Ashok Nagar            -  537 Qrs" FontSize="14"/>
+                    <TextBlock Text="•  RWA Sarvrata Nagar        -  124 Qrs" FontSize="14"/>
+                    <TextBlock Text="•  RWA Shivaji Enclave       -  124 Qrs" FontSize="14"/>
+                    <TextBlock Text="•  RWA Garden City           -  104 Qrs" FontSize="14"/>
+                    <TextBlock Text="•  RWA Nepal Lines           -  06 Qrs" FontSize="14"/>
+                    <TextBlock Text="•  COD Road                  -  05 Qrs" FontSize="14"/>
+                    <TextBlock Text="•  Sep Salunkey Vihar Marg   -  04 Qrs" FontSize="14"/>
+                </StackPanel>
+
+                <!-- Image Row -->
+                <StackPanel Orientation="Horizontal" Margin="0,20,0,0" HorizontalAlignment="Center">
+                    <!-- Image 1 -->
+                    <Border CornerRadius="8" BorderBrush="#EEE" BorderThickness="1" Margin="5" Width="220" Height="160">
+                        <Image Source="pack://application:,,,/Images/Wastemgt.jpg" Stretch="UniformToFill" ClipToBounds="True"/>
+                    </Border>
+
+                    <!-- Image 2 -->
+                    <Border CornerRadius="8" BorderBrush="#EEE" BorderThickness="1" Margin="5" Width="220" Height="160">
+                        <Image Source="pack://application:,,,/Images/TGED-Waste-Management-Recycling-Best-Practices-724x1024.png" Stretch="UniformToFill" ClipToBounds="True"/>
+                    </Border>
+
+                    <!-- Image 3 -->
+                    <Border CornerRadius="8" BorderBrush="#EEE" BorderThickness="1" Margin="5" Width="220" Height="160">
+                        <Image Source="pack://application:,,,/Images/people-cleaning-planet-garbage-world-600nw-2445880131.webp" Stretch="UniformToFill" ClipToBounds="True"/>
+                    </Border>
+                </StackPanel>
+
             </StackPanel>
-
-            <!-- Image Row -->
-            <StackPanel Orientation="Horizontal" Margin="0,20,0,0" HorizontalAlignment="Center">
-                <!-- Image 1 -->
-                <Border CornerRadius="8" BorderBrush="#EEE" BorderThickness="1" Margin="5" Width="220" Height="160">
-                    <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Wastemgt.jpg" Stretch="UniformToFill" ClipToBounds="True"/>
-                </Border>
-
-                <!-- Image 2 -->
-                <Border CornerRadius="8" BorderBrush="#EEE" BorderThickness="1" Margin="5" Width="220" Height="160">
-                    <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\TGED-Waste-Management-Recycling-Best-Practices-724x1024.png" Stretch="UniformToFill" ClipToBounds="True"/>
-                </Border>
-
-                <!-- Image 3 -->
-                <Border CornerRadius="8" BorderBrush="#EEE" BorderThickness="1" Margin="5" Width="220" Height="160">
-                    <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\people-cleaning-planet-garbage-world-600nw-2445880131.webp" Stretch="UniformToFill" ClipToBounds="True"/>
-                </Border>
-            </StackPanel>
-
-        </StackPanel>
-    </ScrollViewer>
+        </ScrollViewer>
     </Grid>
 </Page>

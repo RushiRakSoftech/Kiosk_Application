@@ -49,5 +49,8 @@
      <sys:String x:Key="ExitButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         ऐप बंद करें
     </sys:String>
+    <sys:String x:Key="Aboutus_Histroy_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        इतिहास
+    </sys:String>
 
 </ResourceDictionary>

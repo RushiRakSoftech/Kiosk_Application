@@ -5,9 +5,9 @@
         WindowStartupLocation="CenterScreen" WindowState="Maximized"
         ResizeMode="NoResize" Topmost="True" WindowStyle="None" ShowInTaskbar="True"   
         >
-<Window.Background>
+<!--<Window.Background>
     <ImageBrush ImageSource="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\background.avif" Stretch="UniformToFill"   ></ImageBrush>
-</Window.Background>
+</Window.Background>-->
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/> <!-- Logo and Title -->
@@ -16,7 +16,7 @@
         </Grid.RowDefinitions>
         
         <StackPanel Grid.Row="0" Grid.Column="0" Margin="5,0,0,0" HorizontalAlignment="Left">
-            <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\logo.jpg"
+            <Image Source="pack://application:,,,/Images/Main_logo.png"
                    Width="100"
                    Height="100"
                    Margin="0,0,0,50"/>
@@ -26,14 +26,15 @@
         <StackPanel Grid.Row="0" Margin="400,0,0,10" VerticalAlignment="Top" HorizontalAlignment="Center">          
            
             <TextBlock Text="{DynamicResource HelloText}" 
-                       FontSize="14"
+                       FontSize="30"
+                       FontWeight="Bold"
                        Foreground="Gray"
-                       Margin="10,0,0,10"/>
+                       Margin="10,0,150,0" Width="726"/>
             <TextBlock Text="{DynamicResource StationHQ}"
-                       FontSize="24" 
+                       FontSize="40" 
                        FontWeight="Bold"
                        Foreground="#333"
-                       Margin="10,0,0,20"/>
+                       Margin="10,0,150,20" Width="729"/>
  <ContentControl x:Name="UserControlHost"/>
  <StackPanel Margin="400,0,0,50"> 
         <TextBlock Text="{DynamicResource LanguageLabel}" FontWeight="Bold" />
@@ -58,11 +59,11 @@
         </StackPanel>
 
         <!-- Center Image -->
-        <Grid Grid.Row="0" HorizontalAlignment="Center" Margin="0,100,0,20">
+        <!--<Grid Grid.Row="0" HorizontalAlignment="Center" Margin="0,100,0,20">
             <Image Source="../../Images/Bank.jpg" Name="image1"
                    Width="700"
                    Height="700"
                    Stretch="Uniform" Margin="0,0,0,20"/>
-        </Grid>
+        </Grid>-->
     </Grid>
 </Window>

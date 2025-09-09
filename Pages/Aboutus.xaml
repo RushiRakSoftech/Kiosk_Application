@@ -10,60 +10,308 @@
 
     <Grid>
         <ScrollViewer VerticalScrollBarVisibility="Auto">
-        <StackPanel Margin="20">
-            
-            <!-- HISTORY Section -->
-            <Border Background="#FFF8E1" Padding="10" CornerRadius="5">
-                <StackPanel>
-                    <TextBlock Text="HISTORY" FontSize="24" FontWeight="Bold" Foreground="#FFA000" />
-                    <TextBlock TextWrapping="Wrap" Margin="0,10,0,0">
-                        Dehu Road is a Cantonment Town in Pune District, Maharashtra, known for its scenic location, historical significance and pleasant climate. It is situated on the outskirts of Pune, nestled in the foothills of Western Ghats.
-                    </TextBlock>
-                    <TextBlock TextWrapping="Wrap" Margin="0,5,0,0">
-                        Dehu Road Station came into existence during the pd 1939-42 to create storage accn for Ord and Engr stores and is loc approx 27 km from Pune Rly Stn. 
-                        The newly raised ord depots viz COD, Dehu Amn Depot and Ord Depot, Talegaon functioned independently under the adm and tech cont of HQ Southern Command from 1942-1948.
-                        Dehu Rd Cantt was est in 1958-59. Stn HQ Dehu Rd was raised in 1978. In 1994, HQ 787(I) AD Bde, ex 21 Corps, was raised at Dehu Road, with one AD Regt, the AD Regt Wksp and Bde Sig Coy. 
-                        In Jan 2006, Unit 247 was also raised at this Stn. After disbandment of COD Mumbai, TVDP has moved under COD, Dehu Road now. 
-                        Further MDC, Jodhpur has been orbatted to this fmn and will be effective by mid Aug 2025.
-                    </TextBlock>
-                    <TextBlock TextWrapping="Wrap" Margin="0,5,0,0">
-                        <Run FontWeight="Bold">Population.</Run> The population of Dehu Road is approx 50,000 as per Census carried out in 2011. 
-                        The population incl people from various states of India, mostly south Indian states.
-                    </TextBlock>
-                </StackPanel>
-            </Border>
+            <StackPanel Margin="20">
 
-            <!-- Space -->
-            <Rectangle Height="20" Fill="Transparent"/>
+                <!-- HISTORY Section -->
+                <Border Background="White" Padding="10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource Aboutus_Histroy_Title}" FontSize="24" FontWeight="Bold" Foreground="#d80f13" />
+                        <TextBlock Text="{DynamicResource About_History_Info}" TextWrapping="Wrap"  Margin="0,10,0,0">
+                        </TextBlock>
+                        <TextBlock Text="{DynamicResource About_History_Info_1}" TextWrapping="Wrap" Margin="0,5,0,0">
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
 
-            <!-- TERRAIN Section -->
-            <Border Background="#FFF8E1" Padding="10" CornerRadius="5">
-                <StackPanel>
-                    <TextBlock Text="Terrain and Topography" FontSize="24" FontWeight="Bold" Foreground="#FFA000" />
-                    <TextBlock TextWrapping="Wrap" Margin="0,10,0,0">
-                        Trn in Dehu Road is characterized by its hills and proximity to the Sahyadri mountain range. 
-                        The region lies at an altitude of over 600 meters. It is situated in the hills of the Sahyadri Range, 
-                        which influences its topography with varying elevations and slopes. The elevation of Dehu Road contributes 
-                        to a pleasant climate and distinct geographical characteristics.
-                    </TextBlock>
+                <!-- Space -->
+                <Rectangle Height="20" Fill="Transparent"/>
 
-                    <TextBlock TextWrapping="Wrap" Margin="0,10,0,0">
-                        <Run FontWeight="Bold">● Rivers and Water Bodies.</Run> Dehu Road lies between two southeasterly flowing tributaries of Bhima River, 
-                        the Indrayani River to the North and the Pavana River to the South.
-                    </TextBlock>
+                <Border Background="White" Padding="10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource About_Population_Title}" FontSize="24" FontWeight="Bold" Foreground="#d80f13" />
+                        <TextBlock Text="{DynamicResource About_Population_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                    </StackPanel>
+                </Border>
 
-                    <TextBlock TextWrapping="Wrap" Margin="0,5,0,0">
-                        <Run FontWeight="Bold">● Soil and Vegetation.</Run> Dehu Road has a diverse range of soils and vegetation, 
-                        influenced by its location in the Sahyadri Hills and proximity to the Indrayani and Pavana R. 
-                        The region features alluvial soil along river basins and reddish laterite soil in hilly areas with Black Cotton Soil also present. 
-                        It has a mix of vegetation incl dry deciduous forests and grasslands on the surrounding hills. 
-                        The No of plant nurseries in the area offer a variety of plants incl mango trees and floral plants. 
-                        Biodiversity restoration projs are also underway in Dehu Road focussing on restoring native species and enhancing local ecosystem.
-                    </TextBlock>
-                </StackPanel>
-            </Border>
+                <!-- Space -->
+                <Rectangle Height="20" Fill="Transparent"/>
 
-        </StackPanel>
-    </ScrollViewer>
+                <!-- TERRAIN Section -->
+                <Border Background="White" Padding="10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource About_TerrainAndTopography_Title}" FontSize="24" FontWeight="Bold" Foreground="#d80f13" />
+                        <TextBlock Text="{DynamicResource About_TerrainAndTopography_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <TextBlock Text="{DynamicResource About_TerrainAndTopography_Info_1}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_TerrainAndTopography_Info_1-1}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <TextBlock Text="{DynamicResource About_TerrainAndTopography_Info_2}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,5,0,0"/>
+                        <TextBlock Text="{DynamicResource About_TerrainAndTopography_Info_2-1}" TextWrapping="Wrap" Margin="0,5,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Space -->
+                <Rectangle Height="20" Fill="Transparent"/>
+
+                <!-- WEATHER Section -->
+                <Border Background="White" Padding="10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource About_Weather_Title}" FontSize="24" FontWeight="Bold" Foreground="#d80f13" />
+                        <TextBlock Text="{DynamicResource About_Weather_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <TextBlock Text="{DynamicResource About_Weather_Info_1}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Weather_Info_1-1}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <TextBlock Text="{DynamicResource About_Weather_Info_2}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Weather_Info_2-1}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <TextBlock Text="{DynamicResource About_Weather_Info_3}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Weather_Info_3-1}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Space -->
+                <Rectangle Height="20" Fill="Transparent"/>
+
+                <!--Location  Section -->
+                <Border Background="White" Padding="10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource About_Location_Title}"  FontSize="24" FontWeight="Bold" Foreground="#d80f13" />
+                        <TextBlock Text="{DynamicResource About_Location_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Space -->
+                <Rectangle Height="20" Fill="Transparent"/>
+
+                <!--Cantt Bd.  Section -->
+                <Border Background="White" Padding="10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource About_Cantt Bd_Title}"  FontSize="24" FontWeight="Bold" Foreground="#d80f13" />
+                        <TextBlock Text="{DynamicResource About_Cantt Bd_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Space -->
+                <Rectangle Height="20" Fill="Transparent"/>
+
+                <!--Cantt Bd.  Section -->
+                <Border Background="White" Padding="10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource About_Land Holding_Mgt_Title}"  FontSize="24" FontWeight="Bold" Foreground="#d80f13" />
+                        <TextBlock Text="{DynamicResource About_Land Holding_Mgt_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <Border Margin="50,20,500,0">
+                            <!--Table Section-->
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                </Grid.ColumnDefinitions>
+
+                                <Grid.RowDefinitions>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                </Grid.RowDefinitions>
+
+                                <!--Table Header-->
+                                <TextBlock Grid.Column="0" Grid.Row="0" Text="{DynamicResource About_LandTable_C0_R0}" FontWeight="Bold"/>
+                                <TextBlock Grid.Column="1" Grid.Row="0" Text="{DynamicResource About_LandTable_C1_R0}" FontWeight="Bold"/>
+                                <TextBlock Grid.Column="2" Grid.Row="0" Text="{DynamicResource About_LandTable_C2_R0}" FontWeight="Bold"/>
+
+                                <!--Table Row 1-->
+                                <TextBlock Grid.Column="0" Grid.Row="1" Text="{DynamicResource About_LandTable_C0_R1}"/>
+                                <TextBlock Grid.Column="1" Grid.Row="1" Text="{DynamicResource About_LandTable_C1_R1}"/>
+                                <TextBlock Grid.Column="2" Grid.Row="1" Text="{DynamicResource About_LandTable_C2_R1}"/>
+
+                                <!--Table Row 2-->
+                                <TextBlock Grid.Column="0" Grid.Row="2" Text="{DynamicResource About_LandTable_C0_R2}"/>
+                                <TextBlock Grid.Column="1" Grid.Row="2" Text="{DynamicResource About_LandTable_C1_R2}"/>
+                                <TextBlock Grid.Column="2" Grid.Row="2" Text="{DynamicResource About_LandTable_C2_R2}"/>
+
+                                <!--Table Row 3-->
+                                <TextBlock Grid.Column="0" Grid.Row="3" Text="{DynamicResource About_LandTable_C0_R3}"/>
+                                <TextBlock Grid.Column="1" Grid.Row="3" Text="{DynamicResource About_LandTable_C1_R3}"/>
+                                <TextBlock Grid.Column="2" Grid.Row="3" Text="{DynamicResource About_LandTable_C2_R3}"/>
+
+                                <!--Table Row 2-->
+                                <TextBlock Grid.Column="0" Grid.Row="4" Text="{DynamicResource About_LandTable_C0_R4}"/>
+                                <TextBlock Grid.Column="1" Grid.Row="4" Text="{DynamicResource About_LandTable_C1_R4}"/>
+                                <TextBlock Grid.Column="2" Grid.Row="4" Text="{DynamicResource About_LandTable_C2_R4}"/>
+
+                                <!--Table Row 2-->
+                                <TextBlock Grid.Column="0" Grid.Row="5" Text="{DynamicResource About_LandTable_C0_R5}"/>
+                                <TextBlock Grid.Column="1" Grid.Row="5" Text="{DynamicResource About_LandTable_C1_R5}"/>
+                                <TextBlock Grid.Column="2" Grid.Row="5" Text="{DynamicResource About_LandTable_C2_R5}"/>
+
+                                <!--Table Row 2-->
+                                <TextBlock Grid.Column="0" Grid.Row="6" Text="{DynamicResource About_LandTable_C0_R6}"/>
+                                <TextBlock Grid.Column="1" Grid.Row="6" Text="{DynamicResource About_LandTable_C1_R6}"/>
+                                <TextBlock Grid.Column="2" Grid.Row="6" Text="{DynamicResource About_LandTable_C2_R6}"/>
+
+                                <!--Table Row 2-->
+                                <TextBlock Grid.Column="0" Grid.Row="7" Text="{DynamicResource About_LandTable_C0_R7}"/>
+                                <TextBlock Grid.Column="1" Grid.Row="7" Text="{DynamicResource About_LandTable_C1_R7}"/>
+                                <TextBlock Grid.Column="2" Grid.Row="7" Text="{DynamicResource About_LandTable_C2_R7}"/>
+
+                                <!--Table Row 2-->
+                                <TextBlock Grid.Column="0" Grid.Row="8" Text="{DynamicResource About_LandTable_C0_R8}"/>
+                                <TextBlock Grid.Column="1" Grid.Row="8" Text="{DynamicResource About_LandTable_C1_R8}"/>
+                                <TextBlock Grid.Column="2" Grid.Row="8" Text="{DynamicResource About_LandTable_C2_R8}"/>
+
+                                <!--Table Row 2-->
+                                <TextBlock Grid.Column="0" Grid.Row="9" Text="{DynamicResource About_LandTable_C0_R9}"/>
+                                <TextBlock Grid.Column="1" Grid.Row="9" Text="{DynamicResource About_LandTable_C1_R9}"/>
+                                <TextBlock Grid.Column="2" Grid.Row="9" Text="{DynamicResource About_LandTable_C2_R9}"/>
+
+                                <!--Table Row 2-->
+                                <TextBlock Grid.Column="0" Grid.Row="10" Text="{DynamicResource About_LandTable_C0_R10}"/>
+                                <TextBlock Grid.Column="2" Grid.Row="10" Text="{DynamicResource About_LandTable_C2_R10}"/>
+                            </Grid>
+                        </Border>
+
+                    </StackPanel>
+                </Border>
+
+                <!-- Space -->
+                <Rectangle Height="20" Fill="Transparent"/>
+
+                <!--Population  Section -->
+                <Border Background="White" Padding="10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource About_Population_Title}"  FontSize="24" FontWeight="Bold" Foreground="#d80f13" />
+                        <TextBlock Text="{DynamicResource About_Population_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        
+                        <!--Table Section-->
+                        <Border Margin="50,20,0,0">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                </Grid.ColumnDefinitions>
+
+                                <Grid.RowDefinitions>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                </Grid.RowDefinitions>
+                                
+                                <!--Row 1-->
+                                <TextBlock Grid.Column="0" Grid.Row="0" Text="{DynamicResource About_PopulationTable_C0_R0}" FontWeight="Bold"/>
+                                <TextBlock Grid.Column="1" Grid.Row="0" Text="{DynamicResource About_PopulationTable_C1_R0}" FontWeight="Bold"/>
+                                <TextBlock Grid.Column="2" Grid.Row="0" Text="{DynamicResource About_PopulationTable_C2_R0}" FontWeight="Bold"/>
+                                <TextBlock Grid.Column="3" Grid.Row="0" Text="{DynamicResource About_PopulationTable_C3_R0}" FontWeight="Bold"/>
+                                <TextBlock Grid.Column="4" Grid.Row="0" Text="{DynamicResource About_PopulationTable_C4_R0}" FontWeight="Bold"/>
+                                <TextBlock Grid.Column="5" Grid.Row="0" Text="{DynamicResource About_PopulationTable_C5_R0}" FontWeight="Bold"/>
+                                
+                                <!--Row 2-->
+                                <TextBlock Grid.Column="0" Grid.Row="1" Text="{DynamicResource About_PopulationTable_C0_R1}"/>
+                                <TextBlock Grid.Column="1" Grid.Row="1" Text="{DynamicResource About_PopulationTable_C1_R1}"/>
+                                <TextBlock Grid.Column="2" Grid.Row="1" Text="{DynamicResource About_PopulationTable_C2_R1}"/>
+                                <TextBlock Grid.Column="3" Grid.Row="1" Text="{DynamicResource About_PopulationTable_C3_R1}"/>
+                                <TextBlock Grid.Column="4" Grid.Row="1" Text="{DynamicResource About_PopulationTable_C4_R1}"/>
+                                <TextBlock Grid.Column="5" Grid.Row="1" Text="{DynamicResource About_PopulationTable_C5_R1}"/>
+                            </Grid>
+                        </Border>
+                    </StackPanel>
+                </Border>
+
+                <!-- Space -->
+                <Rectangle Height="20" Fill="Transparent"/>
+
+                <!--Green  Section -->
+                <Border Background="White" Padding="10" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource About_Green_Title}"  FontSize="24" FontWeight="Bold" Foreground="#d80f13" />
+                        <TextBlock Text="{DynamicResource About_Green_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Environmental Sustainability-->
+                        <TextBlock Text="{DynamicResource About_Green_Envo}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Envo_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Pollution Reduction-->
+                        <TextBlock Text="{DynamicResource About_Green_Pollution}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Pollution_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Energy Efficiency.-->
+                        <TextBlock Text="{DynamicResource About_Green_Energy}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Energy_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Biodiversity Conservation-->
+                        <TextBlock Text="{DynamicResource About_Green_Bio}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Bio_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Water Conservation-->
+                        <TextBlock Text="{DynamicResource About_Green_Water}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Water_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Rainwater Harvesting.-->
+                        <TextBlock Text="{DynamicResource About_Green_RainWater}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_RainWater_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Efficient Water Management.-->
+                        <TextBlock Text="{DynamicResource About_Green_Effi}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Effi_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Waste Management-->
+                        <TextBlock Text="{DynamicResource About_Green_Wast}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Wast_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Segregation and Recycling. -->
+                        <TextBlock Text="{DynamicResource About_Green_Seg}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Seg_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Composting.-->
+                        <TextBlock Text="{DynamicResource About_Green_Comp}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Comp_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Health and well-being.-->
+                        <TextBlock Text="{DynamicResource About_Green_Health}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Health_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Improved Air Quality.-->
+                        <TextBlock Text="{DynamicResource About_Green_Imp}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Imp_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Recreational Spaces.-->
+                        <TextBlock Text="{DynamicResource About_Green_Rec}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Rec_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Educational and Awareness Opportunities.-->
+                        <TextBlock Text="{DynamicResource About_Green_Edu}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Edu_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Environmental Education. -->
+                        <TextBlock Text="{DynamicResource About_Green_EnvoEdu}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_EnvoEdu_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Community Engagement.-->
+                        <TextBlock Text="{DynamicResource About_Green_Com}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Com_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Setting a Precedent.-->
+                        <TextBlock Text="{DynamicResource About_Green_Setting}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Setting_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+
+                        <!--Enhanced Aesthetics and Livability.-->
+                        <TextBlock Text="{DynamicResource About_Green_Enha}" FontWeight="Bold" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                        <TextBlock Text="{DynamicResource About_Green_Enha_Info}" TextWrapping="Wrap" Margin="0,10,0,0"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
     </Grid>
 </Page>

@@ -15,7 +15,7 @@
             <RowDefinition Height="*"/>    <!-- Center Image -->
         </Grid.RowDefinitions>
         <StackPanel Grid.Row="0" Grid.Column="0" Margin="5,0,0,0" HorizontalAlignment="Left">
-            <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\logo.jpg"
+            <Image Source="pack://application:,,,/Images/Main_logo.png"
                    Width="100"
                    Height="100"
                    Margin="0,0,0,50"/>
@@ -34,7 +34,7 @@
                        Foreground="#333"
                        Margin="10,0,0,20"/>
  <ContentControl x:Name="UserControlHost"/>
-            <Button Content="Explore Station ->" Width="160" Height="50" Margin="600,0,0,10" Background="#0078D7" Foreground="White" FontWeight="Bold" BorderBrush="Transparent" Click="ExploreButton_Click">
+            <Button Content="Explore Station ->" Width="160" Height="50" Margin="600,0,0,10" Background="#d80f13" Foreground="White" FontWeight="Bold" BorderBrush="Transparent" Click="ExploreButton_Click">
                 <Button.Template>
                     <ControlTemplate TargetType="Button">
                         <Border Background="{TemplateBinding Background}"

@@ -18,7 +18,7 @@
                         <ControlTemplate TargetType="{x:Type ToggleButton}">
                             <Grid>
                                 <StackPanel Orientation="Horizontal" Background="#00FFFFFF" x:Name="Panel">
-                                    <Rectangle x:Name="rectangle" Width="10" Fill="WhRite" Visibility="Hidden" HorizontalAlignment="Left" />
+                                    <Rectangle x:Name="rectangle" Width="10" Fill="White" Visibility="Hidden" HorizontalAlignment="Left"/>
                                     <Image Source="{Binding Path=ImageFileName, ElementName=SideBar}" Width="20" Height="20" Margin="10,0,10,0" HorizontalAlignment="Center" x:Name="StyleImagePath" />
                                     <TextBlock Text="{Binding Path=ButtonText, ElementName=SideBar}" HorizontalAlignment="Right"  VerticalAlignment="Center" Foreground="White" FontSize="12" x:Name="StyleText" />
                                 </StackPanel>
@@ -27,10 +27,10 @@
                             <ControlTemplate.Triggers>
                                 <MultiTrigger>
                                     <MultiTrigger.Conditions>
-                                        <Condition Property="IsMouseOver" Value="true" />
+                                        <Condition Property="IsMouseOver" Value="True" />
                                         <Condition Property="IsChecked" Value="True" />
                                     </MultiTrigger.Conditions>
-                                    <Setter Property="Background" TargetName="Panel" Value="#26FFFFFF"/>
+                                    <Setter Property="Background" TargetName="Panel" Value="#D80027"/>
                                     <Setter Property="Visibility" TargetName="rectangle" Value="Visible"/>
                                 </MultiTrigger>
 
@@ -39,7 +39,7 @@
                                         <Condition Property="IsMouseOver" Value="true" />
                                         <Condition Property="IsChecked" Value="false" />
                                     </MultiTrigger.Conditions>
-                                    <Setter Property="Background" TargetName="Panel" Value="#26FFFFFF"/>
+                                    <Setter Property="Background" TargetName="Panel" Value="White"/>
                                     <Setter Property="Visibility" TargetName="rectangle" Value="Hidden"/>
                                 </MultiTrigger>
                                 

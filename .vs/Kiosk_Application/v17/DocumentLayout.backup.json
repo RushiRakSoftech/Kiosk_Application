@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8ABF404-8D71-0990-9A38-6593B741C5D9}|Kiosk_Application.csproj|d:\\rak projects\\new_kiosk_application\\kiosk_application\\pages\\initiatives.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D8ABF404-8D71-0990-9A38-6593B741C5D9}|Kiosk_Application.csproj|solutionrelative:pages\\initiatives.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8ABF404-8D71-0990-9A38-6593B741C5D9}|Kiosk_Application.csproj|d:\\rak projects\\new_kiosk_application\\kiosk_application\\resources\\stringresources.en.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D8ABF404-8D71-0990-9A38-6593B741C5D9}|Kiosk_Application.csproj|solutionrelative:resources\\stringresources.en.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Initiatives.xaml",
+              "DocumentMoniker": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\Pages\\Initiatives.xaml",
+              "RelativeDocumentMoniker": "Pages\\Initiatives.xaml",
+              "ToolTip": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\Pages\\Initiatives.xaml",
+              "RelativeToolTip": "Pages\\Initiatives.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-01T12:00:28.344Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StringResources.en.xaml",
+              "DocumentMoniker": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\Resources\\StringResources.en.xaml",
+              "RelativeDocumentMoniker": "Resources\\StringResources.en.xaml",
+              "ToolTip": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\Resources\\StringResources.en.xaml",
+              "RelativeToolTip": "Resources\\StringResources.en.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-29T12:52:23.875Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

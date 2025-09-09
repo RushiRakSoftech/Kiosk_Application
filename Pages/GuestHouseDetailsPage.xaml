@@ -13,7 +13,7 @@
         <TextBlock Text="Accommodation"
                    FontSize="28"
                    FontWeight="Bold"
-                   Foreground="#F5A623"
+                   Foreground="#d80f13"
                    Margin="10,0,0,20"/>
 
         <!-- Main Content -->

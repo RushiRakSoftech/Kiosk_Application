@@ -8,62 +8,110 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="EcoProjects">
 
-    <Grid Background="#f1f3f5">
-       <ScrollViewer VerticalScrollBarVisibility="Auto">
-        <StackPanel Margin="20">
+    <Grid Margin="0,0,0,-461">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="849*"/>
+            <RowDefinition Height="62*"/>
+        </Grid.RowDefinitions>
 
-            <!-- Header -->
-            <Border Background="#FFFDEDD0" CornerRadius="6" Padding="10" Margin="0,0,0,20">
-                <StackPanel Orientation="Horizontal">
-                    <!-- Left Yellow Bar -->
-                    <Rectangle Width="4" Fill="#F9A825" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
-                    <TextBlock Text="Eco Projects"
-                               FontSize="22"
-                               FontWeight="Bold"
-                               Foreground="#F9A825"
-                               VerticalAlignment="Center"/>
-                </StackPanel>
-            </Border>
+        <!--<TextBlock Text="Initiatives" FontFamily="ubuntu" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#FFB197FC" FontSize="60" FontWeight="Bold"/>-->
 
-            <!-- Project Title -->
-            <TextBlock Text="1. Amrit Sarovar Yojna/ Creation of Artificial Pond."
-                       FontSize="16"
-                       FontWeight="Bold"
-                       Margin="0,0,0,8"/>
+        <!-- Margin="0,0,-13,-158" -->
 
-            <!-- Description -->
-            <TextBlock Text="In the Station, a total of five (05) ponds have been developed under Amrit Sarovar Yojna. Natural rain water is channelized to fill the ponds. The ponds are utilized for the following:-"
-                       TextWrapping="Wrap"
-                       FontSize="14"
-                       Margin="0,0,0,12"/>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Grid.RowSpan="2">
+            <StackPanel Margin="20">
 
-            <!-- Numbered List -->
-            <StackPanel Margin="15,0,0,12">
-                <TextBlock Text="1. Est natural eco system in the area" FontSize="14"/>
-                <TextBlock Text="2. Recreational spot for the families and children" FontSize="14"/>
-                <TextBlock Text="3. Encouraging nature study amongst the children" FontSize="14"/>
-                <TextBlock Text="4. As a potential spot for ornithologists" FontSize="14"/>
+                <Border Background="White" Padding="10" CornerRadius="5" Height="913">
+                    <StackPanel>
+                        <TextBlock Text="Water Conservation" FontSize="24" FontWeight="Bold" Foreground="#d80f13" Background="White" />
+                        <TextBlock TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0">
+                        Green Stn initiatives at Dehu Mil Cantt are designed to promote sustainability, enhance environmental conservation and improve the quality of life for soldiers and families. These initiatives encompass various aspects, such as energy efficiency, waste mgt, water conservation and community engagement. These initiatives contribute to creating a healthier, more resilient and sustainable community, setting a benchmark for other Cantts to follow. Some of the key Green Stn initiatives adopted by Dehu Mil Cantt are as given in succeeding paras
+                        </TextBlock>
+                        <TextBlock TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0">
+                        1.Rain Water Harvasting incl Jal Sanchay Jan Bhagidari.
+                        </TextBlock>
+                        <TextBlock TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0">
+                        A block of houses each at family quarters complex viz Sarvatra Nagar, Ashok Nagar and Garden City in Dehu Road Stn has been constr with Rain Water Harvesting Pits channelizing the rain water from the roof into the grnd therby, incr the grnd water table.
+                        </TextBlock>
+                        <!--Image Row-->
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="50*"/>
+                                <ColumnDefinition Width="96*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <!--Image1-->
+                            <Border Grid.Column="0" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                                <Image Source="pack://application:,,,/Images/feature.jpg" Stretch="Fill"/>
+                            </Border>
+
+                            <!--Image2-->
+                            <Border Grid.Column="1" CornerRadius="20" Margin="10,10,220,10" ClipToBounds="True">
+                                <Image Source="pack://application:,,,/Images/Government.jpg" Stretch="Fill"/>
+                            </Border>
+                        </Grid>
+                        <TextBlock TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0">
+                        Central Rain Water Harvesting Projects.
+                        </TextBlock>
+                        <TextBlock TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0">
+                        Due to high soil porosity, Central Rain Water Harvesting is not feasible in Dehu Road Station, however the Lake at Garden City has been devp as a central rain water harvesting proj as water from almost all places in the stn due to natural topographic gradient gets accumulated in this lake.
+                        </TextBlock>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="50*"/>
+                                <ColumnDefinition Width="96*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <Border Grid.Column="0" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                                <Image Source="pack://application:,,,/Images/feature.jpg" Stretch="Fill"/>
+                            </Border>
+
+                            <Border Grid.Column="1" CornerRadius="20" Margin="10,10,220,10" ClipToBounds="True">
+                                <Image Source="pack://application:,,,/Images/Government.jpg" Stretch="Fill"/>
+                            </Border>
+                        </Grid>
+                        <Grid Margin="10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="10*"/>
+                                <ColumnDefinition Width="20*"/>
+                                <ColumnDefinition Width="30*"/>
+                                <ColumnDefinition Width="30*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="25"/>
+                                <RowDefinition Height="25"/>
+                                <RowDefinition Height="25"/>
+                            </Grid.RowDefinitions>
+
+                            <TextBlock Grid.Row="0" Grid.Column="0" Text="S.NO" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" TextAlignment="Center" Background="#FFF8E1" Width="82" Height="25"/>
+                            <TextBlock Grid.Column="1" Text="Type of Work" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="152" Height="25"/>
+                            <TextBlock Grid.Column="2" Text="Cost of Work (in Lakhs)" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="234" Height="25"/>
+                            <TextBlock Grid.Column="3" Text="Remarks" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="235" Height="25"/>
+                            <TextBlock Grid.Row="1" Grid.Column="0" Text="1" VerticalAlignment="Center" HorizontalAlignment="Center" Height="18"/>
+                            <TextBlock Grid.Row="1"  Grid.Column="1" Text="LBW" VerticalAlignment="Center" HorizontalAlignment="Center" Width="152" Height="18"/>
+                            <TextBlock Grid.Row="1"  Grid.Column="2" Text="44.44" VerticalAlignment="Center" HorizontalAlignment="Center" Width="234" Height="18"/>
+                            <TextBlock Grid.Row="1"  Grid.Column="3" Text="RWH in Garden City MAP Area" VerticalAlignment="Center" HorizontalAlignment="Center" Width="235" Height="18"/>
+                            <TextBlock Grid.Row="2" Grid.Column="0" Text="2" VerticalAlignment="Center" HorizontalAlignment="Center" Height="18"/>
+                            <TextBlock Grid.Row="2"  Grid.Column="1" Text="05 x Rev Wks" VerticalAlignment="Center" HorizontalAlignment="Center" Width="152" Height="18"/>
+                            <TextBlock Grid.Row="2"  Grid.Column="2" Text="43.50" VerticalAlignment="Center" HorizontalAlignment="Center" Width="234" Height="18"/>
+                            <TextBlock Grid.Row="2"  Grid.Column="3" Text="RWH in Garden City MAP Area" VerticalAlignment="Center" HorizontalAlignment="Center" Width="235" Height="18"/>
+                        </Grid>
+                        <TextBlock TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0">
+                        2. Area Covered by Rain Water Harvesting.
+                        </TextBlock>
+                        <TextBlock TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0">
+                        Large scale afforestation drive has been carried out on the vast expanse of vacant defence land along with various RWH projects which make it up to about 25% of the total station area.  RWH  wks  sanctioned  for  Dehu  Mil  Cantt  for  the  FY  2025-26  are as under.
+                        </TextBlock>
+                        <TextBlock TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0">
+                        3. Amrit Sarovar Yojna/ Creation of Artificial Pond.
+                        </TextBlock>
+                        <TextBlock TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0">
+                        In the Station, a total of five (05) ponds have been developed under Amrit Sarovar Yojna.  Natural rain water is channelized to fill the ponds.  The ponds are utilized for the following:-
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
             </StackPanel>
-
-            <!-- Images Row -->
-            <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="0,10,0,0">
-                <!-- Image 1 -->
-                <Border CornerRadius="8" BorderBrush="#EEE" BorderThickness="1" Margin="5" Width="220" Height="160">
-                    <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\feature.jpg" Stretch="UniformToFill" ClipToBounds="True"/>
-                </Border>
-
-                <!-- Image 2 -->
-                <Border CornerRadius="8" BorderBrush="#EEE" BorderThickness="1" Margin="5" Width="220" Height="160">
-                    <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Government.jpg" Stretch="UniformToFill" ClipToBounds="True"/>
-                </Border>
-
-                <!-- Image 3 -->
-                <Border CornerRadius="8" BorderBrush="#EEE" BorderThickness="1" Margin="5" Width="220" Height="160">
-                    <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\photo.jpg" Stretch="UniformToFill" ClipToBounds="True"/>
-                </Border>
-            </StackPanel>
-
-        </StackPanel>
-    </ScrollViewer>
+        </ScrollViewer>
     </Grid>
 </Page>

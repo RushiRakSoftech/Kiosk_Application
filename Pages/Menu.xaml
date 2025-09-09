@@ -6,16 +6,16 @@
         WindowStartupLocation="CenterScreen"
         WindowState="Maximized" ResizeMode="NoResize"
         Height="700" Width="800">
-        <Window.Background>
+   <!--<Window.Background>
             <ImageBrush ImageSource="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\background.avif" Stretch="UniformToFill"   ></ImageBrush>
-        </Window.Background>
+        </Window.Background>-->
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/> <!-- Logo and Title -->
             <RowDefinition Height="*"/>    <!-- Center Image -->
         </Grid.RowDefinitions>
         <StackPanel Grid.Row="0" Grid.Column="0" Margin="5,0,0,0" HorizontalAlignment="Left">
-            <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\logo.jpg"
+            <Image Source="pack://application:,,,/Images/Main_logo.png"
                    Width="100"
                    Height="100"
                    Margin="0,0,0,50"/>

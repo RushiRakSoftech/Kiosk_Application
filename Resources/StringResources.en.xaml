@@ -1,4 +1,4 @@
-<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
 
     <sys:String x:Key="HelloText" xmlns:sys="clr-namespace:System;assembly=mscorlib">
@@ -48,6 +48,458 @@
     </sys:String>
     <sys:String x:Key="ExitButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         Exit
+    </sys:String>
+    
+    <!--About Page-->
+    <!--History Secition-->
+    <sys:String x:Key="Aboutus_Histroy_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        History
+    </sys:String>
+    <sys:String x:Key="About_History_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dehu Road is a Cantonment Town in Pune District, Maharashtra, known for its scenic location, historical significance and pleasant climate. It is situated on the outskirts of Pune, nestled in the foothills of Western Ghats.
+    </sys:String>
+    <sys:String x:Key="About_History_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dehu Road Station came into existence during the pd 1939-42 to create storage accn for Ord and Engr stores and is loc approx 27 km from Pune Rly Stn. 
+        The newly raised ord depots viz COD, Dehu Amn Depot and Ord Depot, Talegaon functioned independently under the adm and tech cont of HQ Southern Command from 1942-1948.
+        Dehu Rd Cantt was est in 1958-59. Stn HQ Dehu Rd was raised in 1978. In 1994, HQ 787(I) AD Bde, ex 21 Corps, was raised at Dehu Road, with one AD Regt, the AD Regt Wksp and Bde Sig Coy. 
+        In Jan 2006, Unit 247 was also raised at this Stn. After disbandment of COD Mumbai, TVDP has moved under COD, Dehu Road now. 
+        Further MDC, Jodhpur has been orbatted to this fmn and will be effective by mid Aug 2025.
+    </sys:String>
+
+    <!--Population Secition-->
+    <sys:String x:Key="About_Population_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Population
+    </sys:String>
+    <sys:String x:Key="About_Population_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The population of Dehu Road is approx 50,000 as per Census carried out in 2011.  The population incl people from various states of India, mostly south Indian states
+    </sys:String>
+
+    <!--Terain and Topography Secition-->
+    <sys:String x:Key="About_TerrainAndTopography_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Terrain and Topography
+    </sys:String>
+    <sys:String x:Key="About_TerrainAndTopography_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Trn in Dehu Road is characterized by its hills and proximity to the Sahyadri mountain range. 
+        The region lies at an altitude of over 600 meters. It is situated in the hills of the Sahyadri Range, 
+        which influences its topography with varying elevations and slopes. The elevation of Dehu Road contributes 
+        to a pleasant climate and distinct geographical characteristics.
+    </sys:String>
+    <sys:String x:Key="About_TerrainAndTopography_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● Rivers and Water Bodies.
+    </sys:String>
+    <sys:String x:Key="About_TerrainAndTopography_Info_1-1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dehu Road lies between two southeasterly flowing tributaries of Bhima River, 
+        the Indrayani River to the North and the Pavana River to the South.
+    </sys:String>
+    <sys:String x:Key="About_TerrainAndTopography_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● Soil and Vegetation.
+    </sys:String>
+    <sys:String x:Key="About_TerrainAndTopography_Info_2-1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dehu Road has a diverse range of soils and vegetation, 
+        influenced by its location in the Sahyadri Hills and proximity to the Indrayani and Pavana R. 
+        The region features alluvial soil along river basins and reddish laterite soil in hilly areas with Black Cotton Soil also present. 
+        It has a mix of vegetation incl dry deciduous forests and grasslands on the surrounding hills. 
+        The No of plant nurseries in the area offer a variety of plants incl mango trees and floral plants. 
+        Biodiversity restoration projs are also underway in Dehu Road focussing on restoring native species and enhancing local ecosystem.
+    </sys:String>
+
+    <!--Weather Secition-->
+    <sys:String x:Key="About_Weather_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Weather
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The climate of Dehu Road is generally tropical monsoon with distinct summer, monsoon and winter seasons.
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● Summer.
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_1-1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The summer season extends from March to early June  where temp ranges from 25 - 35 °C and the climate is generally hot and dry.
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● Monsoon.
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_2-1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Monsoon season in Dehu Road typically starts in mid June and extends till September with Jul and Aug being the wettest months.  This season experiences heavy rainfall and high humidity.
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● Winter.
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_3-1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Winter in Dehu Road is characterized by cool and pleasant weather with avg temp ranging from 15°C to 28 °C. The coldest months are Dec and Jan with min temp sometimes dropping to around 6°C particularly at night.
+    </sys:String>
+
+    <!--Location Secition-->
+    <sys:String x:Key="About_Location_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Location
+    </sys:String>
+    <sys:String x:Key="About_Location_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dehu Rd is loc approx 27 kms from Pune and is adjacent to the township of Nigdi which comes under Pimpri Chinchwad Municipal Corporation. This locality is experiencing rapid economic and industrial growth. The civil mkt of Nigdi, which is approx seven kms from Dehu stn, is well developed and capb of mtg all the reqmts of the mil population at Dehu Rd. The stn is well connected by rail as well as rd. NH 4 also passes through the Cantt which connects Pune with Mumbai.  ‘Bangalore Bypass’ passes through the military land thus dividing the Cantt in three distinct pockets. Road connecting Dehu village, which is of religious importance.
+    </sys:String>
+
+    <!--Cantt Bd Secition-->
+    <sys:String x:Key="About_Cantt Bd_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Cantt Bd
+    </sys:String>
+    <sys:String x:Key="About_Cantt Bd_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The Cantt Bd was est in the yr 1958. It is administered by the President Cannt Bd i.e. the Stn Cdr, Dehu Mil Cantt through the CEO. At present the bd has only three members, Cdr as President Cantt Bd, CEO as member Secretary and a nominated Political Rep.
+    </sys:String>
+
+    <!--Land Secition-->
+    <sys:String x:Key="About_Land Holding_Mgt_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Land Holding/ Mgt
+    </sys:String>
+    <sys:String x:Key="About_Land Holding_Mgt_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        As per DEO land record, the land holding is as under :-
+    </sys:String>
+
+    <!--Land Table Secition-->
+    <!--Row 0-->
+    <sys:String x:Key="About_LandTable_C0_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        S.No
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Land Cat
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Land (In Acres)
+    </sys:String>
+    
+    <!--Row 1-->
+    <sys:String x:Key="About_LandTable_C0_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A-1
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4812.742
+    </sys:String>
+
+    <!--Row 2-->
+    <sys:String x:Key="About_LandTable_C0_R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A-2
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1483.787
+    </sys:String>
+
+    <!--Row 3-->
+    <sys:String x:Key="About_LandTable_C0_R3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        B-1
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        29.384
+    </sys:String>
+
+    <!--Row 4-->
+    <sys:String x:Key="About_LandTable_C0_R4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        B-2
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        168.947
+    </sys:String>
+
+    <!--Row 5-->
+    <sys:String x:Key="About_LandTable_C0_R5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        B-3
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        36.438
+    </sys:String>
+
+    <!--Row 6-->
+    <sys:String x:Key="About_LandTable_C0_R6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        B-4
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        21.224
+    </sys:String>
+
+    <!--Row 7-->
+    <sys:String x:Key="About_LandTable_C0_R7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        C
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5.01
+    </sys:String>
+
+    <!--Row 8-->
+    <sys:String x:Key="About_LandTable_C0_R8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        8
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Civil Area
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        319.764
+    </sys:String>
+    
+    <!--Row 9-->
+    <sys:String x:Key="About_LandTable_C0_R9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        9
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        9038.2881
+    </sys:String>
+    
+    <!--Population section-->
+    <sys:String x:Key="About_Population_Title_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Population
+    </sys:String>
+    <sys:String x:Key="About_Population_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Population of Dehu Mil Cantt is as under :-
+    </sys:String>
+    
+    <!--Table Section-->
+    <!--Row 1-->
+    <sys:String x:Key="About_PopulationTable_C0_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Offer
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C1_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        JCO
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C2_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        OR
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C3_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dependents
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C4_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Civ Employees and Dependents
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C5_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Grant Total
+    </sys:String>
+    
+    <!--Row 2-->
+    <sys:String x:Key="About_PopulationTable_C0_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        92
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C1_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        201
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C2_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2148
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C3_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7329
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C4_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        9459
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C5_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        19231
+    </sys:String>
+    
+    <!--Green Section-->
+    <sys:String x:Key="About_Green_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Significance of Green Station to Dehu Mil Cantt
+    </sys:String>
+    <sys:String x:Key="About_Green_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The concept of a “Green Station” to Dehu Mil Cantt holds significant imp for several reasons, encompassing environmental, social and economic aspects. Here are the key points highlighting the imp of a Green Station in this region:-
+    </sys:String>
+    <sys:String x:Key="About_Green_Envo" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● Environmental Sustainability.
+    </sys:String>
+    <sys:String x:Key="About_Green_Envo_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        It can be achieved by implementing the fwg measures:-
+    </sys:String>
+    <sys:String x:Key="About_Green_Pollution" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● Pollution Reduction
+    </sys:String>
+    <sys:String x:Key="About_Green_Pollution_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A Green Stn focuses on reducing pollution by incorporating eco-friendly practices such as use of renewable energy sources, waste mgt sys and green tn options.
+    </sys:String>
+    <sys:String x:Key="About_Green_Energy" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Energy Efficiency.
+    </sys:String>
+    <sys:String x:Key="About_Green_Energy_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Implementing energy-efficient technologies and infrastructure and reliance on non-renewable energy sources reduces the overall carbon footprint.
+    </sys:String>
+    <sys:String x:Key="About_Green_Bio" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Biodiversity Conservation.
+    </sys:String>
+    <sys:String x:Key="About_Green_Bio_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Instituting measures like Green Spaces and landscaping not only supports local biodiversity by providing habitats for various plant and animal species but also promotes ecological bal in a stn.
+    </sys:String>
+    <sys:String x:Key="About_Green_Water" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Water Conservation.
+    </sys:String>
+    <sys:String x:Key="About_Green_Water_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Fwg measures may be instituted:-
+    </sys:String>
+    <sys:String x:Key="About_Green_RainWater" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Rainwater Harvesting.
+    </sys:String>
+    <sys:String x:Key="About_Green_RainWater_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Integrating rainwater harvesting sys helps in conserving water, reducing dependency on external water  sources and addressing water scarcity issues, esp during droughts in the Cantt.
+    </sys:String>
+    <sys:String x:Key="About_Green_Effi" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Efficient Water Management.
+    </sys:String>
+    <sys:String x:Key="About_Green_Effi_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The  use  of  water-efficient  fixtures and recycling grey water within  the  stn reduces  water wastage and also ensures sustained water availability.
+    </sys:String>
+    <sys:String x:Key="About_Green_Wast" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Waste Management.
+    </sys:String>
+    <sys:String x:Key="About_Green_Wast_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        It can be achieved by :-
+    </sys:String>
+    <sys:String x:Key="About_Green_Seg" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Segregation and Recycling.
+    </sys:String>
+    <sys:String x:Key="About_Green_Seg_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A Green  Stn  promotes  segregation of waste at source, facilitating recycling and reducing the amt of waste sent to landfills.
+    </sys:String>
+    <sys:String x:Key="About_Green_Comp" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Composting.
+    </sys:String>
+    <sys:String x:Key="About_Green_Comp_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Organic waste converted into compost can be used for landscaping and gardening thus, closing the loop on waste mgmt.
+    </sys:String>
+    <sys:String x:Key="About_Green_Health" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Health and well-being.
+    </sys:String>
+    <sys:String x:Key="About_Green_Health_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        This can be achieved by ensuring the fwg:-
+    </sys:String>
+    <sys:String x:Key="About_Green_Imp" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Improved Air Quality.
+    </sys:String>
+    <sys:String x:Key="About_Green_Imp_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Reduced emissions and increased green cover will lead to better air quality, contributing to  the  health  and  well-being  of residents and visitors.
+    </sys:String>
+    <sys:String x:Key="About_Green_Rec" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Recreational Spaces.
+    </sys:String>
+    <sys:String x:Key="About_Green_Rec_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Green spaces and parks within the Stn provides recreational   area   for   phy  activities,  relaxation   and   social   interactions thereby, enhancing the quality of life.
+    </sys:String>
+    <sys:String x:Key="About_Green_Edu" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Educational and Awareness Opportunities
+    </sys:String>
+    <sys:String x:Key="About_Green_Edu_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        These can be accorded to the residents by providing the fwg :-
+    </sys:String>
+    <sys:String x:Key="About_Green_EnvoEdu" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Environmental Education.
+    </sys:String>
+    <sys:String x:Key="About_Green_EnvoEdu_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A    Green    Stn   serves  as a model for sustainable practices and not only provides educational   opportunities  to tps and their families but also to visitors  to   learn  about  envt conservation and sustainability.
+    </sys:String>
+    <sys:String x:Key="About_Green_Com" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Community Engagement.
+    </sys:String>
+    <sys:String x:Key="About_Green_Com_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Involving the community in green initiatives fosters a sense of responsibility and encourages active participation in maintaining and promoting a sustainable envt.
+    </sys:String>
+    <sys:String x:Key="About_Green_Setting" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Setting a Precedent.
+    </sys:String>
+    <sys:String x:Key="About_Green_Setting_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        By adopting green practices, Dehu Mil Cantt can set a precedent for other Cantts and urban areas to emulate the same and also inspire them towards  widespread  adoption  of sustainable practices.
+    </sys:String>
+    <sys:String x:Key="About_Green_Enha" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Enhanced Aesthetics and Livability.
+    </sys:String>
+    <sys:String x:Key="About_Green_Enha_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Green infrastructure    including   landscaped 	gardens, tree-lined streets, and green roofs, enhances the visual appeal of the Cantt, making it more attractive to residents and visitors. The overall livability of the of the Cantt is improved with better air quality, reduced noise pollution and more recreational spaces, making it a desirable place to live and work.
+    </sys:String>
+
+    <!--Initiatives Pages-->
+    <sys:String x:Key="Initi_WaterCon_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Water Conservation
+    </sys:String>
+    <sys:String x:Key="Initi_WaterCon_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Green Stn initiatives at Dehu Mil Cantt are designed to promote sustainability, enhance environmental conservation and improve the quality of life for soldiers and families. These initiatives encompass various aspects, such as energy efficiency, waste mgt, water conservation and community engagement. These initiatives contribute to creating a healthier, more resilient and sustainable community, setting a benchmark for other Cantts to follow. Some of the key Green Stn initiatives adopted by Dehu Mil Cantt are as given in succeeding paras
+    </sys:String>
+    <sys:String x:Key="Initi_RainWater_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1.Rain Water Harvasting incl Jal Sanchay Jan Bhagidari.
+    </sys:String>
+    <sys:String x:Key="Initi_RainWater_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A block of houses each at family quarters complex viz Sarvatra Nagar, Ashok Nagar and Garden City in Dehu Road Stn has been constr with Rain Water Harvesting Pits channelizing the rain water from the roof into the grnd therby, incr the grnd water table.
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Central Rain Water Harvesting Projects.
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Due to high soil porosity, Central Rain Water Harvesting is not feasible in Dehu Road Station, however the Lake at Garden City has been devp as a central rain water harvesting proj as water from almost all places in the stn due to natural topographic gradient gets accumulated in this lake.
+    </sys:String>
+    
+    <!--Table 1-->
+    <!--Row 1-->
+    <sys:String x:Key="Initi_CentralRain_C0R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        S.NO
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C1R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Type of Work
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C2R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Cost of Work (in Lakhs)
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C3R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Remarks
+    </sys:String>
+    
+    <!--Row 2-->
+    <sys:String x:Key="Initi_CentralRain_C0R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C1R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        LBW
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C2R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        44.44
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C3R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWH in Garden City MAP Area
+    </sys:String>
+
+    <!--Row 3-->
+    <sys:String x:Key="Initi_CentralRain_C0R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C1R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        05 x Rev Wks
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C2R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        43.50
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C3R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWH in Garden City MAP Area
+    </sys:String>
+
+    <sys:String x:Key="Initi_AreaCov_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2. Area Covered by Rain Water Harvesting.
+    </sys:String>
+    <sys:String x:Key="Initi_AreaCov_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Large scale afforestation drive has been carried out on the vast expanse of vacant defence land along with various RWH projects which make it up to about 25% of the total station area.  RWH  wks  sanctioned  for  Dehu  Mil  Cantt  for  the  FY  2025-26  are as under.
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3. Amrit Sarovar Yojna/ Creation of Artificial Pond.
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        In the Station, a total of five (05) ponds have been developed under Amrit Sarovar Yojna.  Natural rain water is channelized to fill the ponds.  The ponds are utilized for the following:-
     </sys:String>
 
 </ResourceDictionary>

@@ -17,12 +17,12 @@
         <!-- Header -->
         <Border Background="#FFF9E5" CornerRadius="4" Padding="12,8" Margin="0,0,0,20">
             <StackPanel Orientation="Horizontal">
-                <Rectangle Fill="#FFA500" Width="4" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
+                <Rectangle Fill="#d80f13" Width="4" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
                 <TextBlock Text="Photo Gallery"
                            VerticalAlignment="Center"
                            FontSize="20"
                            FontWeight="Bold"
-                           Foreground="#F4A300"/>
+                           Foreground="#d80f13"/>
             </StackPanel>
         </Border>
 
@@ -31,19 +31,19 @@
             <WrapPanel Orientation="Horizontal" ItemWidth="200" ItemHeight="200" Margin="0" HorizontalAlignment="Center">
                 <!-- Repeat Image items -->
                 <Border CornerRadius="12" Margin="8" ClipToBounds="True">
-                    <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Rectangle 126.png" Stretch="UniformToFill"/>
+                    <Image Source="pack://application:,,,/Images/Rectangle 126.png" Stretch="UniformToFill"/>
                 </Border>
                 <Border CornerRadius="12" Margin="8" ClipToBounds="True">
-                    <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Rectangle 127.png" Stretch="UniformToFill"/>
+                    <Image Source="pack://application:,,,/Images/Rectangle 127.png" Stretch="UniformToFill"/>
                 </Border>
                 <Border CornerRadius="12" Margin="8" ClipToBounds="True">
-                    <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Rectangle 128.png" Stretch="UniformToFill"/>
+                    <Image Source="pack://application:,,,/Images/Rectangle 128.png" Stretch="UniformToFill"/>
                 </Border>
                 <Border CornerRadius="12" Margin="8" ClipToBounds="True">
-                    <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Rectangle 129.png" Stretch="UniformToFill"/>
+                    <Image Source="pack://application:,,,/Images/Rectangle 129.png" Stretch="UniformToFill"/>
                 </Border>
                  <Border CornerRadius="12" Margin="8" ClipToBounds="True">
-                    <Image Source="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Rectangle 130.png" Stretch="UniformToFill"/>
+                    <Image Source="pack://application:,,,/Images/Rectangle 130.png" Stretch="UniformToFill"/>
                 </Border>
                 <!-- Add more as needed -->
             </WrapPanel>

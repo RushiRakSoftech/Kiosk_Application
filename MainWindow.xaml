@@ -54,10 +54,10 @@
         <StackPanel Orientation="Horizontal" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="0,40,0,0">
 
             <!-- Back Button -->
-            <Button Width="30" Height="30" BorderBrush="#C8102E" BorderThickness="1" Background="White" Cursor="Hand" Click="BackButton_Click">
+            <Button Width="30" Height="30" BorderBrush="White" BorderThickness="1" Background="White" Cursor="Hand" Click="BackButton_Click">
                 <Viewbox Width="14" Height="14">
                     <Path Data="M 10,1 L 2,9 L 10,17"
-                          Stroke="#C8102E"
+                          Stroke="#D80027"
                           StrokeThickness="2"
                           StrokeEndLineCap="Round"
                           StrokeStartLineCap="Round"
