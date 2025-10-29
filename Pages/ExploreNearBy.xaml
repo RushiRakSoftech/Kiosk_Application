@@ -7,96 +7,97 @@
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Title="ExploreNearBy">
-
-    <Grid Background="#f1f3f5">
+    <ScrollViewer VerticalScrollBarVisibility="Hidden" PanningMode="VerticalOnly">
+        <Grid Background="#f1f3f5">
         <ScrollViewer VerticalScrollBarVisibility="Auto">
-            <StackPanel Margin="10">
+        <StackPanel Margin="10">
 
-                <!-- Section: Nearby Places to Visit -->
-                <Border Background="White" CornerRadius="8" Padding="10" Margin="0,0,0,10">
-                    <StackPanel Orientation="Horizontal">
-                        <Rectangle Fill="#d80f13" Width="4" RadiusX="2" RadiusY="2" VerticalAlignment="Center" Margin="0,0,8,0"/>
-                        <TextBlock Text="Nearby Places to visit" FontSize="18" FontWeight="Bold" Foreground="#d80f13"/>
+            <!-- Section: Nearby Places to Visit -->
+                    <Border Background="White" CornerRadius="6" Padding="10" Margin="0,0,0,20">
+                        <StackPanel Orientation="Horizontal">
+                            <Rectangle Width="4" Fill="#d80f13" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
+                            <TextBlock Text="{DynamicResource Explor_1}"
+                                FontSize="22"
+                                FontWeight="Bold"
+                                Foreground="#d80f13"
+                                VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+
+                    <WrapPanel ItemWidth="200" ItemHeight="180" Margin="0,0,0,20">
+                <!-- Card 1 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel Tag="Ganpati" MouseLeftButtonDown="StackPanel_Click" Cursor="Hand">
+                        <Image x:Name="Ganpati"  Height="120" Stretch="UniformToFill" ClipToBounds="True" Margin="0,0,0,5" />
+                        <TextBlock Text="{DynamicResource Ganpati}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
                     </StackPanel>
                 </Border>
 
-                <WrapPanel ItemWidth="200" ItemHeight="180" Margin="0,0,0,20">
-                    <!-- Card 1 -->
-                    <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
-                        <StackPanel>
-                            <Image Source="pack://application:,,,/Images/ExploreNearBy/Sinhagarh.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True" 
-                           Margin="0,0,0,5" 
-                           />
-                            <TextBlock Text="Sinhgad Fort" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
-                        </StackPanel>
-                    </Border>
-
-                    <!-- Card 2 -->
-                    <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
-                        <StackPanel>
-                            <Image Source="pack://application:,,,/Images/ExploreNearBy/pawana.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
-                           />
-                            <TextBlock Text="Pawana Lake" FontWeight="SemiBold"/>
-                        </StackPanel>
-                    </Border>
-
-                    <!-- Card 3 -->
-                    <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
-                        <StackPanel>
-                            <Image Source="pack://application:,,,/Images/ExploreNearBy/Karla.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
-                          />
-                            <TextBlock Text="Karla Budha Caves" FontWeight="SemiBold"/>
-                        </StackPanel>
-                    </Border>
-
-                    <!-- Card 4 -->
-                    <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
-                        <StackPanel>
-                            <Image Source="pack://application:,,,/Images/ExploreNearBy/ganpati.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
-                           />
-                            <TextBlock Text="Shree Dagadusheth Ganesh M..." FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
-                        </StackPanel>
-                    </Border>
-                </WrapPanel>
-
-                <!-- Section: Nearby Banks -->
-                <Border Background="White" CornerRadius="8" Padding="10" Margin="0,0,0,10">
-                    <StackPanel Orientation="Horizontal">
-                        <Rectangle Fill="#FFC107" Width="4" RadiusX="2" RadiusY="2" VerticalAlignment="Center" Margin="0,0,8,0"/>
-                        <TextBlock Text="Nearby Banks" FontSize="18" FontWeight="Bold" Foreground="#d80f13"/>
+                <!-- Card 2 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel Tag="Karla" MouseLeftButtonDown="StackPanel_Click" Cursor="Hand">
+                        <Image x:Name="Karla" Height="120" Stretch="UniformToFill" ClipToBounds="True"/>
+                        <TextBlock Text="{DynamicResource Karla}" FontWeight="SemiBold"/>
                     </StackPanel>
                 </Border>
 
-                <WrapPanel ItemWidth="200" ItemHeight="180">
-                    <!-- Bank 1 -->
-                    <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
-                        <StackPanel>
-                            <Image Source="pack://application:,,,/Images/ExploreNearBy/icici.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
-                           />
-                            <TextBlock Text="ICICI Bank" FontWeight="SemiBold"/>
+                <!-- Card 3 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel Tag="Pawana" MouseLeftButtonDown="StackPanel_Click" Cursor="Hand">
+                         <Image x:Name="Pawana" Height="120" Stretch="UniformToFill" ClipToBounds="True"/>
+                         <TextBlock Text="{DynamicResource Pawana}" FontWeight="SemiBold"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Card 4 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel Tag="Sinhagad" MouseLeftButtonDown="StackPanel_Click" Cursor="Hand">
+                        <Image x:Name="Sinhagad" Height="120" Stretch="UniformToFill" ClipToBounds="True"/>
+                        <TextBlock Text="{DynamicResource Sinhagad}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                    </StackPanel>
+                </Border>
+            </WrapPanel>
+
+            <!-- Section: Nearby Banks -->
+                    <Border Background="White" CornerRadius="6" Padding="10" Margin="0,0,0,20">
+                        <StackPanel Orientation="Horizontal">
+                            <Rectangle Width="4" Fill="#d80f13" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
+                            <TextBlock Text="{DynamicResource Explor_2}"
+                                FontSize="22"
+                                FontWeight="Bold"
+                                Foreground="#d80f13"
+                                VerticalAlignment="Center"/>
                         </StackPanel>
                     </Border>
 
-                    <!-- Bank 2 -->
-                    <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
-                        <StackPanel>
-                            <Image Source="pack://application:,,,/Images/ExploreNearBy/hdfc.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
-                           />
-                            <TextBlock Text="HDFC Bank" FontWeight="SemiBold"/>
-                        </StackPanel>
-                    </Border>
+                    <WrapPanel ItemWidth="200" ItemHeight="180">
+                <!-- Bank 1 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel>
+                        <Image x:Name="ICICI"  Height="120" Stretch="UniformToFill" ClipToBounds="True"/>
+                                <TextBlock Text="{DynamicResource ICICI}" FontWeight="SemiBold"/>
+                    </StackPanel>
+                </Border>
 
-                    <!-- Bank 3 -->
-                    <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
-                        <StackPanel>
-                            <Image Source="pack://application:,,,/Images/ExploreNearBy/IndianBank.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True"
-                          />
-                            <TextBlock Text="Indian Bank ATM" FontWeight="SemiBold"/>
-                        </StackPanel>
-                    </Border>
-                </WrapPanel>
+                <!-- Bank 2 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel>
+                        <Image x:Name="HDFC"  Height="120" Stretch="UniformToFill" ClipToBounds="True"/>
+                                <TextBlock Text="{DynamicResource HDFC}" FontWeight="SemiBold"/>
+                    </StackPanel>
+                </Border>
 
-            </StackPanel>
-        </ScrollViewer>
+                <!-- Bank 3 -->
+                <Border CornerRadius="8" Background="White" BorderBrush="#EEE" BorderThickness="1" Margin="8" Padding="5">
+                    <StackPanel>
+                        <Image x:Name="Indian" Height="120" Stretch="UniformToFill" ClipToBounds="True"/>
+                                <TextBlock Text="{DynamicResource IndianBank}" FontWeight="SemiBold"/>
+                    </StackPanel>
+                </Border>
+            </WrapPanel>
+
+        </StackPanel>
+    </ScrollViewer>
     </Grid>
+    </ScrollViewer>
 </Page>

@@ -4,13 +4,13 @@
              x:Name="Root">
 
              <Grid>
-            <Button Height="60" Width="350" FontSize="18" HorizontalContentAlignment="Center" Margin="0,5" Padding="10" Click="Button_Click">
+            <Button Height="80" Width="450" FontSize="23" HorizontalContentAlignment="Left" Margin="0,15" Padding="20" Click="Button_Click">
                 <Button.Template>
                     <ControlTemplate TargetType="Button">
                         <Border Background="{TemplateBinding Background}"
                                 BorderBrush="{TemplateBinding BorderBrush}"
                                 BorderThickness="{TemplateBinding BorderThickness}"
-                                CornerRadius="15"> <!-- Adjust for desired roundness -->
+                                CornerRadius="40"> <!-- Adjust for desired roundness -->
                             <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
                                               VerticalAlignment="{TemplateBinding VerticalContentAlignment}"/>
                         </Border>
@@ -19,13 +19,13 @@
                 
              <Button.Background>
                     <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
-                    <GradientStop Color="#cb3437" Offset="0"/>
-                    <GradientStop Color="#cb3437" Offset="1"/>
+                        <GradientStop Color="#D70E13" Offset="0"/>
+                        <GradientStop Color="#D70E13" Offset="1"/>
                     </LinearGradientBrush>
                 </Button.Background>
              <Button.Foreground>White</Button.Foreground>
              <StackPanel Orientation="Horizontal">
-                <Path x:Name="icon" RenderTransformOrigin="0.5,0.5" Height="30" Width="30" Stretch="Uniform" Fill="White" Data="{Binding Icon, RelativeSource={RelativeSource AncestorType=UserControl}}">
+                <Path x:Name="icon" RenderTransformOrigin="0.5,0.5" Margin="50,0,0,0" Height="30" Width="30" Stretch="Uniform" Fill="White" Data="{Binding Icon, RelativeSource={RelativeSource AncestorType=UserControl}}">
                             <Path.RenderTransform>
                                 <ScaleTransform ScaleY="-1"/> <!-- flips vertically -->
                             </Path.RenderTransform>

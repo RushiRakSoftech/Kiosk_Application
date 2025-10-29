@@ -8,110 +8,339 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="EcoProjects">
 
-    <Grid Margin="0,0,0,-461">
-        <Grid.RowDefinitions>
-            <RowDefinition Height="849*"/>
-            <RowDefinition Height="62*"/>
-        </Grid.RowDefinitions>
+    <ScrollViewer VerticalScrollBarVisibility="Hidden" PanningMode="VerticalOnly">
 
-        <!--<TextBlock Text="Initiatives" FontFamily="ubuntu" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#FFB197FC" FontSize="60" FontWeight="Bold"/>-->
+        <StackPanel Margin="20">
 
-        <!-- Margin="0,0,-13,-158" -->
+            <!-- Header -->
+            <Border Background="White" CornerRadius="6" Padding="10" Margin="0,0,0,20">
+                <StackPanel Orientation="Horizontal">
+                    <Rectangle Width="4" Fill="#d80f13" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
+                    <TextBlock Text="{DynamicResource EcoProjectsButton}"
+               FontSize="22"
+               FontWeight="Bold"
+               Foreground="#d80f13"
+               VerticalAlignment="Center"/>
+                </StackPanel>
+            </Border>
 
-        <ScrollViewer VerticalScrollBarVisibility="Auto" Grid.RowSpan="2">
-            <StackPanel Margin="20">
+            <Border Background="White" Padding="10" CornerRadius="5">
+                <StackPanel>
 
-                <Border Background="White" Padding="10" CornerRadius="5" Height="913">
-                    <StackPanel>
-                        <TextBlock Text="Water Conservation" FontSize="24" FontWeight="Bold" Foreground="#d80f13" Background="White" />
-                        <TextBlock TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0">
-                        Green Stn initiatives at Dehu Mil Cantt are designed to promote sustainability, enhance environmental conservation and improve the quality of life for soldiers and families. These initiatives encompass various aspects, such as energy efficiency, waste mgt, water conservation and community engagement. These initiatives contribute to creating a healthier, more resilient and sustainable community, setting a benchmark for other Cantts to follow. Some of the key Green Stn initiatives adopted by Dehu Mil Cantt are as given in succeeding paras
-                        </TextBlock>
-                        <TextBlock TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0">
-                        1.Rain Water Harvasting incl Jal Sanchay Jan Bhagidari.
-                        </TextBlock>
-                        <TextBlock TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0">
-                        A block of houses each at family quarters complex viz Sarvatra Nagar, Ashok Nagar and Garden City in Dehu Road Stn has been constr with Rain Water Harvesting Pits channelizing the rain water from the roof into the grnd therby, incr the grnd water table.
-                        </TextBlock>
-                        <!--Image Row-->
-                        <Grid>
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="50*"/>
-                                <ColumnDefinition Width="96*"/>
-                            </Grid.ColumnDefinitions>
+                    <TextBlock Text="{DynamicResource Echo_Title}" FontSize="24" FontWeight="Bold" Foreground="#d80f13" Background="White" />
+                    <TextBlock Text="{DynamicResource Echo_Title_2}" FontSize="15" FontWeight="Bold" Background="White" />
+                    <TextBlock Text="{DynamicResource Echo_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Info_2}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Info_3}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
 
-                            <!--Image1-->
-                            <Border Grid.Column="0" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
-                                <Image Source="pack://application:,,,/Images/feature.jpg" Stretch="Fill"/>
-                            </Border>
+                    <!--Image Row-->
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
 
-                            <!--Image2-->
-                            <Border Grid.Column="1" CornerRadius="20" Margin="10,10,220,10" ClipToBounds="True">
-                                <Image Source="pack://application:,,,/Images/Government.jpg" Stretch="Fill"/>
-                            </Border>
-                        </Grid>
-                        <TextBlock TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0">
-                        Central Rain Water Harvesting Projects.
-                        </TextBlock>
-                        <TextBlock TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0">
-                        Due to high soil porosity, Central Rain Water Harvesting is not feasible in Dehu Road Station, however the Lake at Garden City has been devp as a central rain water harvesting proj as water from almost all places in the stn due to natural topographic gradient gets accumulated in this lake.
-                        </TextBlock>
-                        <Grid>
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="50*"/>
-                                <ColumnDefinition Width="96*"/>
-                            </Grid.ColumnDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
 
-                            <Border Grid.Column="0" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
-                                <Image Source="pack://application:,,,/Images/feature.jpg" Stretch="Fill"/>
-                            </Border>
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="FoothPath_F" Stretch="Fill"/>
+                        </Border>
 
-                            <Border Grid.Column="1" CornerRadius="20" Margin="10,10,220,10" ClipToBounds="True">
-                                <Image Source="pack://application:,,,/Images/Government.jpg" Stretch="Fill"/>
-                            </Border>
-                        </Grid>
-                        <Grid Margin="10">
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="10*"/>
-                                <ColumnDefinition Width="20*"/>
-                                <ColumnDefinition Width="30*"/>
-                                <ColumnDefinition Width="30*"/>
-                            </Grid.ColumnDefinitions>
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="FoothPath_S" Stretch="Fill"/>
+                        </Border>
 
-                            <Grid.RowDefinitions>
-                                <RowDefinition Height="25"/>
-                                <RowDefinition Height="25"/>
-                                <RowDefinition Height="25"/>
-                            </Grid.RowDefinitions>
+                        <!--Image3-->
+                        <Border Grid.Row="1" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="FoothPath_T" Stretch="Fill"/>
+                        </Border>
 
-                            <TextBlock Grid.Row="0" Grid.Column="0" Text="S.NO" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" TextAlignment="Center" Background="#FFF8E1" Width="82" Height="25"/>
-                            <TextBlock Grid.Column="1" Text="Type of Work" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="152" Height="25"/>
-                            <TextBlock Grid.Column="2" Text="Cost of Work (in Lakhs)" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="234" Height="25"/>
-                            <TextBlock Grid.Column="3" Text="Remarks" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="235" Height="25"/>
-                            <TextBlock Grid.Row="1" Grid.Column="0" Text="1" VerticalAlignment="Center" HorizontalAlignment="Center" Height="18"/>
-                            <TextBlock Grid.Row="1"  Grid.Column="1" Text="LBW" VerticalAlignment="Center" HorizontalAlignment="Center" Width="152" Height="18"/>
-                            <TextBlock Grid.Row="1"  Grid.Column="2" Text="44.44" VerticalAlignment="Center" HorizontalAlignment="Center" Width="234" Height="18"/>
-                            <TextBlock Grid.Row="1"  Grid.Column="3" Text="RWH in Garden City MAP Area" VerticalAlignment="Center" HorizontalAlignment="Center" Width="235" Height="18"/>
-                            <TextBlock Grid.Row="2" Grid.Column="0" Text="2" VerticalAlignment="Center" HorizontalAlignment="Center" Height="18"/>
-                            <TextBlock Grid.Row="2"  Grid.Column="1" Text="05 x Rev Wks" VerticalAlignment="Center" HorizontalAlignment="Center" Width="152" Height="18"/>
-                            <TextBlock Grid.Row="2"  Grid.Column="2" Text="43.50" VerticalAlignment="Center" HorizontalAlignment="Center" Width="234" Height="18"/>
-                            <TextBlock Grid.Row="2"  Grid.Column="3" Text="RWH in Garden City MAP Area" VerticalAlignment="Center" HorizontalAlignment="Center" Width="235" Height="18"/>
-                        </Grid>
-                        <TextBlock TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0">
-                        2. Area Covered by Rain Water Harvesting.
-                        </TextBlock>
-                        <TextBlock TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0">
-                        Large scale afforestation drive has been carried out on the vast expanse of vacant defence land along with various RWH projects which make it up to about 25% of the total station area.  RWH  wks  sanctioned  for  Dehu  Mil  Cantt  for  the  FY  2025-26  are as under.
-                        </TextBlock>
-                        <TextBlock TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0">
-                        3. Amrit Sarovar Yojna/ Creation of Artificial Pond.
-                        </TextBlock>
-                        <TextBlock TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0">
-                        In the Station, a total of five (05) ponds have been developed under Amrit Sarovar Yojna.  Natural rain water is channelized to fill the ponds.  The ponds are utilized for the following:-
-                        </TextBlock>
-                    </StackPanel>
-                </Border>
-            </StackPanel>
-        </ScrollViewer>
-    </Grid>
+                        <!--Image4-->
+                        <Border Grid.Row="1" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="BusStand" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Echo_Afforestation_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Afforestation_Info_1}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Afforestation_Info_2}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Afforestation_Info_3}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="Firastation_F" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="Firastation_S" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image3-->
+                        <Border Grid.Row="1" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="Firastation_T" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image4-->
+                        <Border Grid.Row="1" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="Firastation_Fo" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Echo_Flowering_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Flowering_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <TextBlock Text="{DynamicResource Echo_Flowering_List_1}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Flowering_List_2}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Flowering_List_3}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Flowering_List_4}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Flowering_List_5}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Flowering_List_6}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="Flowering_F" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="Flowering_S" Stretch="Fill"/>
+                        </Border>
+
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Echo_Nursery_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Nursery_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <TextBlock Text="{DynamicResource Echo_Kitchen_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Kitchen_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="Garden_F" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="Garden_S" Stretch="Fill"/>
+                        </Border>
+
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Echo_RenewableEnergy_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_RenewableEnergy_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <Grid>
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" CornerRadius="20" HorizontalAlignment="Center" Margin="300,10,300,10" ClipToBounds="True">
+                            <Image x:Name="REnergy_F" Stretch="Fill"/>
+                        </Border>
+
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Echo_Ini_RenewableEnergy_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Ini_RenewableEnergy_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="REnergy_S" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="REnergy_T" Stretch="Fill"/>
+                        </Border>
+
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Echo_Solar_Gag_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Solar_Gag_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Solar_Gag_Info_1}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Solar_Gag_Info_2}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Solar_Gag_Info_3}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <!--Image Row-->
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="SolarGeyseer" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="SolarCatEye" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image3-->
+                        <Border Grid.Row="1" Grid.Column="1"  CornerRadius="20" Margin="300,0,300,0" HorizontalAlignment="Center" ClipToBounds="True">
+                            <Image x:Name="SolarStreetLights" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Echo_Dev_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Dev_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <TextBlock Text="{DynamicResource Echo_Dev_List_1}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Dev_List_2}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Dev_List_3}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Dev_List_4}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Dev_List_5}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Dev_List_6}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Dev_List_7}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Dev_List_8}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Dev_List_9}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="PlayGround_F" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="PlayGround_S" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image3-->
+                        <Border Grid.Row="1" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="PlayGround_T" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image4-->
+                        <Border Grid.Row="1" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="PlayGround_Fo" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Echo_Dev_Info_1}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Dev_Info_2}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="SkatingTrack" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="Tracking" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Echo_Solar_Gag_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Solar_Gag_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Solar_Gag_Info_1}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Echo_Solar_Gag_Info_2}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                </StackPanel>
+            </Border>
+        </StackPanel>
+        
+    </ScrollViewer>
+    
 </Page>

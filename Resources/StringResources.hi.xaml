@@ -11,46 +11,1280 @@
         भाषा चुनें:
     </sys:String>
     <sys:String x:Key="ExploreButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-       स्टेशन का अन्वेषण
+        स्टेशन का अन्वेषण ➜
     </sys:String>
-    <sys:String x:Key="HomeButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        घर
+    <sys:String x:Key="HomeButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;मुख्य पृष्ठ</sys:String>
+    <sys:String x:Key="AboutUsButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;हमारे बारे में</sys:String>
+    <sys:String x:Key="InitiativesButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;पहल</sys:String>
+    <sys:String x:Key="EcoProjectsButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;इको प्रोजेक्ट्स</sys:String>
+    <sys:String x:Key="ExploreNearByButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;आस-पास अन्वेषण करें</sys:String>
+    <sys:String x:Key="EventsButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;घटनाएँ</sys:String>
+    <sys:String x:Key="AccommodationButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;आवास</sys:String>
+    <sys:String x:Key="CommunityEngagementButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;सामुदायिक सहभागिता</sys:String>
+    <sys:String x:Key="StationOverviewButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;स्टेशन अवलोकन</sys:String>
+    <sys:String x:Key="PhotoGalleryButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;फोटो गैलरी</sys:String>
+    <sys:String x:Key="AdministratorButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;प्रशासक</sys:String>
+    <sys:String x:Key="ExitButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;ऐप बंद करें</sys:String>
+
+    <sys:String x:Key="MenuHomeButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">मुख्य पृष्ठ</sys:String>
+    <sys:String x:Key="MenuAboutUsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">हमारे बारे में</sys:String>
+    <sys:String x:Key="MenuInitiativesButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">पहल</sys:String>
+    <sys:String x:Key="MenuEcoProjectsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">इको प्रोजेक्ट्स</sys:String>
+    <sys:String x:Key="MenuExploreNearByButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">आस-पास अन्वेषण करें</sys:String>
+    <sys:String x:Key="MenuEventsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">घटनाएँ</sys:String>
+    <sys:String x:Key="MenuAccommodationButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">आवास</sys:String>
+    <sys:String x:Key="MenuCommunityEngagementButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">सामुदायिक सहभागिता</sys:String>
+    <sys:String x:Key="MenuStationOverviewButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">स्टेशन अवलोकन</sys:String>
+    <sys:String x:Key="MenuPhotoGalleryButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">फोटो गैलरी</sys:String>
+    <sys:String x:Key="MenuAdministratorButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">प्रशासक</sys:String>
+
+    <sys:String x:Key="BackButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        पीछे
     </sys:String>
-    <sys:String x:Key="AboutUsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        हमारे बारे में
-    </sys:String>
-    <sys:String x:Key="InitiativesButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-       पहल
-    </sys:String>
-    <sys:String x:Key="EcoProjectsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-       इको प्रोजेक्ट्स
-    </sys:String>
-    <sys:String x:Key="ExploreNearByButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-       आस-पास अन्वेषण करें
-    </sys:String>
-    <sys:String x:Key="EventsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-      घटनाएँ
-    </sys:String>
-    <sys:String x:Key="AccommodationButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        आवास
-    </sys:String>
-    <sys:String x:Key="CommunityEngagementButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-       सामुदायिक सहभागिता
-    </sys:String>
-    <sys:String x:Key="StationOverviewButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        स्टेशन अवलोकन
-    </sys:String>
-    <sys:String x:Key="PhotoGalleryButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-       फोटो गैलरी
-    </sys:String>
-    <sys:String x:Key="AdministratorButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        प्रशासक
-    </sys:String>
-     <sys:String x:Key="ExitButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        ऐप बंद करें
-    </sys:String>
-    <sys:String x:Key="Aboutus_Histroy_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="About_History_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         इतिहास
     </sys:String>
+    <sys:String x:Key="Explor_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        आसपास घूमने की जगहें
+    </sys:String>
+    <sys:String x:Key="Explor_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        नजदीकी बैंक
+    </sys:String>
+
+    <!--About Page-->
+    <!--History Secition-->
+    <sys:String x:Key="About_History_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू रोड पुणे जिले, महाराष्ट्र का एक छावनी नगर है, जो अपने सुंदर स्थान, ऐतिहासिक महत्व और सुखद जलवायु के लिए जाना जाता है। यह पुणे के बाहरी क्षेत्र में, सह्याद्री पर्वत श्रृंखला की तलहटी में स्थित है।
+    </sys:String>
+    <sys:String x:Key="About_History_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू रोड स्टेशन 1939-42 की अवधि में अस्तित्व में आया था ताकि आयुध और इंजीनियरिंग भंडारों के लिए भंडारण आवास बनाया जा सके और यह पुणे रेलवे स्टेशन से लगभग 27 किमी दूर स्थित है।
+    नवगठित आयुध डिपो जैसे COD, देहू अम्युनिशन डिपो और ऑर्डनेंस डिपो, तालेगांव ने 1942-1948 तक मुख्यालय साउदर्न कमांड के प्रशासनिक और तकनीकी नियंत्रण में स्वतंत्र रूप से कार्य किया।
+    देहू रोड छावनी 1958-59 में स्थापित की गई। स्टेशन मुख्यालय देहू रोड 1978 में उठाया गया। 1994 में, 21 कोर से मुख्यालय 787 (I) AD ब्रिगेड देहू रोड में स्थापित किया गया, जिसमें एक AD रेजिमेंट, AD रेजिमेंट वर्कशॉप और ब्रिगेड सिग्नल कंपनी शामिल थे।
+    जनवरी 2006 में, यूनिट 247 भी इस स्टेशन पर स्थापित की गई। COD मुंबई के विघटन के बाद, TVDP अब COD, देहू रोड के अंतर्गत आ गया है। 
+    इसके अलावा MDC, जोधपुर को इस गठन में शामिल किया गया है और अगस्त 2025 के मध्य तक यह प्रभावी होगा।
+    </sys:String>
+
+    <!--Population Section-->
+    <sys:String x:Key="About_Population_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        जनसंख्या
+    </sys:String>
+    <sys:String x:Key="About_Population_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2011 की जनगणना के अनुसार देहू रोड की जनसंख्या लगभग 50,000 है। जनसंख्या में भारत के विभिन्न राज्यों से लोग शामिल हैं, जिनमें अधिकांश दक्षिण भारतीय राज्य के हैं।
+    </sys:String>
+
+    <!--Terrain and Topography Section-->
+    <sys:String x:Key="About_TerrainAndTopography_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        भू-आकृति और स्थलाकृति
+    </sys:String>
+    <sys:String x:Key="About_TerrainAndTopography_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू रोड का भू-भाग इसकी पहाड़ियों और सह्याद्री पर्वत श्रृंखला की निकटता से पहचाना जाता है। 
+    यह क्षेत्र 600 मीटर से अधिक ऊँचाई पर स्थित है। यह सह्याद्री पर्वत श्रृंखला की पहाड़ियों में स्थित है, 
+    जो अपनी विविध ऊँचाइयों और ढलानों से स्थलाकृति को प्रभावित करता है। देहू रोड की ऊँचाई सुखद जलवायु और विशिष्ट भौगोलिक विशेषताओं में योगदान करती है।
+    </sys:String>
+    <sys:String x:Key="About_TerrainAndTopography_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● नदियाँ और जल निकाय
+    </sys:String>
+    <sys:String x:Key="About_TerrainAndTopography_Info_1-1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू रोड दो दक्षिण-पूर्व दिशा में बहने वाली भीमा नदी की सहायक नदियों के बीच स्थित है, 
+    उत्तर में इंद्रायणी नदी और दक्षिण में पवना नदी।
+    </sys:String>
+    <sys:String x:Key="About_TerrainAndTopography_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● मिट्टी और वनस्पति
+    </sys:String>
+    <sys:String x:Key="About_TerrainAndTopography_Info_2-1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू रोड में मिट्टी और वनस्पति की विविधता है, जो सह्याद्री की पहाड़ियों और इंद्रायणी व पवना नदियों की निकटता से प्रभावित है। 
+    इस क्षेत्र में नदी बेसिनों के साथ जलोढ़ मिट्टी, पहाड़ी क्षेत्रों में लाल बलुई मिट्टी और काली कपास वाली मिट्टी भी पाई जाती है। 
+    यहाँ मिश्रित वनस्पति है जिसमें सूखे पर्णपाती जंगल और आसपास की पहाड़ियों पर घास के मैदान शामिल हैं। 
+    क्षेत्र की कई नर्सरी आम के पेड़ और फूलों वाले पौधे प्रदान करती हैं। 
+    जैव विविधता पुनर्स्थापना परियोजनाएँ भी चल रही हैं, जो देशी प्रजातियों को बहाल करने और स्थानीय पारिस्थितिकी तंत्र को मजबूत करने पर केंद्रित हैं।
+    </sys:String>
+
+    <!--Weather Secition-->
+    <sys:String x:Key="About_Weather_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        मौसम
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू रोड का जलवायु सामान्यतः उष्णकटिबंधीय मानसूनी है, जिसमें ग्रीष्म, वर्षा और शीत ऋतु स्पष्ट रूप से अलग-अलग दिखाई देती हैं।
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● ग्रीष्म ऋतु
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_1-1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ग्रीष्म ऋतु मार्च से जून की शुरुआत तक रहती है। इस दौरान तापमान 25°C से 35°C के बीच रहता है और मौसम सामान्यतः गर्म व शुष्क होता है।
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● वर्षा ऋतु
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_2-1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू रोड में वर्षा ऋतु सामान्यतः जून के मध्य से शुरू होकर सितंबर तक रहती है। जुलाई और अगस्त सबसे अधिक वर्षा वाले महीने होते हैं। इस ऋतु में भारी वर्षा और अधिक आर्द्रता रहती है।
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● शीत ऋतु
+    </sys:String>
+    <sys:String x:Key="About_Weather_Info_3-1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू रोड में शीत ऋतु ठंडे और सुखद मौसम से पहचानी जाती है। औसत तापमान 15°C से 28°C तक रहता है। दिसंबर और जनवरी सबसे ठंडे महीने होते हैं, जब न्यूनतम तापमान रात के समय कभी-कभी लगभग 6°C तक गिर जाता है।
+    </sys:String>
+
+    <!--Location Secition-->
+    <sys:String x:Key="About_Location_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्थान
+    </sys:String>
+    <sys:String x:Key="About_Location_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू रोड पुणे से लगभग 27 किमी दूर स्थित है और पिंपरी चिंचवड़ नगर निगम के अंतर्गत आने वाले निगडी टाउनशिप के पास बसा हुआ है। यह क्षेत्र तीव्र आर्थिक और औद्योगिक विकास का अनुभव कर रहा है। निगडी का नागरिक बाज़ार, जो देहू स्टेशन से लगभग सात किमी दूर है, अच्छी तरह से विकसित है और देहू रोड की सैन्य आबादी की सभी आवश्यकताओं को पूरा करने में सक्षम है। यह स्टेशन रेल और सड़क दोनों से अच्छी तरह जुड़ा हुआ है। राष्ट्रीय राजमार्ग 4 भी छावनी से होकर गुजरता है, जो पुणे को मुंबई से जोड़ता है। 'बैंगलोर बाईपास' सैन्य भूमि से होकर गुजरता है, जिससे छावनी तीन अलग-अलग हिस्सों में बंट जाती है। यह सड़क धार्मिक महत्व वाले देहू गाँव को भी जोड़ती है।
+    </sys:String>
+
+    <!--Cantt Bd Secition-->
+    <sys:String x:Key="About_Cantt Bd_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        छावनी परिषद
+    </sys:String>
+    <sys:String x:Key="About_Cantt Bd_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        छावनी परिषद की स्थापना वर्ष 1958 में की गई थी। इसका प्रशासन अध्यक्ष छावनी परिषद, यानी स्टेशन कमांडर, देहू मिलिट्री छावनी द्वारा मुख्य कार्यकारी अधिकारी (CEO) के माध्यम से किया जाता है। वर्तमान में परिषद में केवल तीन सदस्य हैं – कमांडर अध्यक्ष छावनी परिषद के रूप में, CEO सदस्य सचिव के रूप में और एक नामित राजनीतिक प्रतिनिधि।
+    </sys:String>
+
+    <!--Land Secition-->
+    <sys:String x:Key="About_Land Holding_Mgt_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        भूमि स्वामित्व/ प्रबंधन
+    </sys:String>
+    <sys:String x:Key="About_Land Holding_Mgt_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        DEO भूमि अभिलेख के अनुसार, भूमि स्वामित्व इस प्रकार है :-
+    </sys:String>
+
+    <!--Land Table Secition-->
+    <!--Row 0-->
+    <sys:String x:Key="About_LandTable_C0_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        क्रमांक
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        भूमि श्रेणी
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        भूमि (एकड़ में)
+    </sys:String>
+
+    <!--Row 1-->
+    <sys:String x:Key="About_LandTable_C0_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A-1
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4812.742
+    </sys:String>
+
+    <!--Row 2-->
+    <sys:String x:Key="About_LandTable_C0_R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A-2
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1483.787
+    </sys:String>
+
+    <!--Row 3-->
+    <sys:String x:Key="About_LandTable_C0_R3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        B-1
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        29.384
+    </sys:String>
+
+    <!--Row 4-->
+    <sys:String x:Key="About_LandTable_C0_R4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        B-2
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        168.947
+    </sys:String>
+
+    <!--Row 5-->
+    <sys:String x:Key="About_LandTable_C0_R5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        B-3
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        36.438
+    </sys:String>
+
+    <!--Row 6-->
+    <sys:String x:Key="About_LandTable_C0_R6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        B-4
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        21.224
+    </sys:String>
+
+    <!--Row 7-->
+    <sys:String x:Key="About_LandTable_C0_R7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        C
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5.01
+    </sys:String>
+
+    <!--Row 8-->
+    <sys:String x:Key="About_LandTable_C0_R8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        8
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C1_R8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        नागरिक क्षेत्र
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        319.764
+    </sys:String>
+
+    <!--Row 9-->
+    <sys:String x:Key="About_LandTable_C0_R9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        9
+    </sys:String>
+    <sys:String x:Key="About_LandTable_C2_R9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        9038.2881
+    </sys:String>
+
+    <!--Population section-->
+    <sys:String x:Key="About_Population_Title_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        जनसंख्या
+    </sys:String>
+    <sys:String x:Key="About_Population_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू मिल कैंट की जनसंख्या इस प्रकार है :-
+    </sys:String>
+
+    <!--Table Section-->
+    <!--Row 1-->
+    <sys:String x:Key="About_PopulationTable_C0_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        अधिकारी
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C1_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        जेसीओ
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C2_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        अन्य रैंक (OR)
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C3_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        आश्रित
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C4_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        नागरिक कर्मचारी और आश्रित
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C5_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कुल योग
+    </sys:String>
+
+    <!--Row 2-->
+    <sys:String x:Key="About_PopulationTable_C0_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        92
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C1_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        201
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C2_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2148
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C3_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7329
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C4_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        9459
+    </sys:String>
+    <sys:String x:Key="About_PopulationTable_C5_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        19231
+    </sys:String>
+
+    <!--Green Section-->
+    <sys:String x:Key="About_Green_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू मिल कैंट के लिए ग्रीन स्टेशन का महत्व
+    </sys:String>
+    <sys:String x:Key="About_Green_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू मिल कैंट के लिए “ग्रीन स्टेशन” की अवधारणा कई कारणों से महत्वपूर्ण है, जिसमें पर्यावरणीय, सामाजिक और आर्थिक पहलू शामिल हैं। इस क्षेत्र में ग्रीन स्टेशन के महत्व को दर्शाने वाले मुख्य बिंदु इस प्रकार हैं:-
+    </sys:String>
+    <sys:String x:Key="About_Green_Envo" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● पर्यावरणीय स्थिरता
+    </sys:String>
+    <sys:String x:Key="About_Green_Envo_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        इसे निम्न उपायों को लागू करके प्राप्त किया जा सकता है:-
+    </sys:String>
+    <sys:String x:Key="About_Green_Pollution" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ● प्रदूषण में कमी
+    </sys:String>
+    <sys:String x:Key="About_Green_Pollution_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        एक ग्रीन स्टेशन नवीकरणीय ऊर्जा स्रोतों के उपयोग, अपशिष्ट प्रबंधन प्रणाली और ग्रीन परिवहन विकल्पों जैसी पर्यावरण-अनुकूल प्रथाओं को अपनाकर प्रदूषण को कम करने पर केंद्रित है।
+    </sys:String>
+    <sys:String x:Key="About_Green_Energy" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ऊर्जा दक्षता
+    </sys:String>
+    <sys:String x:Key="About_Green_Energy_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ऊर्जा-कुशल तकनीकों और बुनियादी ढांचे को लागू करना और गैर-नवीकरणीय ऊर्जा स्रोतों पर निर्भरता कम करना, कुल कार्बन फुटप्रिंट को घटाता है।
+    </sys:String>
+    <sys:String x:Key="About_Green_Bio" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        जैव विविधता संरक्षण
+    </sys:String>
+    <sys:String x:Key="About_Green_Bio_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ग्रीन स्पेस और लैंडस्केपिंग जैसे उपायों को लागू करने से न केवल विभिन्न पौधों और पशु प्रजातियों के लिए आवास प्रदान करके स्थानीय जैव विविधता को समर्थन मिलता है, बल्कि स्टेशन में पारिस्थितिक संतुलन को भी बढ़ावा मिलता है।
+    </sys:String>
+    <sys:String x:Key="About_Green_Water" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        जल संरक्षण
+    </sys:String>
+    <sys:String x:Key="About_Green_Water_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        निम्न उपाय अपनाए जा सकते हैं:-
+    </sys:String>
+    <sys:String x:Key="About_Green_RainWater" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        वर्षा जल संचयन
+    </sys:String>
+    <sys:String x:Key="About_Green_RainWater_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        वर्षा जल संचयन प्रणाली को अपनाने से जल संरक्षण में मदद मिलती है, बाहरी जल स्रोतों पर निर्भरता कम होती है और कैंट में विशेषकर सूखे के दौरान जल की कमी की समस्या का समाधान होता है।
+    </sys:String>
+    <sys:String x:Key="About_Green_Effi" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कुशल जल प्रबंधन
+    </sys:String>
+    <sys:String x:Key="About_Green_Effi_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        जल-कुशल फिटिंग्स का उपयोग और स्टेशन के भीतर ग्रे वॉटर का पुनर्चक्रण जल की बर्बादी को कम करता है और सतत जल उपलब्धता सुनिश्चित करता है।
+    </sys:String>
+    <sys:String x:Key="About_Green_Wast" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        अपशिष्ट प्रबंधन
+    </sys:String>
+    <sys:String x:Key="About_Green_Wast_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        इसे निम्न प्रकार से प्राप्त किया जा सकता है:-
+    </sys:String>
+    <sys:String x:Key="About_Green_Seg" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        पृथक्करण और पुनर्चक्रण
+    </sys:String>
+    <sys:String x:Key="About_Green_Seg_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        एक ग्रीन स्टेशन स्रोत पर कचरे के पृथक्करण को बढ़ावा देता है, जिससे पुनर्चक्रण की सुविधा होती है और लैंडफिल में भेजे जाने वाले कचरे की मात्रा कम होती है।
+    </sys:String>
+    <sys:String x:Key="About_Green_Comp" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        खाद बनाना
+    </sys:String>
+    <sys:String x:Key="About_Green_Comp_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कार्बनिक कचरे को खाद में बदलकर लैंडस्केपिंग और बागवानी में उपयोग किया जा सकता है, जिससे अपशिष्ट प्रबंधन का चक्र पूरा होता है।
+    </sys:String>
+    <sys:String x:Key="About_Green_Health" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्वास्थ्य और कल्याण
+    </sys:String>
+    <sys:String x:Key="About_Green_Health_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        इसे निम्न उपायों से प्राप्त किया जा सकता है:-
+    </sys:String>
+    <sys:String x:Key="About_Green_Imp" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        वायु गुणवत्ता में सुधार
+    </sys:String>
+    <sys:String x:Key="About_Green_Imp_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        उत्सर्जन में कमी और ग्रीन कवर बढ़ने से वायु गुणवत्ता बेहतर होगी, जिससे निवासियों और आगंतुकों के स्वास्थ्य और कल्याण में योगदान मिलेगा।
+    </sys:String>
+    <sys:String x:Key="About_Green_Rec" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        मनोरंजन स्थल
+    </sys:String>
+    <sys:String x:Key="About_Green_Rec_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन के भीतर ग्रीन स्पेस और पार्क शारीरिक गतिविधियों, विश्राम और सामाजिक संपर्कों के लिए मनोरंजन स्थल प्रदान करते हैं, जिससे जीवन की गुणवत्ता में वृद्धि होती है।
+    </sys:String>
+    <sys:String x:Key="About_Green_Edu" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        शैक्षिक और जागरूकता के अवसर
+    </sys:String>
+    <sys:String x:Key="About_Green_Edu_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        निवासियों को निम्न तरीकों से यह अवसर दिए जा सकते हैं:-
+    </sys:String>
+    <sys:String x:Key="About_Green_EnvoEdu" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        पर्यावरण शिक्षा
+    </sys:String>
+    <sys:String x:Key="About_Green_EnvoEdu_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        एक ग्रीन स्टेशन सतत प्रथाओं का मॉडल है और न केवल सैनिकों और उनके परिवारों को बल्कि आगंतुकों को भी पर्यावरण संरक्षण और स्थिरता के बारे में सीखने के लिए शैक्षिक अवसर प्रदान करता है।
+    </sys:String>
+    <sys:String x:Key="About_Green_Com" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सामुदायिक भागीदारी
+    </sys:String>
+    <sys:String x:Key="About_Green_Com_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        हरित पहलों में समुदाय की भागीदारी जिम्मेदारी की भावना को बढ़ावा देती है और सतत पर्यावरण बनाए रखने और बढ़ावा देने में सक्रिय भागीदारी को प्रोत्साहित करती है।
+    </sys:String>
+    <sys:String x:Key="About_Green_Setting" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        एक मिसाल कायम करना
+    </sys:String>
+    <sys:String x:Key="About_Green_Setting_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        हरित प्रथाओं को अपनाकर, देहू मिल कैंट अन्य कैंट और शहरी क्षेत्रों के लिए अनुकरणीय मिसाल पेश कर सकता है और उन्हें भी सतत प्रथाओं को व्यापक रूप से अपनाने के लिए प्रेरित कर सकता है।
+    </sys:String>
+    <sys:String x:Key="About_Green_Enha" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सौंदर्य और रहने योग्य वातावरण में वृद्धि
+    </sys:String>
+    <sys:String x:Key="About_Green_Enha_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ग्रीन इन्फ्रास्ट्रक्चर जैसे लैंडस्केप्ड गार्डन, पेड़ों से घिरी सड़कें और ग्रीन रूफ, कैंट की दृश्य अपील को बढ़ाते हैं, जिससे यह निवासियों और आगंतुकों के लिए अधिक आकर्षक बन जाता है। बेहतर वायु गुणवत्ता, कम ध्वनि प्रदूषण और अधिक मनोरंजन स्थलों के साथ कैंट की समग्र रहने की योग्यता बेहतर होती है, जिससे यह रहने और काम करने के लिए एक वांछनीय स्थान बन जाता है।
+    </sys:String>
+
+    <!--Initiatives Pages-->
+    <sys:String x:Key="Initi_WaterCon_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        जल संरक्षण
+    </sys:String>
+    <sys:String x:Key="Initi_WaterCon_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        देहू मिल कैंट में ग्रीन स्टेशन पहलें स्थिरता को बढ़ावा देने, पर्यावरण संरक्षण को प्रोत्साहित करने और सैनिकों व परिवारों के जीवन की गुणवत्ता में सुधार के लिए बनाई गई हैं। इन पहलों में ऊर्जा दक्षता, अपशिष्ट प्रबंधन, जल संरक्षण और सामुदायिक भागीदारी जैसे विभिन्न पहलू शामिल हैं। ये पहल एक स्वस्थ, अधिक लचीला और स्थायी समुदाय बनाने में योगदान करती हैं और अन्य कैंट्स के लिए एक मानक स्थापित करती हैं। देहू मिल कैंट द्वारा अपनाई गई कुछ प्रमुख ग्रीन स्टेशन पहलें इस प्रकार हैं।
+    </sys:String>
+
+    <sys:String x:Key="Initi_RainWater_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1. वर्षा जल संचयन सहित जल संचय जन भागीदारी।
+    </sys:String>
+    <sys:String x:Key="Initi_RainWater_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        परिवार क्वार्टर परिसरों जैसे सर्वत्र नगर, अशोक नगर और गार्डन सिटी में प्रत्येक में वर्षा जल संचयन गड्ढों का निर्माण किया गया है, जिससे छत से वर्षा जल को भूमिगत चैनलाइज़ कर भूजल स्तर को बढ़ाया गया है।
+    </sys:String>
+
+    <sys:String x:Key="Initi_CentralRain_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        केंद्रीय वर्षा जल संचयन परियोजनाएँ।
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        उच्च मिट्टी की छिद्रता के कारण देहू रोड स्टेशन में केंद्रीय वर्षा जल संचयन संभव नहीं है, हालांकि गार्डन सिटी की झील को एक केंद्रीय वर्षा जल संचयन परियोजना के रूप में विकसित किया गया है क्योंकि प्राकृतिक स्थलाकृति के कारण स्टेशन के लगभग सभी स्थानों से पानी इस झील में एकत्र हो जाता है।
+    </sys:String>
+
+    <!--Table 1-->
+    <!--Row 1-->
+    <sys:String x:Key="Initi_CentralRain_C0R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        क्रमांक
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C1R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कार्य का प्रकार
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C2R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कार्य की लागत (लाखों में)
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C3R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        टिप्पणियाँ
+    </sys:String>
+
+    <!--Row 2-->
+    <sys:String x:Key="Initi_CentralRain_C0R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C1R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        एलबीडब्ल्यू
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C2R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        44.44
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C3R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        गार्डन सिटी एमएपी क्षेत्र में वर्षा जल संचयन
+    </sys:String>
+
+    <!--Row 3-->
+    <sys:String x:Key="Initi_CentralRain_C0R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C1R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        05 × पुनर्निर्माण कार्य
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C2R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        43.50
+    </sys:String>
+    <sys:String x:Key="Initi_CentralRain_C3R2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        गार्डन सिटी एमएपी क्षेत्र में वर्षा जल संचयन
+    </sys:String>
+
+    <sys:String x:Key="Initi_AreaCov_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2. वर्षा जल संचयन से आच्छादित क्षेत्र।
+    </sys:String>
+    <sys:String x:Key="Initi_AreaCov_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        रक्षा भूमि के विशाल क्षेत्र पर बड़े पैमाने पर वनीकरण अभियान चलाया गया है, साथ ही विभिन्न वर्षा जल संचयन परियोजनाओं ने इसे कुल स्टेशन क्षेत्र का लगभग 25% तक बना दिया है। वित्त वर्ष 2025-26 के लिए देहू मिल कैंट के लिए स्वीकृत वर्षा जल संचयन कार्य इस प्रकार हैं।
+    </sys:String>
+
+    <sys:String x:Key="Initi_AmritSarover_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3. अमृत सरोवर योजना / कृत्रिम तालाब का निर्माण।
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में कुल पाँच (05) तालाब अमृत सरोवर योजना के तहत विकसित किए गए हैं। प्राकृतिक वर्षा जल को इन तालाबों में भरने के लिए चैनलाइज़ किया जाता है। तालाबों का उपयोग निम्नलिखित के लिए किया जाता है:-
+    </sys:String>
+
+    <!--List AmritSarover-->
+    <sys:String x:Key="Initi_AmritSarover_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        क्षेत्र में प्राकृतिक पारिस्थितिकी तंत्र की स्थापना
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        परिवारों और बच्चों के लिए मनोरंजन स्थल
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        बच्चों में प्रकृति अध्ययन को प्रोत्साहित करना
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        पक्षी विज्ञानियों के लिए संभावित स्थल
+    </sys:String>
+
+    <sys:String x:Key="Initi_AmritSarover_List_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        तालाबों के चारों ओर निम्नलिखित सुविधाएँ बनाई गई हैं:-
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        तालाबों के चारों ओर निम्नलिखित सुविधाएँ बनाई गई हैं:-
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        तालाबों के चारों ओर निम्नलिखित सुविधाएँ बनाई गई हैं:-
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        तालाबों के चारों ओर निम्नलिखित सुविधाएँ बनाई गई हैं:-
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        तालाबों के चारों ओर निम्नलिखित सुविधाएँ बनाई गई हैं:-
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        तालाबों के चारों ओर निम्नलिखित सुविधाएँ बनाई गई हैं:-
+    </sys:String>
+
+    <!--Sewage-->
+    <sys:String x:Key="Initi_Sewage_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सीवेज ट्रीटमेंट प्लांट (एसटीपी)।
+    </sys:String>
+    <sys:String x:Key="Initi_Sewage_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में दो एसटीपी हैं और दोनों सेवा योग्य हैं। उपचारित पानी का उपयोग प्राकृतिक तालाबों को रिचार्ज करने के लिए किया जा रहा है।
+    </sys:String>
+
+    <!--RO-->
+    <sys:String x:Key="Initi_RO_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        आरओ प्लांट्स।
+    </sys:String>
+    <sys:String x:Key="Initi_RO_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        केंद्रीय आरओ प्लांट यूनिट्स के साथ-साथ स्टेशन में आरडब्ल्यूए पर भी स्थापित है। स्टेशन में कुल 9 ऐसे आरओ प्लांट कार्यरत हैं। इन आरओ प्लांट्स से निकलने वाला अपशिष्ट जल एमडी आवासीय परिसर/ओटीएम में बागवानी के लिए उपयोग किया जा रहा है।
+    </sys:String>
+
+    <!--Water Conservation-->
+    <sys:String x:Key="Initi_WaterConv_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        घरों में जल संरक्षण उपाय।
+    </sys:String>
+    <sys:String x:Key="Initi_WaterConv_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में विवाहित आवास/क्वार्टरों में जल संरक्षण सुनिश्चित करने के लिए निम्नलिखित उपाय लागू किए गए हैं:-
+    </sys:String>
+
+    <!--Water Conservation List-->
+    <sys:String x:Key="Initi_WaterConv_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ट्विन फ्लशिंग सिस्टम – 61
+    </sys:String>
+    <sys:String x:Key="Initi_WaterConv_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कम मात्रा वाला आउटपुट नल – 58
+    </sys:String>
+    <sys:String x:Key="Initi_WaterConv_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कम मात्रा वाला आउटपुट शॉवर – 52
+    </sys:String>
+    <sys:String x:Key="Initi_WaterConv_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सेंसर नल – 26
+    </sys:String>
+
+    <!--Authorisation-->
+    <sys:String x:Key="Initi_Authorisation_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में जल की स्वीकृति बनाम उपलब्धता।
+    </sys:String>
+    <sys:String x:Key="Initi_Authorisation_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        पीने योग्य पानी की कुल आवश्यकता 16.5 लाख गैलन प्रति दिन (LGPD) है। उपलब्ध पानी की मात्रा भी 16.5 LGPD है, जिसमें से 13.5 LGPD अपनी स्रोत से प्राप्त होता है जबकि 3 LGPD एमआईडीसी से प्राप्त किया जाता है।
+    </sys:String>
+
+    <!--Utilisation-->
+    <sys:String x:Key="Initi_Utilisation_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में जल की स्वीकृति बनाम उपलब्धता।
+    </sys:String>
+    <sys:String x:Key="Initi_Utilisation_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        पीने योग्य पानी की कुल आवश्यकता 16.5 लाख गैलन प्रति दिन (LGPD) है। उपलब्ध पानी की मात्रा भी 16.5 LGPD है, जिसमें से 13.5 LGPD अपनी स्रोत से प्राप्त होता है जबकि 3 LGPD एमआईडीसी से प्राप्त किया जाता है।
+    </sys:String>
+
+    <!--Utilisation List-->
+    <sys:String x:Key="Initi_Utilisation_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        एमआरएस
+    </sys:String>
+    <sys:String x:Key="Initi_Utilisation_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सेक हॉस्प
+    </sys:String>
+    <sys:String x:Key="Initi_Utilisation_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन मुख्यालय
+    </sys:String>
+    <sys:String x:Key="Initi_Utilisation_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        मुख्यालय 787 (आई) एडी ब्रिगेड
+    </sys:String>
+
+    <!--Echo Project-->
+    <sys:String x:Key="Echo_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        एक पेड़ माँ के नाम के अंतर्गत वृक्षारोपण और बागवानी।
+    </sys:String>
+    <sys:String x:Key="Echo_Title_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सड़क किनारे/पैदल मार्ग का विकास
+    </sys:String>
+    <sys:String x:Key="Echo_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        पैदल चलने को प्रोत्साहित करने हेतु 8224 वर्ग मीटर का ब्लॉक टाइल मार्ग मुख्यालय 787 (आई) एडी ब्रिगेड, स्टेशन मुख्यालय, सीओडी, देहू रोड, 29 एफएडी, अशोक नगर और गार्डन सिटी में बनाया गया है। सरवत्र नगर, शिवाजी एन्क्लेव, 55 सप्लाई प्वाइंट, नेपाल लाइन्स, 147 लाइट एडी रेजीमेंट और ओडी(टी) में सड़कों के दोनों ओर 5100 वर्ग मीटर इंटरलॉकिंग टाइल्स लगाई गई हैं।
+    </sys:String>
+    <sys:String x:Key="Echo_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        यात्रियों के लिए स्टील की बेंच भी स्थापित की गई हैं।
+    </sys:String>
+    <sys:String x:Key="Echo_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        प्रतीक्षारत यात्रियों की सुविधा हेतु छतरीयुक्त बस स्टैंड भी बनाए गए हैं।
+    </sys:String>
+
+    <!--Afforestation-->
+    <sys:String x:Key="Echo_Afforestation_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        वनीकरण
+    </sys:String>
+    <sys:String x:Key="Echo_Afforestation_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        वनीकरण कार्बन डाइऑक्साइड को अवशोषित करके, मृदा अपरदन को रोककर, जल चक्र को नियंत्रित करके और संपूर्ण पारिस्थितिकी तंत्र की क्षमता बढ़ाकर जलवायु परिवर्तन से निपटने में महत्वपूर्ण भूमिका निभाता है। इसी प्रकार, बागवानी शहरी हरित क्षेत्रों को बनाए रखने और पर्यावरणीय स्थिरता को बढ़ावा देने के लिए आवश्यक है। उपरोक्त लक्ष्यों को प्राप्त करने हेतु देहू मिल कैंट द्वारा निम्नलिखित कदम उठाए गए हैं।
+    </sys:String>
+    <sys:String x:Key="Echo_Afforestation_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        10 जुलाई 2024 से 26 जनवरी 2025 तक "एक पेड़ माँ के नाम" अभियान के अंतर्गत कुल 4230 पौधे लगाए गए हैं।
+    </sys:String>
+    <sys:String x:Key="Echo_Afforestation_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में वनीकरण अभियान के तहत पिछले वर्ष में लगभग 11,000 पेड़ अनुपयोगी रक्षा भूमि पर लगाए गए हैं। बड़े पैमाने पर वृक्षारोपण अभियान चलाने के लिए एनजीओ की सहायता भी ली गई है।
+    </sys:String>
+
+    <!-- Flowering -->
+    <sys:String x:Key="Echo_Flowering_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन पुष्प प्रतियोगिता।
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन गार्डन प्रतियोगिता का आयोजन 15 फरवरी 2025 को किया गया और फूलों की बागवानी को प्रोत्साहित करने हेतु विजेताओं को निम्नलिखित श्रेणियों में पुरस्कार दिए गए।
+    </sys:String>
+
+    <!-- Flowering List-->
+    <sys:String x:Key="Echo_Flowering_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ओआर के लिए प्रथम तल और भूतल
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        जेसीओ के लिए प्रथम तल और भूतल
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        अधिकारियों के लिए प्रथम तल और भूतल
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कार्यालय परिसर
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        अधिकारी मेस
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सर्वश्रेष्ठ आरडब्ल्यूए
+    </sys:String>
+
+    <!--Nursery-->
+    <sys:String x:Key="Echo_Nursery_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में नर्सरी और निवासियों द्वारा उपयोग
+    </sys:String>
+    <sys:String x:Key="Echo_Nursery_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन नर्सरी का रखरखाव और संचालन स्टेशन मुख्यालय में किया जा रहा है। पौधे न्यूनतम लागत पर निवासियों को उपलब्ध कराए जाते हैं।
+    </sys:String>
+
+    <!--Kitchen -->
+    <sys:String x:Key="Echo_Kitchen_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        इकाइयों के क्षेत्रों में किचन गार्डन।
+    </sys:String>
+    <sys:String x:Key="Echo_Kitchen_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        लगभग सभी इकाइयाँ स्टेशन में अपने-अपने स्थानों पर किचन गार्डन बनाए रख रही हैं। किचन गार्डनिंग और इकाइयों में अपशिष्ट जल के सर्वोत्तम उपयोग को प्रोत्साहित करने हेतु एक प्रतियोगिता का भी आयोजन किया गया है।
+    </sys:String>
+
+    <!--Renewable Energy.-->
+    <sys:String x:Key="Echo_RenewableEnergy_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        नवीकरणीय ऊर्जा।
+    </sys:String>
+    <sys:String x:Key="Echo_RenewableEnergy_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        एक पायलट परियोजना के रूप में, जीई कार्यालय की छत पर सौर पैनल लगाए गए हैं, जो प्रतिदिन 240 यूनिट ऊर्जा उत्पन्न करते हैं और इससे बिजली बिलों पर प्रति माह ₹78,700/- की बचत होती है। यह परियोजना जीई तथा बीएसओ कार्यालय परिसर दोनों को विद्युत आपूर्ति करती है। इसके अतिरिक्त स्टेशन में एमडी आवासों के गीजर हेतु 54 छत पर सौर पैनल लगाए गए हैं।
+    </sys:String>
+
+    <sys:String x:Key="Echo_Ini_RenewableEnergy_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        नवीकरणीय ऊर्जा परियोजनाओं पर स्टेशन की पहल
+    </sys:String>
+    <sys:String x:Key="Echo_Ini_RenewableEnergy_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सीओडी की इमारतों में कुल 132 टर्बो विंड मशीनें लगाई गई हैं।
+    </sys:String>
+
+    <sys:String x:Key="Echo_Solar_Gag_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सौर लाइटें और उपकरण।
+    </sys:String>
+    <sys:String x:Key="Echo_Solar_Gag_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में निम्नलिखित सौर लाइटें और उपकरण स्थापित किए गए हैं :-
+    </sys:String>
+    <sys:String x:Key="Echo_Solar_Gag_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सौर स्ट्रीट लाइटें – अशोक नगर, सरवत्र नगर, शिवाजी नगर, यू 495, गार्डन सिटी और स्टेशन मुख्यालय में कुल 200 लगाई गई हैं, जिससे प्रतिदिन 64 यूनिट बिजली की बचत होती है और प्रति माह ₹20,500/- की बिजली बिल में बचत होती है।
+    </sys:String>
+    <sys:String x:Key="Echo_Solar_Gag_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सौर गीजर – 54 गीजर एमडी आवासों (मैप), यूनिट एसएफ स्थान और ओटीएम एसएम बैरक में लगाए गए हैं। इससे प्रतिदिन 216 यूनिट बिजली की बचत होती है और प्रति माह ₹70,700/- की बिजली बिल में बचत होती है।
+    </sys:String>
+    <sys:String x:Key="Echo_Solar_Gag_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सौर कैट आई – 310 इकाइयाँ कैंटोनमेंट सड़कों पर लगाई गई हैं, जो रात में चालकों को उपयोगी सहायता प्रदान करती हैं।
+    </sys:String>
+
+    <!--Waste Land Development-->
+    <sys:String x:Key="Echo_Dev_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        खाली क्षेत्रों को पार्क/मनोरंजन स्थलों में विकसित करना।
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में विभिन्न स्थानों/आरडब्ल्यूए पर बच्चों की आवश्यकताओं को पूरा करने हेतु 12 बच्चों के पार्क बनाए गए हैं।
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_Dev_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन मुख्यालय - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सीबीओ - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        बीएसओ - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन कैंटीन - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        गार्डन सिटी - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        अशोक नगर - 02
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सरवत्र नगर - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सी टाइप क्वार्टर - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सीक्यूए (एसवी) - 02
+    </sys:String>
+
+    <sys:String x:Key="Echo_Dev_info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में सभी रैंकों के बच्चों के लिए एक स्केटिंग रिंक को चालू किया गया है।
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        “देहु ट्रेल” नामक 2.4 किमी लंबा ट्रैक परिवारों और सभी रैंकों के बच्चों के लिए ट्रेकिंग गतिविधियों हेतु साफ़ किया गया है।
+    </sys:String>
+
+    <sys:String x:Key="Echo_Soil_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        मृदा अपरदन निरोधक उपाय।
+    </sys:String>
+    <sys:String x:Key="Echo_Soil_info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        वनीकरण – मृदा अपरदन रोकने के लिए स्टेशन की अनुपयोगी रक्षा भूमि पर लगभग 15,000 पेड़ लगाए गए हैं।
+    </sys:String>
+    <sys:String x:Key="Echo_Soil_info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        पवना नदी के तटबंध पर नारियल की चटाई (Coir Matting) बिछाई गई है।
+    </sys:String>
+    <sys:String x:Key="Echo_Soil_info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        इंद्रायणी नदी के किनारे रेत की बोरियों से बना चेक डैम तैयार किया गया है ताकि मृदा अपरदन रोका जा सके।
+    </sys:String>
+
+    <sys:String x:Key="Echo_AMSA_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        अपशिष्ट मुक्त सैन्य अभियान (AMSA)।
+    </sys:String>
+    <sys:String x:Key="Echo_Seg_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्रोत पर अपशिष्ट पृथक्करण (रिसाइक्लिंग और पुनः उपयोग)।
+    </sys:String>
+    <sys:String x:Key="Echo_Seg_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        निवासी सूखे और गीले कचरे को अलग-अलग डिब्बों में रखते हैं और कचरा संग्रहण वाहन उन्हें घर-घर से इकट्ठा करता है। बायोडिग्रेडेबल गीला कचरा कम्पोस्ट बनाने के लिए उपयोग किया जाता है। सूखा प्लास्टिक कचरा प्लास्टिक वेंडिंग मशीन में रीसायकल किया जाता है।
+    </sys:String>
+    <sys:String x:Key="Echo_Seg_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        बायोडिग्रेडेबल गीला कचरा कम्पोस्ट बनाने के लिए उपयोग किया जाता है।
+    </sys:String>
+    <sys:String x:Key="Echo_Seg_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सूखा प्लास्टिक कचरा प्लास्टिक वेंडिंग मशीन में रीसायकल किया जाता है।
+    </sys:String>
+
+    <sys:String x:Key="Echo_BioDeg_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        जैव-अवक्रमणीय अपशिष्ट प्रबंधन (कम्पोस्टिंग)।
+    </sys:String>
+    <sys:String x:Key="Echo_BioDeg_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        इंद्रायणी में 01 जैव-अवक्रमणीय अपशिष्ट प्रबंधन संयंत्र चालू है, जो गीले कचरे का उपयोग कम्पोस्ट बनाने के लिए करता है।
+    </sys:String>
+
+    <sys:String x:Key="Echo_CenPro_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        केंद्रीय प्रसंस्करण सुविधा।
+    </sys:String>
+    <sys:String x:Key="Echo_CenPro_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        इंद्रायणी में एक केंद्रीय प्रसंस्करण सुविधा मौजूद है, जहाँ सूखे और गीले कचरे को अलग किया जाता है। इसके लिए 10 नागरिक कर्मचारी नियुक्त किए गए हैं।
+    </sys:String>
+
+    <sys:String x:Key="Echo_HO_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        नगरपालिका अथवा लैंडफिल को हस्तांतरण।
+    </sys:String>
+    <sys:String x:Key="Echo_HO_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        पृथक किया गया सूखा कचरा मोशे (PCMC) लैंडफिल में सौंपा जाता है।
+    </sys:String>
+
+    <sys:String x:Key="Echo_Mone_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        मुद्रीकरण एवं पुनर्चक्रण योग्य अपशिष्ट।
+    </sys:String>
+    <sys:String x:Key="Echo_Mone_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        मुद्रीकरण – गीले कचरे से बने खाद का भुगतान नागरिक ठेकेदार द्वारा कैंट बोर्ड को ₹1500 प्रति टन की दर से किया जाता है।
+    </sys:String>
+    <sys:String x:Key="Echo_Mone_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        प्लास्टिक कचरे को प्लास्टिक वेंडिंग मशीन द्वारा पुनर्चक्रित किया जाता है और उपयोगकर्ता को प्रोत्साहन दिया जाता है।
+    </sys:String>
+
+    <sys:String x:Key="Echo_Haza_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        खतरनाक अपशिष्ट संग्रह और निपटान।
+    </sys:String>
+    <sys:String x:Key="Echo_Haza_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सेक हॉस्पिटल से मेडिकल कचरे को प्रतिदिन इन्सिनरेटर में निपटाया जाता है।
+    </sys:String>
+    <sys:String x:Key="Echo_Haza_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सरकारी भवनों की एस्बेस्टस शीट और मैंगलोर टाइल्स को बदलकर एमईएस स्टाफ के निरीक्षण में आदेशानुसार निपटाया गया है।
+    </sys:String>
+
+    <!--Community Engagement Page-->
+    <sys:String x:Key="Com_Eng_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सामुदायिक सहभागिता
+    </sys:String>
+
+    <sys:String x:Key="Com_Eng_Title_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA’s गठित और उनकी जिम्मेदारियां
+    </sys:String>
+
+    <sys:String x:Key="Com_Eng_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में पांच RWAs हैं, जिन्हें उनके क्षेत्र में मध्यम आवास, बच्चों के पार्क, वॉकिंग एरिया, आम स्थान और वृक्षारोपण के रखरखाव और देखभाल की जिम्मेदारी दी गई है :-
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Com_Eng_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA अशोक नगर      	-  537 क्वार्टर
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA सर्वत्र नगर    	-  124 क्वार्टर
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA शिवाजी एंक्लेव      	-  124 क्वार्टर
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA गार्डन सिटी         	-  104 क्वार्टर
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA नेपाल लाइन          	-   06 क्वार्टर
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        COD रोड                     	-   05 क्वार्टर
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सेप सालुंके विहार मार्ग -   04 क्वार्टर
+    </sys:String>
+
+    <sys:String x:Key="Echo_Cook_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कुक हाउस से अपशिष्ट निपटान।
+    </sys:String>
+    <sys:String x:Key="Echo_Cook_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कुक हाउस से उत्पन्न अपशिष्ट का निपटान निम्नलिखित रूप से किया जाता है :-
+    </sys:String>
+    <sys:String x:Key="Echo_Cook_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        जैविक संरक्षण के लिए यूनिट स्थानों में सात अपशिष्ट गड्ढों में दफन किया जाता है।
+    </sys:String>
+    <sys:String x:Key="Echo_Cook_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        बचे हुए भोजन को सूअरखाना / आवारा गाय आश्रय गृह को दिया जाता है।
+    </sys:String>
+
+    <sys:String x:Key="Echo_Mess_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        अधिकारियों के मेस/संस्थानों से अपशिष्ट निपटान।
+    </sys:String>
+    <sys:String x:Key="Echo_Mess_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशनों में संबंधित अधिकारियों के मेस/संस्थान में गीले रसोई अपशिष्ट को निपटाने के लिए पाँच अपशिष्ट गड्ढे बनाए गए हैं।
+    </sys:String>
+    <sys:String x:Key="Echo_Mess_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सूखा अपशिष्ट डस्टबिन में फेंका जाता है, जिसे कचरा संग्रहण वाहन द्वारा केंद्रीय रूप से इकट्ठा किया जाता है।
+    </sys:String>
+
+    <sys:String x:Key="Echo_OTM_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ओटीएम से अपशिष्ट निपटान।
+    </sys:String>
+    <sys:String x:Key="Echo_OTM_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        रोज़ाना सफाई कर्मचारियों द्वारा क्षेत्र की सफाई की जाती है और सूखी पत्तियाँ केंद्र में बनाए गए गड्ढे में डंप की जाती हैं, जिन्हें बाद में दफन किया जाएगा।
+    </sys:String>
+    <sys:String x:Key="Echo_OTM_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कचरा संग्रहण वाहन डस्टबिन से सूखा और गीला कचरा इकट्ठा करता है।
+    </sys:String>
+
+    <sys:String x:Key="Echo_shop_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        शॉपिंग सेंटर से अपशिष्ट निपटान।
+    </sys:String>
+    <sys:String x:Key="Echo_shop_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सूखा और गीला कचरा के लिए "Use Me" डस्टबिन लगाए गए हैं, जिन्हें कचरा संग्रहण वाहन द्वारा इकट्ठा किया जाता है।
+    </sys:String>
+
+    <sys:String x:Key="Echo_Ene_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        अपशिष्ट से ऊर्जा/खाद या समान परियोजनाएँ।
+    </sys:String>
+    <sys:String x:Key="Echo_Ene_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        29 FAD स्थान पर घरेलू बायोगैस संयंत्र चालू किया गया है ताकि अपशिष्ट को ऊर्जा में परिवर्तित किया जा सके।
+    </sys:String>
+
+    <sys:String x:Key="Echo_Eff_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ऊर्जा दक्ष उपकरण।
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में विद्युत ऊर्जा की बचत के लिए निम्न ऊर्जा दक्ष उपकरण स्थापित किए गए हैं :-
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_Eff_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	100% एलईडी लाइट्स ने CFLs की जगह ली - 125256
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	100% सौर (Solar) स्ट्रीट लाइट्स - 12100
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	मॉशन सेंसर स्ट्रीट लाइट्स – 100
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	ऊर्जा दक्ष सेंट्रीफ्यूगल 75 HP जल पंप - 02
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	ऊर्जा दक्ष 5 स्टार रेटेड सीलिंग फैन - 5300
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	ऊर्जा दक्ष 5 स्टार रेटेड एसी – 104
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7	ऊर्जा दक्ष 5 स्टार रेटेड एसी – 104
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        8	2-पहिया वाहनों के लिए ईवी चार्जर – 04 (दो-दो RWA सरवत्र नगर और RWA अशोक नगर में)।
+    </sys:String>
+
+    <sys:String x:Key="Echo_E-Rickshaws_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        ई-रिक्शा/कार्ट/ई-वाहन।
+    </sys:String>
+    <sys:String x:Key="Echo_E-Rickshaws_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन यूनिटों में नियमित कार्यों के लिए निम्न ई-वाहन उपलब्ध कराए गए हैं :-
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_E-Rickshaws_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	ई-रिक्शा - 19
+    </sys:String>
+    <sys:String x:Key="Echo_E-Rickshaws_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	ई-स्कूटर - 08
+    </sys:String>
+    <sys:String x:Key="Echo_E-Rickshaws_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	ई-बाइक - 05
+    </sys:String>
+
+    <sys:String x:Key="Echo_Clean_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्वच्छता एवं रखरखाव।
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में स्वच्छता और स्टेशनों की संपत्तियों के रखरखाव के लिए निम्न कार्य किए गए हैं :-
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_Clean_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	स्टेशन की स्वच्छता और संपत्तियों के रखरखाव के लिए 110 कंजरवेंसी स्टाफ नियुक्त।
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	प्ले स्टेशन और ओपन जिम उपकरणों का नियमित पेंटिंग और वेल्डिंग।
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	स्टेशन में 42 रिसेप्टेकल बिनों का पेंटिंग और वेल्डिंग।
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	18 "Use Me" डस्टबिनों का पुनः पेंटिंग।
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	खुले क्षेत्रों के रखरखाव के लिए 18 घास काटने वाले, झाड़ी मास्टर और ट्रैक्टर नियुक्त।
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	बड़े पेड़ों की शाखाओं को काटने के लिए 04 पेड़ छाँटने वाले नियुक्त।
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7	ऊंचे पेड़ों की शाखाओं को काटने के लिए क्रेन नियुक्त।
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        8	स्टेशन से कचरा एकत्र करने के लिए 03 कचरा संग्रहण वाहन केंद्रीकृत रूप से नियुक्त।
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        9	संप टैंकों की सफाई के लिए 01 वैक्यूम इम्प्टीयर।
+    </sys:String>
+
+    <sys:String x:Key="Echo_faci_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        विशेष क्षमताधारी व्यक्तियों के लिए सुविधाएँ, जिसमें अवसंरचना और साइनपोस्टिंग शामिल हैं
+    </sys:String>
+    <sys:String x:Key="Echo_faci_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        विशेष क्षमताधारी व्यक्तियों की सहज गतिशीलता के लिए निम्नलिखित स्थानों पर रैम्प्स उपलब्ध हैं :-
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_faci_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	सैक हॉस्पिटल - 01 रैम्प
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	URCs - 04
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	स्टेशन कैंटीन - 01
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	सिनेमा हॉल - 01
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	स्टेशन ऑडिटोरियम में आधुनिक कुर्सियाँ
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	स्कूल बस में आधुनिक सीटें
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7	स्टेशन स्विमिंग पूल में स्विमिंग थेरेपी
+    </sys:String>
+
+    <sys:String x:Key="Echo_Amenities_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन में केंद्रीय सुविधाएँ और सेवाएँ
+    </sys:String>
+    <sys:String x:Key="Echo_Amenities_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        शॉपिंग सेंटर – डेहु रोड मिलिट्री स्टेशन में शॉपिंग सेंटर में निम्नलिखित दुकानें शामिल हैं :-
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_Amenities_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	स्टेशन कैंटीन
+    </sys:String>
+    <sys:String x:Key="Echo_Amenities_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	दरज़ी की दुकान
+    </sys:String>
+    <sys:String x:Key="Echo_Amenities_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	ड्राई फ्रूट्स की दुकान
+    </sys:String>
+    <sys:String x:Key="Echo_Amenities_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	बेकरी और फ्रोजन आइटम्स
+    </sys:String>
+    <sys:String x:Key="Echo_Amenities_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	मसाला और फ्लेवर रेस्टोरेंट
+    </sys:String>
+
+    <sys:String x:Key="Echo_Institutions_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        संस्थान
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        डेहु रोड मिलिट्री स्टेशन निम्नलिखित संस्थानों की सुविधा प्रदान करता है :-
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_Institutions_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	स्टेशन जिम
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	स्टेशन स्विमिंग पूल
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	स्टेशन स्क्वैश कोर्ट
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	स्टेशन स्केटिंग रिंक
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	स्टेशन बैडमिंटन कोर्ट
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	स्टेशन सिनेमा हॉल
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7	स्टेशन कम्युनिटी हॉल
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        8	श्री कुमार वेलफेयर सेंटर
+    </sys:String>
+
+    <sys:String x:Key="Echo_Schools_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्कूल
+    </sys:String>
+    <sys:String x:Key="Echo_Schools_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        डेहु रोड स्टेशन के क्षेत्र में निम्नलिखित स्कूल हैं :-
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_Schools_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	APS - 2021 बच्चों के लिए
+    </sys:String>
+    <sys:String x:Key="Echo_Schools_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	KV 1 - 1559 बच्चों के लिए
+    </sys:String>
+    <sys:String x:Key="Echo_Schools_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	KV 2
+    </sys:String>
+
+    <sys:String x:Key="Echo_Toilest_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        शौचालय
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_Toilest_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	29 FAD - 02
+    </sys:String>
+    <sys:String x:Key="Echo_Toilest_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	COD - 08
+    </sys:String>
+    <sys:String x:Key="Echo_Toilest_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	संत तुकाराम गेट - 02
+    </sys:String>
+    <sys:String x:Key="Echo_Toilest_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	स्टेशन CSD - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Toilest_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	सर्वत्र नगर कम्युनिटी हॉल - 01
+    </sys:String>
+
+    <sys:String x:Key="Echo_Awareness_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        प्रेरणा, जागरूकता बढ़ाना और सैन्य स्टेशन के आसपास 5 किमी के क्षेत्र को स्वच्छ और हरित बनाना।
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_Awareness_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	29 FAD – चिंचोली
+    </sys:String>
+    <sys:String x:Key="Echo_Awareness_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	COD – झांडेमाला
+    </sys:String>
+    <sys:String x:Key="Echo_Awareness_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	OD(T) – कोतेश्वरवाडी
+    </sys:String>
+    <sys:String x:Key="Echo_Awareness_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	147 Lt AD Regt - शेलारवाडी
+    </sys:String>
+
+    <sys:String x:Key="Echo_Sensors_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्मार्ट सेंसर का उपयोग
+    </sys:String>
+    <sys:String x:Key="Echo_Sensors_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        निम्नलिखित स्मार्ट सेंसर स्टेशन में ऊर्जा संरक्षण और सरकारी धन की बचत हेतु उपयोग किए जा रहे हैं :-
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_Sensors_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	सड़क पर मोशन सेंसर लाइट्स
+    </sys:String>
+    <sys:String x:Key="Echo_Sensors_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	जल ऐप
+    </sys:String>
+    <sys:String x:Key="Echo_Sensors_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	जल प्रवाह पता लगाने की प्रणाली
+    </sys:String>
+
+    <sys:String x:Key="Echo_Innovations_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        स्टेशन के नवाचार / विशेष विचार
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_Innovations_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	एसी और आरओ से निकले अपशिष्ट जल को पुनः चार्जिंग पॉइंट्स (पावर हाउस, MRS) तक ले जाने के लिए PVC पाइप्स का उपयोग।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	अपशिष्ट सामग्री से टाइल्स का निर्माण।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	सड़क निर्माण में प्लास्टिक अपशिष्ट का उपयोग (COD में 3000 वर्ग मीटर)।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	प्लास्टिक रीसायक्लिंग मशीन जिसमें जमा करने वाले को मौद्रिक प्रोत्साहन मिलता है।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	ऊर्जा संरक्षण और प्रदूषण कम करने हेतु शुक्रवार को सभी कर्मियों द्वारा ऑफिस तक साइकिल का उपयोग।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	मई माह में परागण को बढ़ावा देने के लिए नो मोव (घास न काटने) दिवस।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7	स्टेशन में पर्यावरण जागरूकता हेतु 2 AQI बोर्ड्स की स्थापना।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        8	अन्य कर्मियों के मध्यम आवास में इन्वर्टर ट्यूब लाइट्स, ताकि पावर कट के दौरान लगभग 30 मिनट के लिए एक पंखा और एक ट्यूब लाइट चालू रहे।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        9	स्टेशन में बिजली बचाने और खर्च कम करने हेतु 1700 – 1800h तक रोजाना 1 घंटा शेडिंग।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_10" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        10	पशुओं के लिए प्रजनन मैदान।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_11" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        11	परिवारों और बच्चों के स्वास्थ्य को प्रोत्साहित करने हेतु हरित क्षेत्रों में ट्रेकिंग।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_12" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        12	साइड रेलिंग वाली रिवर्स वॉकिंग पथ।
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_13" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        13	RWAs में 2 व्हीलर EV चार्जर की स्थापना।
+    </sys:String>
+
+    <!--Explore Near By-->
+    <sys:String x:Key="Ganpati" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        श्रीमंत डागडूसठ हलवाई गणपति मंदिर
+    </sys:String>
+
+    <sys:String x:Key="Ganpati_info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        डागडूसठ हलवाई गणपति मंदिर भारत के पुणे शहर में स्थित भगवान गणेश को समर्पित एक प्रसिद्ध हिंदू मंदिर है। हर वर्ष इस मंदिर में एक लाख से अधिक श्रद्धालु दर्शन के लिए आते हैं। गणेशोत्सव के वार्षिक दस दिवसीय सार्वजनिक उत्सव के दौरान श्रद्धालुओं की भारी भीड़ होती है। मुख्य गणेश मूर्ति का बीमा ₹1 करोड़ (US$120,000) की राशि के लिए किया गया है। वर्ष 2024 में इस मंदिर ने अपने गणेशोत्सव के 132 वर्ष पूरे किए।
+    </sys:String>
+
+    <sys:String x:Key="Ganpati_history" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        डागडूसठ हलवाई 1800 के दशक के अंत में पुणे शहर के एक सफल मिठाई व्यापारी (हलवाई) और धनी व्यवसायी थे। उनकी मूल हलवाई की दुकान आज भी पुणे में दत्ता मंदिर के पास "डागडूसठ हलवाई स्वीट्स" के नाम से मौजूद है। 1800 के दशक के अंत में, उन्होंने और उनकी पत्नी लक्ष्मीबाई ने अपने इकलौते पुत्र को प्लेग महामारी में खो दिया। दुखी दंपत्ति ने एक संत की सलाह पर पुणे में उनकी स्मृति में एक गणेश मंदिर का निर्माण कराया। बाद में डागडूसठ ने अपने भतीजे गोविंदशेठ (जन्म 1865) को गोद लिया, जो उनके निधन के समय 9 वर्ष का था। गोविंदशेठ ने पहली गणेश मूर्ति को नई मूर्ति से बदल दिया, जबकि पहली मूर्ति अभी भी अकरा मारुती चौक में मौजूद है। वे एक उदार व्यक्ति थे और उन्होंने जगोबा दादा तालीम नामक कुश्ती व्यायामशाला में एक और गणेश मूर्ति स्थापित की। यह तालीम डागडूसठ की थी क्योंकि वे पहले कुश्ती प्रशिक्षक भी रह चुके थे। पुणे में एक चौक गोविंद हलवाई चौक के नाम से जाना जाता है। अपनी माता के साथ, गोविंदशेठ ने गणेश उत्सव, दत्ता जयंती और अन्य त्योहारों का आयोजन संभाला। उनका निवास अब लक्ष्मीबाई डागडूसठ हलवाई संस्थान दत्ता मंदिर ट्रस्ट के रूप में जाना जाता है। पुणे की लक्ष्मी रोड का नाम लक्ष्मीबाई डागडूसठ हलवाई के नाम पर रखा गया है। गोविंदशेठ का निधन 1943 में हुआ। उनके पुत्र दत्तात्रय गोविंदशेठ हलवाई (जन्म 1926) ने तीसरी गणेश मूर्ति की स्थापना की, जो दूसरी मूर्ति का स्थान लेती है। यह मूर्ति, जिसे "नवा साचा गणपति" कहा जाता है, आज डागडूसठ मंदिर में स्थापित है। यह घटना भारतीय इतिहास में एक महत्वपूर्ण पड़ाव साबित हुई।
+    </sys:String>
+
+    <sys:String x:Key="Karla" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कारला बौद्ध गुफाएँ
+    </sys:String>
+
+    <sys:String x:Key="Karla_info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कारला गुफाएँ (कारली गुफाएँ या कार्ले सेल्स) महाराष्ट्र के लोनावला के पास कारली में स्थित प्राचीन बौद्ध शैलकृत गुफाओं का एक समूह है। यह लोनावला से मात्र 10.9 किलोमीटर दूर स्थित हैं। इस क्षेत्र में अन्य प्रसिद्ध गुफाओं में भाजा गुफाएँ, पाटन बौद्ध गुफा, बेड़से गुफाएँ और नासिक गुफाएँ शामिल हैं। इन मंदिरों का निर्माण दूसरी शताब्दी ईसा पूर्व से पाँचवीं शताब्दी ईस्वी के बीच हुआ। सबसे प्राचीन गुफा मंदिर लगभग 160 ईसा पूर्व का माना जाता है और यह एक प्राचीन व्यापार मार्ग के पास स्थित था जो अरब सागर से दक्कन की ओर जाता था।
+    </sys:String>
+
+    <sys:String x:Key="Karla_history" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कई व्यापारी, शक मूल के पश्चिमी क्षत्रप और सातवाहन शासकों ने इन गुफाओं के निर्माण और संरक्षण के लिए अनुदान दिया। कारला का स्थान महाराष्ट्र में उत्तर और दक्षिण भारत के विभाजन को दर्शाने वाला क्षेत्र है। बौद्ध भिक्षुओं ने व्यापारियों के साथ अपने प्रारंभिक संबंधों के कारण अपने मठों को प्रमुख व्यापार मार्गों के पास प्राकृतिक भौगोलिक संरचनाओं में स्थापित किया ताकि यात्रियों को ठहरने की सुविधा मिल सके। आज यह गुफा परिसर भारतीय पुरातत्व सर्वेक्षण द्वारा संरक्षित स्मारक है। ऐतिहासिक रूप से इन गुफाओं का संबंध महा-सांघिक बौद्ध संप्रदाय से रहा है, जिसे इस क्षेत्र में व्यापक लोकप्रियता और धनी संरक्षण प्राप्त था। गुफाओं में दूसरी शताब्दी ईसा पूर्व का एक बौद्ध मठ स्थित है। मठ के सामने कभी 15 मीटर ऊँचे दो विशाल स्तंभ थे, जिनमें से अब केवल एक ही शेष है। शेष स्थान पर एक एकवीरा देवी का मंदिर स्थित है, जिनकी विशेष रूप से मुंबई की आगरी और कोली समुदाय द्वारा पूजा की जाती है।
+    </sys:String>
+
+    <sys:String x:Key="Pawana" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        पवना झील
+    </sys:String>
+
+    <sys:String x:Key="Pawana_info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        पवना झील, जिसे पवना डैम जलाशय भी कहा जाता है, महाराष्ट्र राज्य में पवना नदी पर बने पवना बांध से निर्मित एक कृत्रिम झील है। यह लोनावला से लगभग 25 किलोमीटर दूर स्थित है और पुणे व मुंबई से आने वाले पर्यटकों के लिए पिकनिक और कैंपिंग स्थल के रूप में तेजी से लोकप्रिय हो रही है। हाल के वर्षों में लोनावला हिल स्टेशन और लोहगड, तिकोना तथा तुंग जैसे किलों की निकटता के कारण यहां पर्यटन में तेजी से वृद्धि हुई है। झील के आसपास कई कैंपिंग साइट व्यवसाय और एग्रो-पर्यटन गतिविधियाँ भी शुरू हो चुकी हैं। पवना झील मुख्य रूप से पुणे और मुंबई जैसे दो प्रमुख शहरों से आने वाले पर्यटकों को आकर्षित करती है।
+    </sys:String>
+
+    <sys:String x:Key="Pawana_history" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        यह जलाशय 1973 में मावल तालुका में पवना बांध परियोजना के परिणामस्वरूप बना। बांध के बैकवाटर ने इस झील का निर्माण किया। पवना बांध और झील के आसपास बढ़ते व्यावसायीकरण के कारण यहां की प्राकृतिक पारिस्थितिकी पर नकारात्मक प्रभाव पड़ा है। जनवरी 2018 में एक टेक इंजीनियर की डूबने से मौत के बाद राज्य सरकार के जल संसाधन विभाग ने 250 कैंपिंग साइटों को नोटिस जारी किए, जिनमें अवैध शराब और नशीले पदार्थों का सेवन, बांध में नौकायन और पारिस्थितिकी को नुकसान पहुँचाने जैसी गतिविधियों का आरोप लगाया गया।
+    </sys:String>
+
+    <sys:String x:Key="Sinhagad" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सिंहगढ़ किला
+    </sys:String>
+
+    <sys:String x:Key="Sinhagad_info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सिंहगढ़ (शेर का किला) भारत के पुणे शहर से लगभग 28 किमी दक्षिण-पश्चिम में स्थित एक प्राचीन पहाड़ी किला है। पहले इसे "कोंढाणा" के नाम से जाना जाता था और यह कई ऐतिहासिक युद्धों का स्थल रहा है, जिनमें सबसे प्रसिद्ध 1670 का सिंहगढ़ युद्ध है। यह किला पुणे के निवासियों के लिए एक लोकप्रिय वीकेंड डेस्टिनेशन है। एक सड़क सीधे किले की चोटी तक जाती है। ट्रेकिंग प्रेमी नीचे से 2.7 किमी लंबा ट्रेक कर चोटी तक पहुँच सकते हैं, जिसमें लगभग 600 मीटर की ऊँचाई प्राप्त होती है। साझा टैक्सी सेवाएं भी आधार से लेकर शिखर तक उपलब्ध हैं।
+    </sys:String>
+
+    <sys:String x:Key="Sinhagad_history" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        सिंहगढ़ को प्रारंभ में "कोंढाणा" के नाम से जाना जाता था, जिसका नाम ऋषि कौंडिन्य के नाम पर रखा गया था। 14वीं शताब्दी तक यह किला नाग नाइक के नियंत्रण में था, जिन्हें शक्ति के प्रतीक के रूप में पूजा जाता था। 1328 में मोहम्मद बिन तुगलक की सेनाओं ने कोली सरदार नाग नाइक से आठ महीने की घेराबंदी के बाद किले पर कब्जा कर लिया और यह दिल्ली सल्तनत का हिस्सा बन गया। बाद में यह बहमनी सल्तनत, अहमदनगर सल्तनत और अंततः बीजापुर सल्तनत का हिस्सा बना। शाहाजी भोसले को बीजापुर के सुल्तान इब्राहिम आदिल शाह द्वितीय द्वारा पुणे क्षेत्र की जिम्मेदारी दी गई। उनके पुत्र शिवाजी ने आदिलशाही को अस्वीकार कर स्वतंत्र स्वराज्य की स्थापना का कार्य शुरू किया। 1647 में शिवाजी ने सिद्दी अंबर को समझाकर कोंढाणा पर कब्जा कर लिया, जो उस समय किले का प्रभारी था। इस कार्य में बापूजी मुदगल देशपांडे ने महत्वपूर्ण भूमिका निभाई। इसके बाद आदिलशाह ने सिद्दी अंबर को कैद कर लिया और किला वापस पाने की योजना बनाई। उसने शाहाजी भोसले को एक झूठे आरोप में कैद कर लिया और शिवाजी को सूचित किया। 1649 में शाहाजी की रिहाई के बदले किला आदिलशाह को सौंप दिया गया।
+    </sys:String>
+
+    <sys:String x:Key="ICICI" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        आईसीआईसीआई बैंक
+    </sys:String>
+    <sys:String x:Key="HDFC" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        एचडीएफसी बैंक
+    </sys:String>
+    <sys:String x:Key="IndianBank" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        इंडियन बैंक
+    </sys:String>
+
+    <sys:String x:Key="Accommodation_instruction" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कृपया अपनी पसंद का रैंक और क्षेत्र चुनें
+    </sys:String>
+
+    <sys:String x:Key="Accommodation_instruction_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कृपया उपलब्ध सूची में से चुनें
+    </sys:String>
+
+    <sys:String x:Key="Accommodation_Rank" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कृपया रैंक चुनें
+    </sys:String>
+
+    <sys:String x:Key="Accommodation_Area" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        कृपया क्षेत्र चुनें
+    </sys:String>
+
+    <sys:String x:Key="Accommodation_Occupide" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        आवासित
+    </sys:String>
+
+    <sys:String x:Key="Accommodation_Vacant" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        रिक्त
+    </sys:String>
+
+    <sys:String x:Key="Accommodation_Selected" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        चयनित
+    </sys:String>
+
 
 </ResourceDictionary>

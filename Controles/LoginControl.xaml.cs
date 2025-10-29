@@ -1,5 +1,9 @@
-﻿using System;
+﻿using Kiosk_Application.Data;
+using Kiosk_Application.Helpers;
+using System;
 using System.Collections.Generic;
+using System.Diagnostics;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Windows;
@@ -19,22 +23,33 @@ namespace Kiosk_Application
     /// </summary>
     public partial class LoginControl : UserControl
     {
+        private static KeyBoardHelper _keyboardhelper = new KeyBoardHelper();
+
         public LoginControl()
         {
-            InitializeComponent();    
+            InitializeComponent();
+            _keyboardhelper.CloseTouchKeyboard();
             //txtUserName.Text = "Admin";
-            //passwordBox.Password = "Admin";        
+            //passwordBox.Password = "Admin";
+
+            string exePath = AppDomain.CurrentDomain.BaseDirectory;
+
+            string imagePath_Key = System.IO.Path.Combine(exePath, "images", "key.jpg");
+
+            imgKey.Source = new BitmapImage(new Uri(imagePath_Key, UriKind.Absolute));
         }
 
         private void Cleare_Click(object sender, RoutedEventArgs e)
         {
+            _keyboardhelper.CloseTouchKeyboard();
             txtUserName.Text = "";
             passwordBox.Password = "";
         }
-        
+
 
         private void Login_Click(object sender, RoutedEventArgs e)
         {
+            _keyboardhelper.CloseTouchKeyboard();
             if (String.IsNullOrEmpty(txtUserName.Text))
             {
                 MessageBox.Show("Please provide the User Name.", "Warning!!!");
@@ -47,17 +62,17 @@ namespace Kiosk_Application
                 passwordBox.Focus();
                 return;
             }
-            else if (Model.Authentication.AuthenticateUser(txtUserName.Text, passwordBox.Password))
-            {                
+            else if (DatabaseHelper.AuthenticateUser(txtUserName.Text, passwordBox.Password))
+            {
                 // Hide or disable login layer
                 UserManagementPage userWindow = new UserManagementPage();
-                userWindow.Owner = Application.Current.MainWindow; // set parent
+                userWindow.Owner = Application.Current.MainWindow;
                 txtUserName.Text = "";
                 passwordBox.Password = "";
-                userWindow.ShowDialog();         
-                
+                userWindow.ShowDialog();
+
             }
-            else    
+            else
             {
                 LoginLayer.Visibility = Visibility.Visible;
                 passwordBox.Password = "";
@@ -65,7 +80,19 @@ namespace Kiosk_Application
                 txtUserName.Focus();
                 MessageBox.Show("Login failed! Please provide some valid credentials.", "Warning!!!");
             }
-            
+
         }
+        private void userNameBox_GotFocus(object sender, RoutedEventArgs e)
+        {
+            //_keyboardhelper.CloseTouchKeyboard();
+            _keyboardhelper.ShowTouchKeyboard();
+        }
+
+        private void passwordBox_GotFocus(object sender, RoutedEventArgs e)
+        {
+            //_keyboardhelper.CloseTouchKeyboard();
+            _keyboardhelper.ShowTouchKeyboard();
+        }
+
     }
 }

@@ -10,6 +10,7 @@ using Microsoft.Data.SqlClient;
 using System.Data.OleDb;
 using System.Linq;
 using Kiosk_Application.Pages;
+using Kiosk_Application.Admin;
 
 namespace Kiosk_Application
 {
@@ -35,10 +36,15 @@ namespace Kiosk_Application
             ContentFrame.Navigate(new RolesPage());
         }
 
-//private void AddPermissions_Click(object sender, RoutedEventArgs e)
-//        {
-//            ContentFrame.Navigate(new AddPermissionPage());
-//        }
+        private void Ranks_Click(object sender, RoutedEventArgs e)
+        {
+            ContentFrame.Navigate(new RankPage());
+        }
+
+        private void Reservation_Click(object sender, RoutedEventArgs e)
+        {
+            ContentFrame.Navigate(new ManageReservationsPage());
+        }
 
         private void Permissions_Click(object sender, RoutedEventArgs e)
         {
@@ -48,6 +54,10 @@ namespace Kiosk_Application
         private void GuestHouse_Click(object sender, RoutedEventArgs e)
         {
              ContentFrame.Navigate(new GuestHouseEntryPage());
+        }
+        private void Areas_Click(object sender, RoutedEventArgs e)
+        {
+            ContentFrame.Navigate(new Areas());
         }
 
     }

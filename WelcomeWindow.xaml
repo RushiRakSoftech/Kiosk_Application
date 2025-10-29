@@ -5,49 +5,64 @@
         WindowStartupLocation="CenterScreen" WindowState="Maximized"
         ResizeMode="NoResize" Topmost="True" WindowStyle="None" ShowInTaskbar="True"   
         >
-<!--<Window.Background>
-    <ImageBrush ImageSource="C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\images\background.avif" Stretch="UniformToFill"   ></ImageBrush>
-</Window.Background>-->
+    <Window.Background>
+        <ImageBrush x:Name="bgBrush" Stretch="UniformToFill"   ></ImageBrush>
+    </Window.Background>
     <Grid>
         <Grid.RowDefinitions>
-            <RowDefinition Height="Auto"/> <!-- Logo and Title -->
+            <RowDefinition Height="Auto"/>
+            <!-- Logo and Title -->
             <RowDefinition Height="*"/>
-                <!-- Center Image -->
+            <!-- Center Image -->
         </Grid.RowDefinitions>
-        
-        <StackPanel Grid.Row="0" Grid.Column="0" Margin="5,0,0,0" HorizontalAlignment="Left">
-            <Image Source="pack://application:,,,/Images/Main_logo.png"
-                   Width="100"
-                   Height="100"
+
+        <StackPanel Grid.Row="0" Grid.Column="0" Margin="50,20,0,0" HorizontalAlignment="Left">
+            <Image x:Name="Logo"
+                   Width="120"
+                   Height="120"
                    Margin="0,0,0,50"/>
-   
+
         </StackPanel>
         <!-- Header: Logo and Company Name -->
-        <StackPanel Grid.Row="0" Margin="400,0,0,10" VerticalAlignment="Top" HorizontalAlignment="Center">          
-           
+        <StackPanel Grid.Row="0" Margin="100,0,0,0" VerticalAlignment="Top" HorizontalAlignment="Left">
+
             <TextBlock Text="{DynamicResource HelloText}" 
                        FontSize="30"
-                       FontWeight="Bold"
-                       Foreground="Gray"
-                       Margin="10,0,150,0" Width="726"/>
+                       Foreground="#333"
+                       Margin="80,30,0,5"/>
             <TextBlock Text="{DynamicResource StationHQ}"
                        FontSize="40" 
                        FontWeight="Bold"
-                       Foreground="#333"
-                       Margin="10,0,150,20" Width="729"/>
- <ContentControl x:Name="UserControlHost"/>
- <StackPanel Margin="400,0,0,50"> 
-        <TextBlock Text="{DynamicResource LanguageLabel}" FontWeight="Bold" />
-        <ComboBox Name="cmbLanguage" Width="150" SelectionChanged="cmbLanguage_SelectionChanged">
-            <ComboBoxItem Content="English" Tag="en"/>
-            <ComboBoxItem Content="हिंदी" Tag="hi"/>
-        </ComboBox>
-    </StackPanel>
-            <Button  Content="{DynamicResource ExploreButton}" Width="160" Height="50" Margin="400,0,0,10" Background="#cb3437" Foreground="White" FontWeight="Bold" BorderBrush="Transparent" Click="ExploreButton_Click">
+                       Foreground="Black"
+                       Margin="80,0,0,0"/>
+            <ContentControl x:Name="UserControlHost"/>
+            <StackPanel Margin="900,-70,0,50">
+                <TextBlock Text="{DynamicResource LanguageLabel}" FontSize="30" Margin="0,0,0,10" FontWeight="Bold" />
+                <ComboBox Name="cmbLanguage" FontSize="20" Height="40" Width="200" Margin="-290,0,0,0" SelectionChanged="cmbLanguage_SelectionChanged">
+                    <ComboBoxItem Content="English" Tag="en"/>
+                    <ComboBoxItem Content="हिंदी" Tag="hi"/>
+                </ComboBox>
+            </StackPanel>
+            <!--Test button-->
+            <Button  Content="Test Explore button" FontSize="17" Width="190" Height="44" Margin="100,-150,0,100" Background="#D70E13" Foreground="White" FontWeight="Bold" BorderBrush="Transparent" Click="ExploreButton_Click">
                 <Button.Template>
                     <ControlTemplate TargetType="Button">
                         <Border Background="{TemplateBinding Background}"
-                                CornerRadius="30"
+                            CornerRadius="22"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+            <!--main button-->
+            <Button  Content="{DynamicResource ExploreButton}" FontSize="17" Width="190" Height="44" Margin="1200,-95,0,100" Background="#D70E13" Foreground="White" FontWeight="Bold" BorderBrush="Transparent" Click="ExploreButton_Click">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                CornerRadius="22"
                                 BorderBrush="{TemplateBinding BorderBrush}"
                                 BorderThickness="{TemplateBinding BorderThickness}">
                             <ContentPresenter HorizontalAlignment="Center"
@@ -55,15 +70,18 @@
                         </Border>
                     </ControlTemplate>
                 </Button.Template>
-            </Button> 
+            </Button>
         </StackPanel>
 
         <!-- Center Image -->
-        <!--<Grid Grid.Row="0" HorizontalAlignment="Center" Margin="0,100,0,20">
-            <Image Source="../../Images/Bank.jpg" Name="image1"
-                   Width="700"
-                   Height="700"
-                   Stretch="Uniform" Margin="0,0,0,20"/>
-        </Grid>-->
+        <Grid Grid.Row="0" HorizontalAlignment="Center" Margin="-10,200,0,20">
+            <Border CornerRadius="60"
+                 Width="990"
+                 Height="600"
+                 Margin="0,0,0,20"
+                 ClipToBounds="True">
+                    <Image x:Name="HQLogo" Stretch="Fill"/>
+            </Border>
+        </Grid>
     </Grid>
 </Window>

@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D8ABF404-8D71-0990-9A38-6593B741C5D9}|Kiosk_Application.csproj|d:\\rak projects\\new_kiosk_application\\kiosk_application\\pages\\initiatives.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D8ABF404-8D71-0990-9A38-6593B741C5D9}|Kiosk_Application.csproj|solutionrelative:pages\\initiatives.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{D8ABF404-8D71-0990-9A38-6593B741C5D9}|Kiosk_Application.csproj|d:\\rak projects\\new_kiosk_application\\kiosk_application\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D8ABF404-8D71-0990-9A38-6593B741C5D9}|Kiosk_Application.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8ABF404-8D71-0990-9A38-6593B741C5D9}|Kiosk_Application.csproj|d:\\rak projects\\new_kiosk_application\\kiosk_application\\welcomewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D8ABF404-8D71-0990-9A38-6593B741C5D9}|Kiosk_Application.csproj|solutionrelative:welcomewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D8ABF404-8D71-0990-9A38-6593B741C5D9}|Kiosk_Application.csproj|d:\\rak projects\\new_kiosk_application\\kiosk_application\\resources\\stringresources.en.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -18,21 +22,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Initiatives.xaml",
-              "DocumentMoniker": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\Pages\\Initiatives.xaml",
-              "RelativeDocumentMoniker": "Pages\\Initiatives.xaml",
-              "ToolTip": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\Pages\\Initiatives.xaml",
-              "RelativeToolTip": "Pages\\Initiatives.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-01T12:00:28.344Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
@@ -44,13 +35,37 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "WelcomeWindow.xaml",
+              "DocumentMoniker": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\WelcomeWindow.xaml",
+              "RelativeDocumentMoniker": "WelcomeWindow.xaml",
+              "ToolTip": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\WelcomeWindow.xaml",
+              "RelativeToolTip": "WelcomeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-13T07:59:26.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-12T09:41:24.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "StringResources.en.xaml",
               "DocumentMoniker": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\Resources\\StringResources.en.xaml",
               "RelativeDocumentMoniker": "Resources\\StringResources.en.xaml",
               "ToolTip": "D:\\RAK Projects\\New_kiosk_Application\\Kiosk_Application\\Resources\\StringResources.en.xaml",
               "RelativeToolTip": "Resources\\StringResources.en.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-29T12:52:23.875Z",
+              "WhenOpened": "2025-09-12T07:04:42.232Z",
               "EditorCaption": ""
             }
           ]

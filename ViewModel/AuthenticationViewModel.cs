@@ -12,7 +12,7 @@ namespace Kiosk_Application.ViewModel
         public AuthenticationViewModel()
         {
             //CurrentUser = new User ("Admin", "Admin", new string[] { "Administrators" } );
-            //CurrentUser = new User("manish", "manis", new string[] { });
+            //CurrentUser = new User("manish", "manish", new string[] { });
             //CurrentUser = new User { UserName = "Admin", Password = "Admin" }; //this.getRecentUser();
         }
 

@@ -11,48 +11,48 @@
         Select Language:
     </sys:String>
     <sys:String x:Key="ExploreButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        Explore Station
+        Explore Station  ➜
     </sys:String>
-     <sys:String x:Key="HomeButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        Home
+
+    <sys:String x:Key="HomeButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;Home</sys:String>
+    <sys:String x:Key="AboutUsButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;About Us</sys:String>
+    <sys:String x:Key="InitiativesButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;Initiatives</sys:String>
+    <sys:String x:Key="EcoProjectsButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;EcoProjects</sys:String>
+    <sys:String x:Key="ExploreNearByButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;Explore NearBy</sys:String>
+    <sys:String x:Key="EventsButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;Events</sys:String>
+    <sys:String x:Key="AccommodationButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;Accommodation</sys:String>
+    <sys:String x:Key="CommunityEngagementButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;Community Engagement</sys:String>
+    <sys:String x:Key="StationOverviewButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;Station Overview</sys:String>
+    <sys:String x:Key="PhotoGalleryButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;Photo Gallery</sys:String>
+    <sys:String x:Key="AdministratorButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;Administrator</sys:String>
+    <sys:String x:Key="ExitButton" xml:space="preserve" xmlns:sys="clr-namespace:System;assembly=mscorlib">&#x20;&#x20;Exit</sys:String>
+
+    <sys:String x:Key="MenuHomeButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">Home</sys:String>
+    <sys:String x:Key="MenuAboutUsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">About Us</sys:String>
+    <sys:String x:Key="MenuInitiativesButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">Initiatives</sys:String>
+    <sys:String x:Key="MenuEcoProjectsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">EcoProjects</sys:String>
+    <sys:String x:Key="MenuExploreNearByButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">Explore NearBy</sys:String>
+    <sys:String x:Key="MenuEventsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">Events</sys:String>
+    <sys:String x:Key="MenuAccommodationButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">Accommodation</sys:String>
+    <sys:String x:Key="MenuCommunityEngagementButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">Community Engagement</sys:String>
+    <sys:String x:Key="MenuStationOverviewButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">Station Overview</sys:String>
+    <sys:String x:Key="MenuPhotoGalleryButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">Photo Gallery</sys:String>
+    <sys:String x:Key="MenuAdministratorButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">Administrator</sys:String>
+
+    <sys:String x:Key="Explor_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Nearby Places to visit
     </sys:String>
-    <sys:String x:Key="AboutUsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        About Us
+    <sys:String x:Key="Explor_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Nearby Banks
     </sys:String>
-    <sys:String x:Key="InitiativesButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-       Initiatives
+
+    <sys:String x:Key="BackButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Back
     </sys:String>
-    <sys:String x:Key="EcoProjectsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        EcoProjects
-    </sys:String>
-    <sys:String x:Key="ExploreNearByButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-       Explore NearBy
-    </sys:String>
-    <sys:String x:Key="EventsButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-       Events
-    </sys:String>
-    <sys:String x:Key="AccommodationButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        Accommodation
-    </sys:String>
-    <sys:String x:Key="CommunityEngagementButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-       Community Engagement
-    </sys:String>
-    <sys:String x:Key="StationOverviewButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        Station Overview
-    </sys:String>
-    <sys:String x:Key="PhotoGalleryButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-       Photo Gallery
-    </sys:String>
-    <sys:String x:Key="AdministratorButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        Administrator
-    </sys:String>
-    <sys:String x:Key="ExitButton" xmlns:sys="clr-namespace:System;assembly=mscorlib">
-        Exit
-    </sys:String>
-    
+
     <!--About Page-->
     <!--History Secition-->
-    <sys:String x:Key="Aboutus_Histroy_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="About_History_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         History
     </sys:String>
     <sys:String x:Key="About_History_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
@@ -164,7 +164,7 @@
     <sys:String x:Key="About_LandTable_C2_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         Land (In Acres)
     </sys:String>
-    
+
     <!--Row 1-->
     <sys:String x:Key="About_LandTable_C0_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         1
@@ -252,7 +252,7 @@
     <sys:String x:Key="About_LandTable_C2_R8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         319.764
     </sys:String>
-    
+
     <!--Row 9-->
     <sys:String x:Key="About_LandTable_C0_R9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         9
@@ -260,7 +260,7 @@
     <sys:String x:Key="About_LandTable_C2_R9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         9038.2881
     </sys:String>
-    
+
     <!--Population section-->
     <sys:String x:Key="About_Population_Title_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         Population
@@ -268,7 +268,7 @@
     <sys:String x:Key="About_Population_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         Population of Dehu Mil Cantt is as under :-
     </sys:String>
-    
+
     <!--Table Section-->
     <!--Row 1-->
     <sys:String x:Key="About_PopulationTable_C0_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
@@ -289,7 +289,7 @@
     <sys:String x:Key="About_PopulationTable_C5_R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         Grant Total
     </sys:String>
-    
+
     <!--Row 2-->
     <sys:String x:Key="About_PopulationTable_C0_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         92
@@ -309,7 +309,7 @@
     <sys:String x:Key="About_PopulationTable_C5_R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         19231
     </sys:String>
-    
+
     <!--Green Section-->
     <sys:String x:Key="About_Green_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         Significance of Green Station to Dehu Mil Cantt
@@ -445,7 +445,7 @@
     <sys:String x:Key="Initi_CentralRain_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         Due to high soil porosity, Central Rain Water Harvesting is not feasible in Dehu Road Station, however the Lake at Garden City has been devp as a central rain water harvesting proj as water from almost all places in the stn due to natural topographic gradient gets accumulated in this lake.
     </sys:String>
-    
+
     <!--Table 1-->
     <!--Row 1-->
     <sys:String x:Key="Initi_CentralRain_C0R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
@@ -460,7 +460,7 @@
     <sys:String x:Key="Initi_CentralRain_C3R0" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         Remarks
     </sys:String>
-    
+
     <!--Row 2-->
     <sys:String x:Key="Initi_CentralRain_C0R1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         1
@@ -501,5 +501,765 @@
     <sys:String x:Key="Initi_AmritSarover_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
         In the Station, a total of five (05) ponds have been developed under Amrit Sarovar Yojna.  Natural rain water is channelized to fill the ponds.  The ponds are utilized for the following:-
     </sys:String>
+
+    <!--List AmritSarover-->
+    <sys:String x:Key="Initi_AmritSarover_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        • Est natural eco system in the area
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        • Recreational spot for the families and children
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        • Encouraging nature study amongst the children
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        • As a potential spot for ornithologists
+    </sys:String>
+
+
+    <sys:String x:Key="Initi_AmritSarover_List_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The following amenities have been created around the ponds:-
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        • Check Dams
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        • Outdoor Garden Benches
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        • Lighting Arngs
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        • Acupressure Pathway
+    </sys:String>
+    <sys:String x:Key="Initi_AmritSarover_List_2_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        • Bird Watching.
+    </sys:String>
+
+    <!--Sewage-->
+    <sys:String x:Key="Initi_Sewage_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Sewage Treatment Plant (STP).
+    </sys:String>
+    <sys:String x:Key="Initi_Sewage_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Stn has two STPs and both are serviceable.  	Treated water is being used for 	recharging the natural ponds.
+    </sys:String>
+
+    <!--RO-->
+    <sys:String x:Key="Initi_RO_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RO Plants.
+    </sys:String>
+    <sys:String x:Key="Initi_RO_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Central RO plant is est at Units as well as RWAs in the 	Station.  A total of 9 such RO plants function in the 	station. Waste water 	released from these RO plants is being utilized for gardening in md accn 	complex /OTM.
+    </sys:String>
+
+    <!--Water Conservation-->
+    <sys:String x:Key="Initi_WaterConv_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Water Conservation Measures at Homes.
+    </sys:String>
+    <sys:String x:Key="Initi_WaterConv_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Following measures have been in place to ensure water conservation at married accommodation/qtrs. in the station:-
+    </sys:String>
+
+    <!--Water Conservation List-->
+    <sys:String x:Key="Initi_WaterConv_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Twin Flushing Sys – 61
+    </sys:String>
+    <sys:String x:Key="Initi_WaterConv_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Low volume output taps – 58
+    </sys:String>
+    <sys:String x:Key="Initi_WaterConv_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Low Volume output showers – 52
+    </sys:String>
+    <sys:String x:Key="Initi_WaterConv_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Sensor Taps	-26
+    </sys:String>
+
+    <!--Authorisation-->
+    <sys:String x:Key="Initi_Authorisation_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Authorisation Vs Availability of Water in Station.
+    </sys:String>
+    <sys:String x:Key="Initi_Authorisation_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Total rqmt of drinking water is 16.5 LGPD (Lakh Gallon Per Day). Avbl water qty is also 16.5 LGPD with 13.5 LGPD being met from own source while 3 LGPD being obtained from MIDC.
+    </sys:String>
+
+    <!--Utilisation-->
+    <sys:String x:Key="Initi_Utilisation_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Authorisation Vs Availability of Water in Station.
+    </sys:String>
+    <sys:String x:Key="Initi_Utilisation_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Total rqmt of drinking water is 16.5 LGPD (Lakh Gallon Per Day). Avbl water qty is also 16.5 LGPD with 13.5 LGPD being met from own source while 3 LGPD being obtained from MIDC.
+    </sys:String>
+
+    <!--Utilisation List-->
+    <sys:String x:Key="Initi_Utilisation_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        MRS
+    </sys:String>
+    <sys:String x:Key="Initi_Utilisation_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Sec Hosp
+    </sys:String>
+    <sys:String x:Key="Initi_Utilisation_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Stn HQs
+    </sys:String>
+    <sys:String x:Key="Initi_Utilisation_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        HQ 787 (I) AD Bde
+    </sys:String>
+
+    <!--Echo Project-->
+    <sys:String x:Key="Echo_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Arboriculture and Plantation under Ek Ped Ma ke Naam.
+    </sys:String>
+    <sys:String x:Key="Echo_Title_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Development of Road Sides/Pathways
+    </sys:String>
+    <sys:String x:Key="Echo_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Block tiled pathway of 8224 square meters has been constructed at HQ 787 (I) AD Bde, Stn HQs, COD, Dehu Road, 29 FAD, Ashok Nagar and Garden Cityto encourage walking. 5100 square meters of interlocking tiles have been provided on both sides of the roads at at Sarvatra Nagar, Shivaji enclave, 55 Sup Pt, Nepal Lines, 147 Lt AD Regt and OD(T).
+    </sys:String>
+    <sys:String x:Key="Echo_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Steel benches have also been installed for the commuters.
+    </sys:String>
+    <sys:String x:Key="Echo_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Bus stand with overhead protection have been constructed for the   comfort of waiting passengers.
+    </sys:String>
+
+    <!--Afforestation-->
+    <sys:String x:Key="Echo_Afforestation_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Afforestation
+    </sys:String>
+    <sys:String x:Key="Echo_Afforestation_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Afforestation plays a crucial role in combating climate change by absorbing carbon dioxide, preventing soil erosion, regulating water cycle and 	enhancing over all eco system resilience. Similarly, arboriculture is vital for maint Urban 	Green spaces and promoting envt sustainability. To achieve the above, fwg actions have been taken by Dehu Mil Cantt.
+    </sys:String>
+    <sys:String x:Key="Echo_Afforestation_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A total of 4230 saplings have been planted under the Ek Ped Ma ke Naam campaign from 10 Jul 20204 to 26 Jan 2025.
+    </sys:String>
+    <sys:String x:Key="Echo_Afforestation_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        As part of afforestation drive in the stn a total of about 11,000 trees have also been planted on the unused def land in the foregoing year. Assistance of NGOs have also been undertaken to implement large scale plantation drive.
+    </sys:String>
+
+    <!-- Flowering -->
+    <sys:String x:Key="Echo_Flowering_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Station Flowering Competition.
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A Stn Garden competition was organized on  15  Feb 2025 and prizes in fwg cat were given to the winners to motivate and encourage flower gardening in the stn
+    </sys:String>
+
+    <!-- Flowering List-->
+    <sys:String x:Key="Echo_Flowering_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        First floor and Grnd Floor for OR
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        First floor and Grnd Floor for JCOs
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        First floor and Grnd Floor for Offrs
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Office Complex
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Offr’s Mess
+    </sys:String>
+    <sys:String x:Key="Echo_Flowering_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Best RWA
+    </sys:String>
+
+    <!--Nursery-->
+    <sys:String x:Key="Echo_Nursery_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Nursery In Stn And Usage By Residents
+    </sys:String>
+    <sys:String x:Key="Echo_Nursery_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Stn Nursery is being maint and functional at Stn HQs. The saplings are given at min cost to the residents.
+    </sys:String>
+
+    <!--Kitchen -->
+    <sys:String x:Key="Echo_Kitchen_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Kitchen Garden in Unit Areas.
+    </sys:String>
+    <sys:String x:Key="Echo_Kitchen_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Almost all the units are maintaining kitchen gardens at their respective locations in the station.  A competition has also been held to encourage kitchen gardening and optimal usage of waste water in the units.
+    </sys:String>
+
+    <!--Renewable Energy.-->
+    <sys:String x:Key="Echo_RenewableEnergy_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Renewable Energy.
+    </sys:String>
+    <sys:String x:Key="Echo_RenewableEnergy_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        As a pilot project, roof top solar has been put at GE Office Roof Top which generates 240 units of energy on a daily basis which saves Rs 78,700/- on a monthly basis towards the electricity bills.  The project provides electrical sup to GE as well as BSO Office complex.  Further 54 Roof Top Solar panels have been installed for geysers in md accn in the stn.
+    </sys:String>
+
+    <sys:String x:Key="Echo_Ini_RenewableEnergy_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Stn Initiatives on Renewable Energy Projs
+    </sys:String>
+    <sys:String x:Key="Echo_Ini_RenewableEnergy_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A total of 132 Turbo Wind Machines have been installed in the buildings in COD.
+    </sys:String>
+
+    <sys:String x:Key="Echo_Solar_Gag_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Solar Lts and Gadgets.
+    </sys:String>
+    <sys:String x:Key="Echo_Solar_Gag_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Fwg solar lts and gadgets have been installed in the stn :-
+    </sys:String>
+    <sys:String x:Key="Echo_Solar_Gag_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Solar  Street lts – 200 Nos at Ashok Nagar, Sarvatra Nagar, Shivaji Nagar, U 495, Garden City Stn HQS which have led to saving of 64 units of electricity per day and monthly savings of Rs 20,500/- of the electricity bill.
+    </sys:String>
+    <sys:String x:Key="Echo_Solar_Gag_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Solar Geyser – 54 Nos have been installed at the md accns of MAP, Unit SF location and OTM SM barrack. This has resulted in the savings of 216 units per day and monthly savings of Rs 70,700/- of the electricity bill.
+    </sys:String>
+    <sys:String x:Key="Echo_Solar_Gag_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Solar cat Eye – 310 Nos have been installed on the cant rds which    provide useful assistance to the drivers at night.
+    </sys:String>
+
+    <!--Waste Land Development-->
+    <sys:String x:Key="Echo_Dev_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        No of vacant  areas Devp into Parks/Recreational Areas.
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        12 x Children Park have been commissioned in the 	stn to cater the need of children at various locations/RWAs.
+    </sys:String>
+
+    <!--List-->
+    <sys:String x:Key="Echo_Dev_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Stn HQ 	 - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        CBO    	 - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        BSO    	 - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Stn Canteen  - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Garden City   - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Ashok Nagar - 02
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Sarvatra Nagar -01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        C type Qrs 	  - 01
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_List_9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        CQA(SV) 	  - 02
+    </sys:String>
+
+    <sys:String x:Key="Echo_Dev_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A Skating Rink has been made operational for wards of all ranks in the stn.
+    </sys:String>
+    <sys:String x:Key="Echo_Dev_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A trekking / adventure trail “Dehu Trail” pf 2.4KMs has been cleared for trekking activities amongst families and children of all ranks.
+    </sys:String>
+
+    <sys:String x:Key="Echo_Soil_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Anti Soil Erosion Measures.
+    </sys:String>
+    <sys:String x:Key="Echo_Soil_info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Afforestation – About 15,000/ trees have been planted on the unused def land in the stn to prevent soil erosion
+    </sys:String>
+    <sys:String x:Key="Echo_Soil_info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Coir Matting has been provisioned on embankment of River Pawhna.
+    </sys:String>
+    <sys:String x:Key="Echo_Soil_info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Check dam using Sand bags has been constructed on the banks of River Indrayani to check soil erosion.
+    </sys:String>
+
+    <sys:String x:Key="Echo_AMSA_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Apashisht Mukt Sainya Abhiyan (AMSA).
+    </sys:String>
+    <sys:String x:Key="Echo_Seg_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Source Segregation By Generators (Recycling and Reuse).
+    </sys:String>
+    <sys:String x:Key="Echo_Seg_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dry and wet waste are stored separately by the residents in the Dry and Wet Waste dustbins and the same is collected by the garbage collection vehicle from the door step.Bio-degradable Wet waste is segregated to be used for manufacturing compost. Dry waste plastic is used to recycle plastic waste at the Plastic Wending machine.
+    </sys:String>
+    <sys:String x:Key="Echo_Seg_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Bio-degradable Wet waste is segregated to be used for manufacturing compost.
+    </sys:String>
+    <sys:String x:Key="Echo_Seg_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dry waste plastic is used to recycle plastic waste at the Plastic Wending machine
+    </sys:String>
+
+    <sys:String x:Key="Echo_BioDeg_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Bio-Degradable Waste Mgt (Composting).
+    </sys:String>
+    <sys:String x:Key="Echo_BioDeg_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        01 x Bio-degradable waste mgt plant is operational at Indrayani which utilizes the wet waste to produce compost.
+    </sys:String>
+
+    <sys:String x:Key="Echo_CenPro_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Central Processing Facility. .
+    </sys:String>
+    <sys:String x:Key="Echo_CenPro_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        One Central Processing Facility exists at Indrayani where dry and wet waste is segregated. 10 x civil staff are employed for the same.
+    </sys:String>
+
+    <sys:String x:Key="Echo_HO_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        H/O To Municipality Or Landfills.
+    </sys:String>
+    <sys:String x:Key="Echo_HO_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The segregated dry waste is handed over to PCMC at Moshe, land fills.
+    </sys:String>
+
+    <sys:String x:Key="Echo_Mone_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Monetisation and Recyclable Waste
+    </sys:String>
+    <sys:String x:Key="Echo_Mone_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Monetisation – Manure produced from the wet waste is paid @1500/Tonne to the Cantt Board by the civ contractor.
+    </sys:String>
+    <sys:String x:Key="Echo_Mone_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Plastic waste recycled by the Plastic    Wending Machine and user is incentivized.
+    </sys:String>
+
+    <sys:String x:Key="Echo_Haza_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Hazardous Waste Collection and Disposal.
+    </sys:String>
+    <sys:String x:Key="Echo_Haza_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Medical waste from Sec Hosp is disposed off in the Incinerators on daily basis. 
+    </sys:String>
+    <sys:String x:Key="Echo_Haza_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Asbestos sheet and Mangalore tiles from the govt buildings have been replaced and disposed off as per orders under supervision of MES staff.
+    </sys:String>
+
+    <!--Community Engagemetn Page-->
+    <sys:String x:Key="Com_Eng_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Community Engagement
+    </sys:String>
+
+    <sys:String x:Key="Com_Eng_Title_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA’s formed and their Resp.
+    </sys:String>
+    <sys:String x:Key="Com_Eng_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        There are five fwg RWAs in the stn which are mandated to look after the upkeep and maint of the Md accn, Children’s Park, walking areas, common areas, afforestation in their AoR :-
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Com_Eng_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA Ashok Nagar      	-  537 Qrs
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA Sarvatra Nagar    	-  124 Qrs
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA Shivaji Enclave      	-  124 Qrs
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA Garden City         	-  104 Qrs
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        RWA Nepal Lines          	-   06 Qrs
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        COD Road                     	-   05 Qrs
+    </sys:String>
+    <sys:String x:Key="Com_Eng_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Sep Salunkey Vihar Marg -   04 Qrs
+    </sys:String>
+
+    <sys:String x:Key="Echo_Cook_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Waste Disposal from Cook Houses.
+    </sys:String>
+    <sys:String x:Key="Echo_Cook_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Waste generated from cook houses is disposed off as follows :-
+    </sys:String>
+    <sys:String x:Key="Echo_Cook_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Buried in the Seven Waste Pits in unit locations for biological conservation.
+    </sys:String>
+    <sys:String x:Key="Echo_Cook_Info_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Leftover food given to the piggery/ stray cow shelter homes.
+    </sys:String>
+
+    <sys:String x:Key="Echo_Mess_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Waste Disposal From Offrs Messes/ Institutes.
+    </sys:String>
+    <sys:String x:Key="Echo_Mess_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Five waste pits have been constructed in the stn at respective Offr’s Mess/Institute for disposing off the wet kitchen waste.
+    </sys:String>
+    <sys:String x:Key="Echo_Mess_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dry waste is disposed off in the dustbins to be centrally collected by the garbage collection vehicle.
+    </sys:String>
+
+    <sys:String x:Key="Echo_OTM_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Waste disposal from OTM.
+    </sys:String>
+    <sys:String x:Key="Echo_OTM_Info_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Daily area clearance by conservancy staff and dry leaves 	dumped centrally in a pit to be buried later.
+    </sys:String>
+    <sys:String x:Key="Echo_OTM_Info_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Garbage collection veh collects the dry and wet waste from the dustbins.
+    </sys:String>
+
+    <sys:String x:Key="Echo_shop_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Waste Disposal from Shopping Centres.
+    </sys:String>
+    <sys:String x:Key="Echo_shop_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Use Me dustbins have been installed for dry and wet waste which are in turn collected by the garbage collection vehicle.
+    </sys:String>
+
+    <sys:String x:Key="Echo_Ene_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Waste to Energy/ Manure or Similar Proj.
+    </sys:String>
+    <sys:String x:Key="Echo_Ene_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        A Domestic Bio Gas plant at 29 FAD location has been commissioned for conversion of waste to energy.
+    </sys:String>
+    
+    <sys:String x:Key="Echo_Eff_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Energy Efficient Devices.
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Fwg energy efficient devices have been installed in the stn to conserve electric energy :-
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Echo_Eff_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	100% LED Lts have replaced CFLs - 125256
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	100% Solar Street Lts        - 12100
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	Motion Sensor street lights – 100
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	Energy efficient Centrifugal 75 HP Water Pump - 02
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	Energy efficient 5 Star rated Ceiling Fans - 5300
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	Energy efficient 5 Star rated ACs – 104
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	Energy efficient 5 Star rated ACs – 104
+    </sys:String>
+    <sys:String x:Key="Echo_Eff_List_8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        8	EV charger for 2 wheelers – 04 (Two each at RWA Sarvatra Nagar and RWA Ashok Nagar).
+    </sys:String>
+
+    <sys:String x:Key="Echo_E-Rickshaws_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        E-Rickshaws/ Carts/ E-Vehs.
+    </sys:String>
+    <sys:String x:Key="Echo_E-Rickshaws_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Fwg e-vehs have been provisioned to the stn units for routine tasks :-
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Echo_E-Rickshaws_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	E- Rickshaws - 19
+    </sys:String>
+    <sys:String x:Key="Echo_E-Rickshaws_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	E – Scooters  -  08
+    </sys:String>
+    <sys:String x:Key="Echo_E-Rickshaws_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	E-Bikes          -  05
+    </sys:String>
+
+    <sys:String x:Key="Echo_Clean_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Energy Efficient Devices.
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Fwg energy efficient devices have been installed in the stn to conserve electric energy :-
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Echo_Clean_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	Emp of 110 Consv staff for cleanliness and maint of Stn assets.
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	Reg painting and welding of play stations and open gym eqpts.
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	42 x Receptacle bins welded and painted in the stn.
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	18 x Use Me dustbins re-painted.
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	Emp of 18 x grass cutters, shrub masters and tractors for maint of open areas.
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	Emp of 04 x tree pruners for cutting branches of big trees.
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	Emp of Crane for cutting branches of tall trees.
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        8	03 x Garbage collection vehs centrally emp for collecting garbage from the stn.
+    </sys:String>
+    <sys:String x:Key="Echo_Clean_List_9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        9	01 x Vacuum Emptier for cleaning Sump tanks.
+    </sys:String>
+
+    <sys:String x:Key="Echo_faci_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Facilities for Specially Abled Persons Incl Infra and Signage Posting
+    </sys:String>
+    <sys:String x:Key="Echo_faci_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Ramps to facilitate comfortable mov of specially abled pers a fwg 	locations :-
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Echo_faci_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	Sec Hosp       -  01 x ramp
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	URCs             -  04
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	Stn Canteen   - 01
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	Cinema Hall    - 01
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	Mod chairs in stn auditorium    
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	Mod seat in school bus
+    </sys:String>
+    <sys:String x:Key="Echo_faci_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	Swimming Therapy in Stn Swimming Pool
+    </sys:String>
+
+    <sys:String x:Key="Echo_Amenities_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Central Amenities and Facilities In the Station.
+    </sys:String>
+    <sys:String x:Key="Echo_Amenities_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Shopping Centre – Shoppi Centre in Dehu Road Mil Stn encompasses the fwg :-
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Echo_Amenities_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	Stn Canteen
+    </sys:String>
+    <sys:String x:Key="Echo_Amenities_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	Tailoring Shop
+    </sys:String>
+    <sys:String x:Key="Echo_Amenities_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	Dry Fruits Shop
+    </sys:String>
+    <sys:String x:Key="Echo_Amenities_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	Bakery and Frozen items
+    </sys:String>
+    <sys:String x:Key="Echo_Amenities_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	Spice and Flavour Restaurant    
+    </sys:String>
+
+    <sys:String x:Key="Echo_Institutions_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Institutions
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dehu Road Mil Stn caters for the fwg institutions :-
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Echo_Institutions_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	Stn Gym
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	Stn Swimming Pool
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	Stn Squash Court
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	Stn Skating Rink
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	Stn Badminton Court
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	Stn Cinema Hall
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7	Stn Community Hall
+    </sys:String>
+    <sys:String x:Key="Echo_Institutions_List_8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7	Shree Kumar Welfare Centre
+    </sys:String>
+
+    <sys:String x:Key="Echo_Schools_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Schools
+    </sys:String>
+    <sys:String x:Key="Echo_Schools_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dehu Road Stn has the fwg schools in its AoR
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Echo_Schools_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	APS	-  2021 children’s
+    </sys:String>
+    <sys:String x:Key="Echo_Schools_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	KV 1	-  1559 children’s
+    </sys:String>
+    <sys:String x:Key="Echo_Schools_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	KV 2
+    </sys:String>
+
+    <sys:String x:Key="Echo_Toilest_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Toilest
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Echo_Toilest_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	29 FAD 				- 02
+    </sys:String>
+    <sys:String x:Key="Echo_Toilest_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	COD     				- 08
+    </sys:String>
+    <sys:String x:Key="Echo_Toilest_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	Sant Tukaram Gate 		- 02
+    </sys:String>
+    <sys:String x:Key="Echo_Toilest_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	Stn CSD 				- 01
+    </sys:String>
+    <sys:String x:Key="Echo_Toilest_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	Sarvatra Nagar Community hall 	- 01
+    </sys:String>
+
+    <sys:String x:Key="Echo_Awareness_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Inspiring, Raising Awareness and Sp Civ Area around 5 km of Mil Stn to become cleaner and Greener.
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Echo_Awareness_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	29 FAD – Chincholi
+    </sys:String>
+    <sys:String x:Key="Echo_Awareness_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	COD – Jhandemala
+    </sys:String>
+    <sys:String x:Key="Echo_Awareness_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	OD(T) – Koteshwarwadi   
+    </sys:String>
+    <sys:String x:Key="Echo_Awareness_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	147 Lt AD Regt - Shelarwadi
+    </sys:String>
+
+    <sys:String x:Key="Echo_Sensors_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Use of Smart Sensors.
+    </sys:String>
+    <sys:String x:Key="Echo_Sensors_Info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Fwg smart sensors are being used in the stn to exploit tech for conserving energy and for saving govt money:-
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Echo_Sensors_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	Motion sensor lts on the streets.
+    </sys:String>
+    <sys:String x:Key="Echo_Sensors_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	Water app.
+    </sys:String>
+    <sys:String x:Key="Echo_Sensors_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	Water flow detection sys.
+    </sys:String>
+
+    <sys:String x:Key="Echo_Innovations_Title" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Innovations/ Spl Ideas of the Station.
+    </sys:String>
+    <!--List-->
+    <sys:String x:Key="Echo_Innovations_List_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        1	PVC pipes for collecting waste water from ACs and Ros for re-charging Earthing pts (power House at MRS).
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_2" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        2	Tiles from waste mtrl.
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_3" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        3	Use of plastic waste in rd constr (3000 sq mteters in COD).
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_4" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        4	Plastic re-cycling machine with monetaory incentive to the depositor.
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_5" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        5	Use of bicycles to office on Fridays by all rks to conserve energy and decrease pollution.
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_6" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        6	No Mow days in May month for facilitating pollination.
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_7" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        7	Instln of 2x AQI bds for envt awareness in the stn.
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_8" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        8	Inverter tube lts in md accn of other rks to provide power in one fan and one tube lt for about 30 mins during power cuts.
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_9" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        9	01 hr daily sch load shedding in the stn from 1700 – 1800h to conserve electricity and save money
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_10" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        10 Breeding grnds for the cattle
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_11" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        11 Trekking through greens to encourage families and children for good health
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_12" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        12 Reverse walking path with side railings.
+    </sys:String>
+    <sys:String x:Key="Echo_Innovations_List_13" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        13 Installation of 2 wheeler EV charger in RWAs
+    </sys:String>
+    
+    <!--Explore Near By-->
+    <sys:String x:Key="Ganpati" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Shrimant Dagdusheth Halwai Ganpati Mandir
+    </sys:String>
+    <sys:String x:Key="Ganpati_info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The Dagadusheth Halwai Ganapati Temple is a Hindu temple dedicated to the Hindu god Ganesha (Ganapati) in the city of Pune, India. The temple is visited by over one hundred thousand devotees every year.A large number of devotees visit the temple during the annual ten-day public Ganeshotsav festival. The main Ganesha idol is insured for sum of ₹10 million (US$120,000). It celebrated 132 years of its Ganeshotsav festival in 2024.
+    </sys:String>
+    <sys:String x:Key="Ganpati_history" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Dagadusheth Halwai was a successful sweet seller (Halwai) and a rich businessman in the city of Pune in the late 1800s. His original halwai shop still exists under the name "Dagdusheth Halwai Sweets" near Datta Mandir in Pune. In the late 1800s, he and his wife Laxmibai lost their only son in a plague epidemic. The grieving couple followed the advice of a sage to build a Ganesh temple in Pune in his memory. Later, Dagdusheth adopted, his nephew Govindsheth (born 1865) who was 9 years old at the time of his death. Govindsheth replaced the first Ganesh idol by a new one, with the first one still being present at Akra Maruti Chowk. A generous man, he established an additional Ganesh idol in a wrestling gym called Jagoba Dada Talim. This talim was owned by Dagdusheth as he was also a former wrestling trainer. One of the chowk (square) in Pune is named Govind Halwai Chowk, after him. Along with his mother, Govindsheth handled all the programmes like Ganesh Utsav, Datta Jayanti and other festivities. The residence where they resided is now known as Laxmibai Dagdusheth Halwai Sansthan Datta Mandir Trust. Laxmi Road in Pune is named after Laxmibai Dagdusheth halwai. Govindsheth died in 1943. His son Dattatray Govindsheth Halwai, born in 1926, was the one who established the third Ganesh idol replacing the second.This idol, known as Navasacha Ganpati, is the one that is present today in the Dagdusheth temple. It proved to be an epoch-making event in Indian history.
+    </sys:String>
+    <sys:String x:Key="Karla" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Karla Budha Caves
+    </sys:String>
+    <sys:String x:Key="Karla_info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The Karla Caves, Karli Caves, Karle Caves or Karla Cells, are a complex of ancient Buddhist Indian rock-cut caves at Karli near Lonavala, Maharashtra. It is just 10.9 Kilometers away from Lonavala. Other caves in the area are Bhaja Caves, Patan Buddhist Cave, Bedse Caves and Nasik Caves. The shrines were developed over the period from the 2nd century BCE to the 5th century CE. The oldest of the cave shrines is believed to date back to 160 BCE, having arisen near a major ancient trade route, running eastward from the Arabian Sea into the Deccan.
+    </sys:String>
+    <sys:String x:Key="Karla_history" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Many traders, Western Satraps of Saka origin and Satavahana rulers made grants for construction and support of these caves. Karla's location in Maharashtra places it in a region that marks the division between North India and South India. Buddhists, having become identified with commerce and manufacturing through their early association with traders, tended to locate their monastic establishments in natural geographic formations close to major trade routes so as to provide lodging houses for travelling traders. Today, the cave complex is a protected monument under the Archaeological Survey of India. The caves were historically associated with the Mahāsāṃghika sect of Buddhism which had great popularity in this region of India, as well as wealthy patronage. The caves house a Buddhist monastery dating back to the 2nd century BC. The monastery was once home to two 15-meter grand pillars outside the chaitya. Now only one of these remains, and the remaining space is occupied by a temple dedicated to the goddess Ekveera, who is worshipped most notably by the Aagri and Koli community of Mumbai.
+    </sys:String>
+    <sys:String x:Key="Pawana" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Pawana Lake
+    </sys:String>
+    <sys:String x:Key="Pawana_info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Pavana Lake, also known as Pavana Dam Reservoir and Pawna Lake, is a reservoir turned artificial lake in the Indian state of Maharashtra, formed by the Pavana Dam across the Pavana River in Pune district. The reservoir is 25 km from Lonavala and is increasingly getting popular as picnic and camping site for visitors from Pune and Mumbai. In recent years, areas surrounding Pavana Dam and Pavana Dam Reservoir have seen a rapid rise in tourism due to the waterbody's proximity to Lonavala hill station and forts such as Lohagad, Tikona, and Tung. Various camping-site businesses have been started around Pavana Lake. Agro-tourism has also flourished. Pavana Lake attracts visitors mainly from the two major neighboring cities of Pune and Mumbai. 
+    </sys:String>
+    <sys:String x:Key="Pawana_history" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The reservoir was formed as a consequence of the Pavana Dam project in Maval taluka in 1973. The backwaters of the Pavana Dam formed a reservoir, and the Pavana Dam backwaters subsequently came to be known as Pavana Lake. Due to the increasing commercialization of the nature and forest cover surrounding Pavana Dam and the banks of Pavana Lake, the backwaters and the ecosystem around the waterbody and dam are being negatively affected. In January 2018, after the death of a techie due to drowning, the Water Resources Department of the state government sent notices of eviction to 250 camping sites, alleging activities such as illegal consumption of liquor and drugs, boating in the dam reservoir, and causing damage to the local ecosystem.
+    </sys:String>
+    <sys:String x:Key="Sinhagad" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Sinhagad Fort
+    </sys:String>
+    <sys:String x:Key="Sinhagad_info" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Sinhagad (Lion's Fort) is an ancient hill fortress located at around 28 km southwest of the city of Pune, India. Previously known as Kondhana, the fort had been the site of many battles, most notably the Battle of Sinhagad in 1670. The fort is a popular weekend destination for the residents of Pune. A road directly leads up to the summit of the fort. Trekking enthusiasts can get access to the summit from the base of the fort. The trek involves a one-way walk of 2.7 km (1.6 miles) over which the walker gains about 600 m (1950 feet) in elevation. Shared taxi services to the base as well as the summit are also available.
+    </sys:String>
+    <sys:String x:Key="Sinhagad_history" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        The Sinhagad was initially known as "Kondhana" after the sage Kaundinya. Until 14th century, the fort was held by Nag Naik. Nag Nayak was worshipped as a symbol of strength and held power over the strategically important mountain fortress. The fort was captured by forces of Muhammad bin Tughluq in 1328 from Koli chieftain Nag Naik after a siege of eight months and became part of Delhi Sultanate. It later became part of Bahmani Sultanate in mid 1300s followed by the Ahmadnagar Sultanate in late 1400s and Sultanate of Bijapur in late 1500s. Shahaji Bhosale, as the commander of Ibrahim Adil Shah II of Sultanate of Bijapur was entrusted with the control of the Pune region. His son Shivaji, refused to accept the Adilshahi and initiated the task of setting up Swarajya. Shivaji gained control of Kondana in 1647 by convincing Siddi Amber, the Adilshahi Sardar who controlled the fort, that he, the son of Shahaji Bhosale, could manage the fort's defences optimally. Bapuji Mudgal Deshpande played a key role in this activity. Adil Shah jailed Siddi Amber for this treasonous act and schemed to get it back. He imprisoned Shahaji Bhosale for a concocted crime and informed Shivaji. In 1649, Adil Shah traded the fort for Shahaji's release.
+    </sys:String>
+
+    <sys:String x:Key="ICICI" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+       ICICI Bank
+    </sys:String>
+    <sys:String x:Key="HDFC" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        HDFC Bank
+    </sys:String>
+    <sys:String x:Key="IndianBank" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Indian Bank
+    </sys:String>
+
+    <sys:String x:Key="Accommodation_instruction" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Please select Rank and Area of your choice
+    </sys:String>
+
+    <sys:String x:Key="Accommodation_instruction_1" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Please select form the list of available 
+    </sys:String>
+
+    <sys:String x:Key="Accommodation_Rank" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Please select Rank
+    </sys:String>
+    <sys:String x:Key="Accommodation_Area" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Please select Area 
+    </sys:String>
+
+    <sys:String x:Key="Accommodation_Occupide" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Occupide
+    </sys:String>
+    <sys:String x:Key="Accommodation_Vacant" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Vacant
+    </sys:String>
+    <sys:String x:Key="Accommodation_Selected" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+        Selected
+    </sys:String>
+
 
 </ResourceDictionary>

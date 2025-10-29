@@ -21,76 +21,24 @@ namespace Kiosk_Application.Pages
     /// Interaction logic for Accommodation.xaml
     /// </summary>
     public partial class AccommodationDetails : Page
-    {      
+    {
         private GuestHouse _guestHouse;
+        private string Rank;
+        private string Area;
         List<GuestHouse> houses;
-        public AccommodationDetails(GuestHouse guestHouse)
+        public AccommodationDetails(GuestHouse guestHouse, string rank, string area)
         {
-            InitializeComponent();          
+            InitializeComponent();
             _guestHouse = guestHouse;
+            Rank = rank;
+            Area = area;
             //LoadDynamicGuestHouse();
             LoadGuestHouses();
-        }        
-         private void LoadDynamicGuestHouse()
-        {
-            // Example guest house details (these can come from DB)
-            string imagePath = @"C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\Images\Room.jpg";
-            string guestHouseName = "Guest House 1";
-
-            // Border
-            Border border = new Border
-            {
-                BorderBrush = Brushes.Red,
-                BorderThickness = new Thickness(2),
-                CornerRadius = new CornerRadius(8),
-                Margin = new Thickness(5),
-                Background = Brushes.White,
-                Width = 200,
-                Height = 200
-            };
-
-            // Button
-            Button button = new Button
-            {
-                Background = Brushes.Transparent,
-                BorderThickness = new Thickness(0),
-                Tag = "Guest House 1" // Can be ID from database
-            };
-            button.Click += GuestHouse_Click;
-
-            // StackPanel
-            StackPanel panel = new StackPanel();
-
-            // Image
-            Image img = new Image
-            {
-                Source = new BitmapImage(new Uri(imagePath)),
-                Height = 120,
-                Stretch = Stretch.UniformToFill,
-                ClipToBounds = true
-            };
-
-            // TextBlock
-            TextBlock txt = new TextBlock
-            {
-                Text = guestHouseName,
-                HorizontalAlignment = HorizontalAlignment.Center,
-                Margin = new Thickness(5)
-            };
-
-            // Add children
-            panel.Children.Add(img);
-            panel.Children.Add(txt);
-            button.Content = panel;
-            border.Child = button;
-
-            // Add to container
-            GuestHouseContainer.Children.Add(border);
         }
 
-         private void LoadGuestHouses()
+        private void LoadGuestHouses()
         {
-            houses = DatabaseHelper.GetGuestHouses();
+            houses = DatabaseHelper.GetGuestHouses(Rank, Area);
 
             // Clear existing items
             GuestHouseContainer.Children.Clear();
@@ -100,13 +48,13 @@ namespace Kiosk_Application.Pages
                 // Border
                 Border border = new Border
                 {
-                    BorderBrush = house.Status == "Vacant" ? Brushes.Green : Brushes.Red,
+                    BorderBrush = house.Status == "Vacant" ? Brushes.Green : house.Status == "Selected" ? Brushes.DarkRed : Brushes.LightGray,
                     BorderThickness = new Thickness(2),
                     CornerRadius = new CornerRadius(8),
                     Margin = new Thickness(5),
                     Background = Brushes.White,
-                    Width = 200,
-                    Height = 180
+                    Width = 210,
+                    Height = 80
                 };
 
                 // Button
@@ -122,47 +70,60 @@ namespace Kiosk_Application.Pages
                 StackPanel panel = new StackPanel();
 
                 // Image
-                Image img = new Image
-                {
-                    Height = 120,
-                    Stretch = Stretch.UniformToFill,
-                    ClipToBounds = true
-                };
+                //Image img = new Image
+                //{
+                //    Height = 120,
+                //    Stretch = Stretch.UniformToFill,
+                //    ClipToBounds = true
+                //};
 
                 // if image path is valid
-                if (!string.IsNullOrEmpty(house.ImageUrl))
-                {
-                    try
-                    {
-                        img.Source = new BitmapImage(new Uri(house.ImageUrl, UriKind.RelativeOrAbsolute));
-                    }
-                    catch
-                    {
-                        // fallback image
-                        img.Source = new BitmapImage(new Uri("pack://application:,,,/Images/default.png"));
-                    }
-                }
+                //if (!string.IsNullOrEmpty(house.Images[0]))
+                //{
+                //    try
+                //    {
+                //        img.Source = new BitmapImage(new Uri(house.Images[0], UriKind.RelativeOrAbsolute));
+                //    }
+                //    catch
+                //    {
+                //        // fallback image
+                //        img.Source = new BitmapImage(new Uri("pack://application:,,,/Images/default.png"));
+                //    }
+                //}
 
-                // TextBlock (Name)
-                TextBlock txt = new TextBlock
+                //TextBlock (quarter Number)
+                TextBlock quarterNum = new TextBlock
                 {
-                    Text = house.Name,
-                    HorizontalAlignment = HorizontalAlignment.Center,
-                    Margin = new Thickness(5),
-                    FontWeight = FontWeights.Bold
+                    Text = "P601",
+                    HorizontalAlignment = HorizontalAlignment.Left,
+                    Margin = new Thickness(-30, 0, 0, 0),
+                    FontWeight = FontWeights.Bold,
+                    FontSize = 14
                 };
 
-                // TextBlock (Type / Status)
+                // TextBlock (Assigned Name)
+                TextBlock txt = new TextBlock
+                {
+                    Text = "Lt.Col A K Abcdefghijk",
+                    HorizontalAlignment = HorizontalAlignment.Left,
+                    Margin = new Thickness(-30,0,0,0),
+                    FontWeight = FontWeights.Bold,
+                    FontSize = 13
+                };
+
+                // TextBlock (Area Name)
                 TextBlock txt2 = new TextBlock
                 {
-                    Text = $"{house.Type} - {house.Status}",
-                    HorizontalAlignment = HorizontalAlignment.Center,
+                    Text = house.Area,
+                    HorizontalAlignment = HorizontalAlignment.Left,
+                    Margin = new Thickness(-30, 0, 0, 0),
                     Foreground = Brushes.Gray,
                     FontSize = 12
                 };
 
                 // Add children
-                panel.Children.Add(img);
+                //panel.Children.Add(img);
+                panel.Children.Add(quarterNum);
                 panel.Children.Add(txt);
                 panel.Children.Add(txt2);
 
@@ -177,17 +138,20 @@ namespace Kiosk_Application.Pages
         private void GuestHouse_Click(object sender, RoutedEventArgs e)
         {
             if (sender is Button btn)
-            { 
-                var house = houses.FirstOrDefault(h => h.Id == Convert.ToInt16(btn.Tag.ToString()));            
+            {
+                var house = houses.FirstOrDefault(h => h.Id == Convert.ToInt16(btn.Tag.ToString()));
                 NavigationService.Navigate(new GuestHouseDetailsPage(house));
             }
-        }    
+        }
 
         private void BackButton_Click(object sender, RoutedEventArgs e)
         {
-            NavigationService?.GoBack();
+            if (NavigationService != null && NavigationService.CanGoBack)
+            {
+                NavigationService.GoBack();
+            }
         }
 
-        
+
     }
 }

@@ -44,7 +44,8 @@
             </Setter>
         </Style>
     </Page.Resources>
-     <Grid Margin="20">
+    <ScrollViewer VerticalScrollBarVisibility="Hidden" PanningMode="VerticalOnly">     
+        <Grid Margin="20">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
@@ -55,8 +56,8 @@
         <Border Background="#FFFBEF" CornerRadius="8" Padding="12,8" Margin="0,0,0,20">
             <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
                 <!-- Yellow bar -->
-                <Rectangle Fill="#d80f13" Width="6" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
-                <TextBlock Text="Events"
+                    <Rectangle Fill="#d80f13" Width="6" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
+                    <TextBlock Text="{DynamicResource MenuEventsButton}"
                            VerticalAlignment="Center"
                            FontSize="22"
                            FontWeight="SemiBold"
@@ -95,4 +96,5 @@
             </WrapPanel>
         </ScrollViewer>
     </Grid>
+    </ScrollViewer>
 </Page>

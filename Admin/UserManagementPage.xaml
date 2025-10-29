@@ -49,25 +49,33 @@
 
             <!-- Menu Buttons -->
             <!--<local:NavButton Navlink="/Controles/LoginControl.xaml" Text="  Administrator" Margin="3" Padding="6" Icon=""/>-->
-            <Button Content="Create User" 
+            <Button Content="  Create User" 
                     Style="{StaticResource MenuButtonStyle}" 
                     Click="CreateUser_Click"/>
-            <Button Content="Manage Users" 
+            <Button Content="  Manage Users" 
                     Style="{StaticResource MenuButtonStyle}" 
                     Click="ManageUsers_Click"/>
-            <Button Content="Roles" 
+            <Button Content="  Roles" 
                     Style="{StaticResource MenuButtonStyle}" 
-                    Click="Roles_Click"/>           
-            <Button Content="Manage Permissions" 
+                    Click="Roles_Click"/>
+            <Button Content="  Ranks" 
+                    Style="{StaticResource MenuButtonStyle}" 
+                    Click="Ranks_Click"/>
+            <Button Content="  Manage Permissions" 
                     Style="{StaticResource MenuButtonStyle}" 
                     Click="Permissions_Click"/>
-            <Button Content="GuestHouse Entry" 
+            <Button Content="  GuestHouse Entry" 
                     Style="{StaticResource MenuButtonStyle}" 
                     Click="GuestHouse_Click"/>
+            <Button Content="  Reservation Requests" 
+                    Style="{StaticResource MenuButtonStyle}" 
+                    Click="Reservation_Click"/>
+            <Button Content="  Areas" 
+                    Style="{StaticResource MenuButtonStyle}" 
+                    Click="Areas_Click"/>
         </StackPanel>
 
         <!-- Content Frame -->
-        <Frame x:Name="ContentFrame" Grid.Column="1" 
-               NavigationUIVisibility="Hidden"/>
+        <Frame x:Name="ContentFrame" Grid.Column="1" NavigationUIVisibility="Hidden"/>
     </Grid>
 </Window>

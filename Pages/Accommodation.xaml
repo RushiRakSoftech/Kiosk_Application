@@ -8,54 +8,256 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="Accommodation">
 
-    <Grid Background="#f1f3f5">
-       <ScrollViewer VerticalScrollBarVisibility="Auto">
-        <StackPanel Margin="20">
+    <ScrollViewer VerticalScrollBarVisibility="Hidden" PanningMode="VerticalOnly">
 
-            <!-- Header -->
-            <Border Background="#FFFDEDD0" CornerRadius="6" Padding="10" Margin="0,0,0,20">
-                <StackPanel Orientation="Horizontal">
-                    <Rectangle Width="4" Fill="#F9A825" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
-                    <TextBlock Text="Accommodations"
+        <Grid Background="#f1f3f5" IsHitTestVisible="True" IsEnabled="True">
+            <StackPanel Margin="20" IsHitTestVisible="True" IsEnabled="True">
+
+                <!-- Header -->
+                <Border Background="White" CornerRadius="6" Padding="10" Margin="0,0,0,20">
+                    <StackPanel Orientation="Horizontal">
+                        <Rectangle Width="4" Fill="#d80f13" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
+                        <TextBlock Text="{DynamicResource MenuAccommodationButton}"
                                FontSize="22"
                                FontWeight="Bold"
-                               Foreground="#F9A825"
+                               Foreground="#d80f13"
                                VerticalAlignment="Center"/>
-                </StackPanel>
-            </Border>
-
-            <!-- Subtext -->
-            <TextBlock Text="Please select type of accommodations of your choice"
-                       FontSize="14"
-                       Foreground="Gray"
-                       Margin="0,0,0,20"/>
-
-            <!-- Card Layout -->
-            <WrapPanel Orientation="Horizontal" ItemHeight="200" ItemWidth="260" HorizontalAlignment="Left">
-
-                <!-- Temporary Accommodation -->
-                <Border BorderBrush="Red" BorderThickness="2" CornerRadius="8" Margin="5" Background="White">
-                    <Button Click="TempGuestHouse_Click" Tag="GuestHouse3" Background="Transparent" BorderThickness="0">
-                        <StackPanel>
-                                <Image Source="pack://application:,,,/Images/Room.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True" />
-                            <TextBlock Text="Temporary Accommodation" HorizontalAlignment="Center" Margin="5" />
-                        </StackPanel>
-                    </Button>
+                    </StackPanel>
                 </Border>
 
+                <!-- Subtext -->
+                <!--<TextBlock Text="{DynamicResource Accommodation_instruction}"
+                       FontSize="14"
+                       Foreground="Gray"
+                       Margin="0,0,0,20"/>-->
+
+                <!--<ComboBox x:Name="cmbRanks_1" IsManipulationEnabled="True" IsHitTestVisible="True" IsEnabled="True" Grid.Row="2" HorizontalAlignment="Left"
+                    DisplayMemberPath="RankName"
+                    SelectedValuePath="RankId"
+                    SelectedValue="{Binding SelectedRankId, Mode=TwoWay}"
+                    Height="40" Width="400" Margin="10">
+                
+            </ComboBox>-->
+
+                <!--<Grid Margin="0,0,0,10">
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="80"/>
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="30*"/>
+                    <ColumnDefinition Width="70*"/>
+                </Grid.ColumnDefinitions>-->
+
+                <!-- Subtext -->
+                <!--<TextBlock Text="{DynamicResource Accommodation_Rank}"
+                    FontSize="14"
+                    Foreground="Black"
+                    Margin="10,0,0,20"
+                    Grid.Row="0"
+                    Grid.Column="0"/>
+
+                <ComboBox 
+                    Grid.Row="0" 
+                    Grid.Column="0" 
+                    x:Name="cmbRanks" 
+                    HorizontalAlignment="Left" 
+                    Margin="10,30,10,10" 
+                    Width="270" 
+                    SelectionChanged="Select_Rank">
+                    <ComboBoxItem Content="Major and Above" />
+                    <ComboBoxItem Content="Old Major"/>
+                    <ComboBoxItem Content="Type V"/>
+                    <ComboBoxItem Content="Cpt and Below"/>
+                    <ComboBoxItem Content="JCOS and OR ACCN"/>
+                </ComboBox>-->
+
+                <!-- Subtext -->
+                <!--<TextBlock Text="{DynamicResource Accommodation_Area}"
+                    FontSize="14"
+                    Foreground="Black"
+                    Margin="10,0,0,20"
+                    Grid.Row="0"
+                    Grid.Column="1"/>
+
+                <ComboBox 
+                    Grid.Row="0" 
+                    Grid.Column="1" 
+                    x:Name="cmbAreas" 
+                    ItemsSource="{Binding AreaList}"
+                    HorizontalAlignment="Left" 
+                    Margin="10,30,10,10" 
+                    Width="270"/>
+            </Grid>-->
+
+
+
+                <!--<ComboBox x:Name="cmbRanks" Grid.Row="2" HorizontalAlignment="Left"
+                    PreviewTouchDown="cmbRanks_PreviewTouchUp"
+                    Height="40" Width="400" Margin="10"
+                    DisplayMemberPath="RankName"
+                    SelectedValuePath="RankId"
+                    SelectedValue="{Binding SelectedRankId, Mode=TwoWay}"
+                    ItemsSource="{Binding Ranks}">
+                </ComboBox>-->
+
+                <!-- Card Layout -->
+                <!--<WrapPanel Orientation="Horizontal" ItemHeight="200" ItemWidth="260" HorizontalAlignment="Left">-->
+
+                <!-- Temporary Accommodation -->
+                <!--<Border BorderBrush="Red" BorderThickness="2" CornerRadius="8" Margin="5" Background="White">
+                    <Button Click="TempGuestHouse_Click" Tag="GuestHouse3" Background="Transparent" BorderThickness="0">
+                        <StackPanel>
+                            <Image x:Name="TempImage" Height="120" Stretch="UniformToFill" ClipToBounds="True" />
+                            <TextBlock Text="{DynamicResource MenuAccommodationButton}" HorizontalAlignment="Center" Margin="5" />
+                        </StackPanel>
+                    </Button>
+                </Border>-->
+
                 <!-- Permanent Accommodation -->
-                 <Border BorderBrush="Red" BorderThickness="2" CornerRadius="8" Margin="5" Background="White">
+                <!--<Border BorderBrush="Red" BorderThickness="2" CornerRadius="8" Margin="5" Background="White">
                     <Button Click="PermGuestHouse_Click" Tag="GuestHouse3" Background="Transparent" BorderThickness="0">
                         <StackPanel>
-                                <Image Source="pack://application:,,,/Images/Room.jpg" Height="120" Stretch="UniformToFill" ClipToBounds="True" />
+                            <Image x:Name="PermImage" Height="120" Stretch="UniformToFill" ClipToBounds="True" />
                             <TextBlock Text="Permanent Accommodation" HorizontalAlignment="Center" Margin="5" />
                         </StackPanel>
                     </Button>
+                </Border>-->
+
+                <!--</WrapPanel>-->
+
+                <Border Background="White" Padding="10" CornerRadius="5">
+                    <StackPanel>
+                        <Grid>
+
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="0*"/>
+                            </Grid.RowDefinitions>
+
+                            <Grid Grid.Row="0" Margin="0,10,0,10">
+
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="28*"/>
+                                    <ColumnDefinition Width="15*"/>
+                                    <ColumnDefinition Width="57*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <TextBlock Grid.Column="0" Text="{DynamicResource Accommodation_instruction_1}"
+                                FontSize="16" VerticalAlignment="Center"/>
+                                <TextBlock Grid.Column="1" Text="{DynamicResource MenuAccommodationButton}"
+                                FontSize="16" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="5,0,0,0"/>
+
+                                <!-- Legend -->
+                                <StackPanel Grid.Column="2" Orientation="Horizontal" Margin="40,0,0,0" VerticalAlignment="Center">
+                                    <Border Width="20" Height="20" BorderBrush="#E0E0E0" BorderThickness="2" CornerRadius="3" Margin="5,0"/>
+                                    <TextBlock Text="{DynamicResource Accommodation_Occupide}" VerticalAlignment="Center" Margin="5,0"/>
+                                    <Border Width="20" Height="20" BorderBrush="Green" BorderThickness="2" CornerRadius="3" Margin="15,0,0,0"/>
+                                    <TextBlock Text="{DynamicResource Accommodation_Vacant}" VerticalAlignment="Center" Margin="5,0"/>
+                                    <Border Width="20" Height="20" BorderBrush="DarkRed" BorderThickness="2" CornerRadius="3" Margin="15,0,0,0"/>
+                                    <TextBlock Text="{DynamicResource Accommodation_Selected}" VerticalAlignment="Center" Margin="5,0"/>
+                                </StackPanel>
+
+                            </Grid>
+
+                            <Grid Grid.Row="3" Margin="0,10,0,10">
+
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="33*"/>
+                                    <ColumnDefinition Width="33*"/>
+                                    <ColumnDefinition Width="33*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <!--All button-->
+                                <Button Grid.Column="0" x:Name="All"  Content="All" HorizontalAlignment="Center" FontSize="17" Height="44" Width="190" Background="White" Foreground="#D70E13" FontWeight="Bold" BorderBrush="#D70E13" Click="getAll">
+                                    <Button.Template>
+                                        <ControlTemplate TargetType="Button">
+                                            <Border Background="{TemplateBinding Background}"
+                                            CornerRadius="22"
+                                            BorderBrush="{TemplateBinding BorderBrush}"
+                                            BorderThickness="2">
+                                                <ContentPresenter HorizontalAlignment="Center"
+                                                VerticalAlignment="Center"/>
+                                            </Border>
+                                        </ControlTemplate>
+                                    </Button.Template>
+                                </Button>
+
+                                <!--Vacant button-->
+                                <Button Grid.Column="1" x:Name="Vacant" Content="Vacant" HorizontalAlignment="Center" FontSize="17" Width="190" Background="White" Foreground="#D70E13" FontWeight="Bold" BorderBrush="#D70E13" Click="getVacant">
+                                    <Button.Template>
+                                        <ControlTemplate TargetType="Button">
+                                            <Border Background="{TemplateBinding Background}"
+                                            CornerRadius="22"
+                                            BorderBrush="{TemplateBinding BorderBrush}"
+                                            BorderThickness="2">
+                                                <ContentPresenter HorizontalAlignment="Center"
+                                                VerticalAlignment="Center"/>
+                                            </Border>
+                                        </ControlTemplate>
+                                    </Button.Template>
+                                </Button>
+
+                                <!--Occupide-->
+                                <Button Grid.Column="2" x:Name="Occupied" Content="Occupied" HorizontalAlignment="Center" FontSize="17" Width="190" Background="White" Foreground="#D70E13" FontWeight="Bold" BorderBrush="#D70E13" Click="getOccupied">
+                                    <Button.Template>
+                                        <ControlTemplate TargetType="Button">
+                                            <Border Background="{TemplateBinding Background}"
+                                            CornerRadius="22"
+                                            BorderBrush="{TemplateBinding BorderBrush}"
+                                            BorderThickness="2">
+                                                <ContentPresenter HorizontalAlignment="Center"
+                                                VerticalAlignment="Center"/>
+                                            </Border>
+                                        </ControlTemplate>
+                                    </Button.Template>
+                                </Button>
+                            </Grid>
+
+                            <Grid Grid.Row="1">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="50*"/>
+                                    <ColumnDefinition Width="50*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <TextBlock Text="{DynamicResource Accommodation_Rank}"
+                                    FontSize="14"
+                                    Foreground="Black"
+                                    Margin="10"
+                                    Grid.Column="0"/>
+
+                                <TextBlock Text="{DynamicResource Accommodation_Area}"
+                                    FontSize="14"
+                                    Foreground="Black"
+                                    Margin="10"
+                                    Grid.Column="1"/>
+                            </Grid>
+
+                            <Grid Grid.Row="2" >
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="50*"/>
+                                    <ColumnDefinition Width="50*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <ComboBox Grid.Column="0" Margin="15" x:Name="cmbRanks" Height="32" FontSize="16" />
+
+                                <ComboBox Grid.Column="1" Margin="15" x:Name="cmbAreas" Height="33" FontSize="16"/>
+
+                                <!--<ComboBox x:Name="cmb" Height="40" FontSize="14"/>-->
+                            </Grid>
+
+                            <!-- Guest House Card Example -->
+                            <WrapPanel Grid.Row="4" x:Name="GuestHouseContainer" Orientation="Horizontal" Margin="10" ItemHeight="110" ItemWidth="230" HorizontalAlignment="Left"  />
+
+                        </Grid>
+                    </StackPanel>
                 </Border>
 
-            </WrapPanel>
-
-        </StackPanel>
+            </StackPanel>
+        </Grid>
     </ScrollViewer>
-    </Grid>
 </Page>

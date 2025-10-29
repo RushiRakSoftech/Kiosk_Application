@@ -1,0 +1,20 @@
+﻿Kiosk_Application
+
+
+winexe
+C#
+.cs
+C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\obj\Release\net9.0-windows\
+Kiosk_Application
+none
+false
+TRACE;RELEASE;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+C:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\App.xaml
+34-18738200
+
+51160151711
+2191284720457
+Admin\AddPermissionPage.xaml;Admin\AddRoles.xaml;Admin\EditUserPage.xaml;Admin\GuestHouseEntryPage.xaml;Admin\ManageReservationsPage.xaml;Admin\ManageUsersPage.xaml;Admin\PermissionsPage.xaml;Admin\RolesPage.xaml;Admin\UserCreationPage.xaml;Admin\UserManagementPage.xaml;Controles\LoginControl.xaml;Controles\RedRoundedButton.xaml;Controles\SideBarControl.xaml;Controles\SideMenuButton.xaml;MainWindow.xaml;Pages\Aboutus.xaml;Pages\Accommodation.xaml;Pages\AccommodationDetails.xaml;Pages\CommunityEngagement.xaml;Pages\EcoProjects.xaml;Pages\Events.xaml;Pages\ExploreNearBy.xaml;Pages\GuestHouseDetailsPage.xaml;Pages\Initiatives.xaml;Pages\Menu.xaml;Pages\PasswordInputBox.xaml;Pages\PermanantAccommodationPage.xaml;Pages\PhotoGallery.xaml;Pages\ReservationRequestPage.xaml;Pages\StationOverview.xaml;Resources\StringResources.en.xaml;Resources\StringResources.hi.xaml;Themes\Generic.xaml;WelcomeWindow.xaml;
+
+False
+

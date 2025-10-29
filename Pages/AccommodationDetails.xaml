@@ -7,19 +7,20 @@
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Title="Accommodation">
-
- <Grid Background="White" Margin="20">
+    <ScrollViewer VerticalScrollBarVisibility="Hidden" PanningMode="VerticalOnly">
+         <Grid Background="White" Margin="20">
         <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
         <!-- Title -->
-        <TextBlock Text="Accommodation"
+            <TextBlock Text="{DynamicResource MenuAccommodationButton}"
                    FontSize="28"
                    FontWeight="Bold"
-                   Foreground="#F5A623"
+                   Foreground="#d80f13"
                    Margin="10,0,0,20"/>
 
         <!-- Subheading + Legend -->
@@ -52,28 +53,44 @@
                     </Style>
                 </Button.Style>
             </Button>
-            <TextBlock Text="Please select from the list of available "
+                <TextBlock Text="{DynamicResource Accommodation_instruction_1}"
                        FontSize="16" VerticalAlignment="Center"/>
-            <TextBlock Text="Temporary accommodations"
+                <TextBlock Text="{DynamicResource MenuAccommodationButton}"
                        FontSize="16" FontWeight="Bold" VerticalAlignment="Center" Margin="5,0,0,0"/>
 
             <!-- Legend -->
             <StackPanel Orientation="Horizontal" Margin="40,0,0,0" VerticalAlignment="Center">
-                <Border Width="20" Height="20" Background="#E0E0E0" CornerRadius="3" Margin="5,0"/>
-                <TextBlock Text="Occupied" VerticalAlignment="Center" Margin="5,0"/>
+                    <Border Width="20" Height="20" BorderBrush="#E0E0E0" BorderThickness="2" CornerRadius="3" Margin="5,0"/>
+                    <TextBlock Text="{DynamicResource Accommodation_Occupide}" VerticalAlignment="Center" Margin="5,0"/>
                 <Border Width="20" Height="20" BorderBrush="Green" BorderThickness="2" CornerRadius="3" Margin="15,0,0,0"/>
-                <TextBlock Text="Vacant" VerticalAlignment="Center" Margin="5,0"/>
-                <Border Width="20" Height="20" Background="DarkRed" CornerRadius="3" Margin="15,0,0,0"/>
-                <TextBlock Text="Selected" VerticalAlignment="Center" Margin="5,0"/>
+                    <TextBlock Text="{DynamicResource Accommodation_Vacant}" VerticalAlignment="Center" Margin="5,0"/>
+                    <Border Width="20" Height="20" BorderBrush="DarkRed" BorderThickness="2" CornerRadius="3" Margin="15,0,0,0"/>
+                    <TextBlock Text="{DynamicResource Accommodation_Selected}" VerticalAlignment="Center" Margin="5,0"/>
             </StackPanel>
         </StackPanel>
 
-        <!-- Accommodation Grid 
-        <UniformGrid Grid.Row="2" Rows="2" Columns="4" Margin="10">-->
-            <!-- Guest House Card Example 
-           <ScrollViewer>-->
-    <WrapPanel Grid.Row="2" x:Name="GuestHouseContainer" Orientation="Horizontal" Margin="10" ItemHeight="200" ItemWidth="260" HorizontalAlignment="Left"  />
- <!--</ScrollViewer>
-        </UniformGrid>-->
+            <StackPanel Grid.Row="2">
+                <!--All button-->
+                <Button  Content="$All ()" HorizontalAlignment="Left" FontSize="17" Width="190" Height="44" Margin="30,0,0,0" Background="#D70E13" Foreground="White" FontWeight="Bold" BorderBrush="Transparent">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}"
+                                CornerRadius="22"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}">
+                                <ContentPresenter HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+                </Button>
+            </StackPanel>
+                       
+        <!-- Guest House Card Example -->
+        <ScrollViewer Grid.Row="3" Margin="10" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <WrapPanel Grid.Row="3" x:Name="GuestHouseContainer" Orientation="Horizontal" Margin="10" ItemHeight="110" ItemWidth="230" HorizontalAlignment="Left"  />
+        </ScrollViewer>
+
     </Grid>
+    </ScrollViewer>
 </Page>

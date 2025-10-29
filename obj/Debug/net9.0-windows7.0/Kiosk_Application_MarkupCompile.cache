@@ -1,0 +1,20 @@
+﻿Kiosk_Application
+
+
+winexe
+C#
+.cs
+c:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\obj\Debug\net9.0-windows7.0\
+Kiosk_Application
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+c:\Users\Aradhya\OneDrive\文档\VSCode Projects\Kiosk_Application\App.xaml
+211866122199
+
+281943791323
+200366931479
+Controles\LoginControl.xaml;Controles\RedRoundedButton.xaml;Controles\SideBarControl.xaml;Controles\SideMenuButton.xaml;MainWindow.xaml;Pages\Aboutus.xaml;Pages\Accommodation.xaml;Pages\CommunityEngagement.xaml;Pages\EcoProjects.xaml;Pages\Events.xaml;Pages\ExploreNearBy.xaml;Pages\Home.xaml;Pages\Initiatives.xaml;Pages\LanguageSelector.xaml;Pages\LanguageWindow.xaml;Pages\Menu.xaml;Pages\PhotoGallery.xaml;Pages\StationOverview.xaml;Pages\UserCreationPage.xaml;Themes\Generic.xaml;WelcomeWindow.xaml;
+
+True
+

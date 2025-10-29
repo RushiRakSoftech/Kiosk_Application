@@ -7,7 +7,7 @@
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Title="PhotoGallery">
-
+    <ScrollViewer VerticalScrollBarVisibility="Hidden" PanningMode="VerticalOnly">
       <Grid Margin="20">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
@@ -15,10 +15,10 @@
         </Grid.RowDefinitions>
 
         <!-- Header -->
-        <Border Background="#FFF9E5" CornerRadius="4" Padding="12,8" Margin="0,0,0,20">
+        <Border Background="White" CornerRadius="4" Padding="12,8" Margin="0,0,0,20">
             <StackPanel Orientation="Horizontal">
-                <Rectangle Fill="#d80f13" Width="4" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
-                <TextBlock Text="Photo Gallery"
+                    <Rectangle Fill="#d80f13" Width="4" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
+                    <TextBlock Text="{DynamicResource MenuPhotoGalleryButton}"
                            VerticalAlignment="Center"
                            FontSize="20"
                            FontWeight="Bold"
@@ -31,22 +31,29 @@
             <WrapPanel Orientation="Horizontal" ItemWidth="200" ItemHeight="200" Margin="0" HorizontalAlignment="Center">
                 <!-- Repeat Image items -->
                 <Border CornerRadius="12" Margin="8" ClipToBounds="True">
-                    <Image Source="pack://application:,,,/Images/Rectangle 126.png" Stretch="UniformToFill"/>
+                    <Image x:Name="Photo1" Stretch="UniformToFill"/>
                 </Border>
                 <Border CornerRadius="12" Margin="8" ClipToBounds="True">
-                    <Image Source="pack://application:,,,/Images/Rectangle 127.png" Stretch="UniformToFill"/>
+                        <Image x:Name="Photo2" Stretch="UniformToFill"/>
                 </Border>
                 <Border CornerRadius="12" Margin="8" ClipToBounds="True">
-                    <Image Source="pack://application:,,,/Images/Rectangle 128.png" Stretch="UniformToFill"/>
+                        <Image x:Name="Photo3" Stretch="UniformToFill"/>
                 </Border>
                 <Border CornerRadius="12" Margin="8" ClipToBounds="True">
-                    <Image Source="pack://application:,,,/Images/Rectangle 129.png" Stretch="UniformToFill"/>
+                        <Image x:Name="Photo4" Stretch="UniformToFill"/>
                 </Border>
                  <Border CornerRadius="12" Margin="8" ClipToBounds="True">
-                    <Image Source="pack://application:,,,/Images/Rectangle 130.png" Stretch="UniformToFill"/>
+                        <Image x:Name="Photo5" Stretch="UniformToFill"/>
                 </Border>
-                <!-- Add more as needed -->
+                    <Border CornerRadius="12" Margin="8" ClipToBounds="True">
+                        <Image x:Name="Photo6" Stretch="UniformToFill"/>
+                    </Border>
+                    <Border CornerRadius="12" Margin="8" ClipToBounds="True">
+                        <Image x:Name="Photo7" Stretch="UniformToFill"/>
+                    </Border>
+                    <!-- Add more as needed -->
             </WrapPanel>
         </ScrollViewer>
     </Grid>
+    </ScrollViewer>
 </Page>

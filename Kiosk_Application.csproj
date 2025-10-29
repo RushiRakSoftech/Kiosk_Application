@@ -7,29 +7,15 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="Images\background.jpg" />
-    <None Remove="Images\background_c.jpg" />
-    <None Remove="Images\Bank.jpg" />
-    <None Remove="Images\ExploreNearBy\ganpati.jpg" />
-    <None Remove="Images\ExploreNearBy\hdfc.jpg" />
-    <None Remove="Images\ExploreNearBy\icici.jpg" />
-    <None Remove="Images\ExploreNearBy\IndianBank.jpg" />
-    <None Remove="Images\ExploreNearBy\karla.jpg" />
-    <None Remove="Images\ExploreNearBy\pawana.jpg" />
-    <None Remove="Images\ExploreNearBy\Sinhagarh.jpg" />
-    <None Remove="Images\feature.jpg" />
-    <None Remove="Images\Government.jpg" />
-    <None Remove="Images\HQ.avif" />
-    <None Remove="Images\HQ.jpg" />
-    <None Remove="Images\Icons\info.png" />
-    <None Remove="Images\Icons\rocket.png" />
-    <None Remove="Images\Main_logo.png" />
-    <None Remove="Images\photo.jpg" />
-    <None Remove="Images\Rectangle 126.png" />
-    <None Remove="Images\Rectangle 127.png" />
-    <None Remove="Images\Rectangle 128.png" />
-    <None Remove="Images\Rectangle 129.png" />
-    <None Remove="Images\Rectangle 130.png" />
+    <Compile Remove="Images\Initive\**" />
+    <EmbeddedResource Remove="Images\Initive\**" />
+    <None Remove="Images\Initive\**" />
+    <Page Remove="Images\Initive\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Images\Initiatives\Garden_City.png" />
+    <None Remove="Images\Initiatives\Sarvatra_Nagar.png" />
   </ItemGroup>
 
   <ItemGroup>
@@ -38,73 +24,10 @@
     </ItemGroup>
 
   <ItemGroup>
-    <Resource Include="Images\background.jpg">
+    <Resource Include="Images\Initiatives\Garden_City.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
-    <Resource Include="Images\background_c.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Bank.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\ExploreNearBy\ganpati.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\ExploreNearBy\hdfc.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\ExploreNearBy\icici.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\ExploreNearBy\IndianBank.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\ExploreNearBy\karla.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\ExploreNearBy\pawana.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\ExploreNearBy\Sinhagarh.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\feature.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Government.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\HQ.avif">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\HQ.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Icons\info.png">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Icons\rocket.png">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Main_logo.png">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\photo.jpg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Rectangle 126.png">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Rectangle 127.png">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Rectangle 128.png">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Rectangle 129.png">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Rectangle 130.png">
+    <Resource Include="Images\Initiatives\Sarvatra_Nagar.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
   </ItemGroup>

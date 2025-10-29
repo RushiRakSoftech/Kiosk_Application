@@ -1,0 +1,20 @@
+﻿Kiosk_Application
+
+
+winexe
+C#
+.cs
+D:\RAK Projects\New_kiosk_Application\Kiosk_Application\obj\Debug\net9.0-windows\
+Kiosk_Application
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\RAK Projects\New_kiosk_Application\Kiosk_Application\App.xaml
+39179794882
+
+57-947764523
+219216053162
+Admin\AddPermissionPage.xaml;Admin\AddRanks.xaml;Admin\AddRoles.xaml;Admin\AreasPage.xaml;Admin\EditUserPage.xaml;Admin\GuestHouseEntryPage.xaml;Admin\ManageReservationsPage.xaml;Admin\ManageUsersPage.xaml;Admin\PermissionsPage.xaml;Admin\RankPage.xaml;Admin\RolesPage.xaml;Admin\UserCreationPage.xaml;Admin\UserManagementPage.xaml;Controles\LoginControl.xaml;Controles\RedRoundedButton.xaml;Controles\SideBarControl.xaml;Controles\SideMenuButton.xaml;MainWindow.xaml;Pages\Aboutus.xaml;Pages\Accommodation.xaml;Pages\AccommodationDetails.xaml;Pages\CommunityEngagement.xaml;Pages\EcoProjects.xaml;Pages\Events.xaml;Pages\ExploreNearBy.xaml;Pages\ExploreNearByPopups\ExploreNearByWindow.xaml;Pages\GuestHouseDetailsPage.xaml;Pages\Home.xaml;Pages\Initiatives.xaml;Pages\Menu.xaml;Pages\PasswordInputBox.xaml;Pages\PermanantAccommodationPage.xaml;Pages\PhotoGallery.xaml;Pages\ReservationRequestPage.xaml;Pages\StationOverview.xaml;Resources\StringResources.en.xaml;Resources\StringResources.hi.xaml;Themes\Generic.xaml;WelcomeWindow.xaml;
+
+False
+

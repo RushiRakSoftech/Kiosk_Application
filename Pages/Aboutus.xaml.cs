@@ -23,6 +23,14 @@ namespace Kiosk_Application.Pages
         public Aboutus()
         {
             InitializeComponent();
+            myScroll.IsManipulationEnabled = true;
+
+            myScroll.TouchDown += (s, e) =>
+            {
+                //MessageBox.Show("Touch detected");
+            };
         }
+
+      
     }
 }

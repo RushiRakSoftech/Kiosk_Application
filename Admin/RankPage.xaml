@@ -1,0 +1,35 @@
+<Page x:Class="Kiosk_Application.RankPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Ranks">
+    <ScrollViewer VerticalScrollBarVisibility="Hidden" PanningMode="VerticalOnly">
+        <StackPanel Margin="20">
+        <!-- Section: Page Title -->
+            <TextBlock Text="Rank Management" 
+                       FontSize="18" FontWeight="Bold" 
+                       Foreground="Black" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Create and manage application ranks with role-based access and security."
+                       TextWrapping="Wrap" Margin="0,0,0,20"/>
+
+            <!-- Section Header: User Info -->
+            <Border Background="White" BorderBrush="#d80f13" BorderThickness="0,2,0,2" Padding="10" Margin="0,10">
+                <TextBlock Text="Rank Information" FontSize="16" FontWeight="Bold" Foreground="#d80f13"/>
+            </Border>
+        
+        <DataGrid x:Name="dgRanks" AutoGenerateColumns="False" Height="400">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="RankId" Binding="{Binding RankId}" Width="*"/>
+                <DataGridTextColumn Header="RankName" Binding="{Binding RankName}" Width="2*"/>
+                <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="3*"/>
+                <DataGridTextColumn Header="Description" Binding="{Binding RankType}" Width="3*"/>
+                </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Orientation="Horizontal" Margin="0,20,0,0">
+            <Button Content="Add Rank" Width="100" Background="#4CAF50" Foreground="White" Click="AddRank_Click"/>
+            <Button Content="Delete Rank" Width="100" Background="#C8102E" Foreground="White" Margin="10,0,0,0" Click="DeleteRank_Click"/>
+        </StackPanel>
+    </StackPanel>
+    </ScrollViewer>
+</Page>

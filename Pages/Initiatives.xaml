@@ -7,93 +7,346 @@
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Title="Initiatives">
+    <ScrollViewer VerticalScrollBarVisibility="Hidden" PanningMode="VerticalOnly">
 
-    <Grid Margin="0,0,0,-200">
-        <Grid.RowDefinitions>
-            <RowDefinition Height="849*"/>
-            <RowDefinition Height="62*"/>
-        </Grid.RowDefinitions>
+        <StackPanel Margin="20">
 
-        <!--<TextBlock Text="Initiatives" FontFamily="ubuntu" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#FFB197FC" FontSize="60" FontWeight="Bold"/>-->
+            <!-- Header -->
+            <Border Background="White" CornerRadius="6" Padding="10" Margin="0,0,0,20">
+                <StackPanel Orientation="Horizontal">
+                    <Rectangle Width="4" Fill="#d80f13" RadiusX="2" RadiusY="2" Margin="0,0,8,0"/>
+                    <TextBlock Text="{DynamicResource InitiativesButton}"
+                   FontSize="22"
+                   FontWeight="Bold"
+                   Foreground="#d80f13"
+                   VerticalAlignment="Center"/>
+                </StackPanel>
+            </Border>
 
-        <!-- Margin="0,0,-13,-158" -->
+            <Border Background="White" Padding="10" CornerRadius="5">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource Initi_WaterCon_Title}" FontSize="24" FontWeight="Bold" Foreground="#d80f13" Background="White" />
+                    <TextBlock Text="{DynamicResource Initi_WaterCon_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_RainWater_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_RainWater_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <!--Image Row-->
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
 
-        <ScrollViewer VerticalScrollBarVisibility="Auto" Grid.RowSpan="2">
-            <StackPanel Margin="20" Height="600">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
 
-                <Border Background="White" Padding="10" CornerRadius="5" Height="613" Width="779">
-                    <StackPanel>
-                        <TextBlock Text="{DynamicResource Initi_WaterCon_Title}" FontSize="24" FontWeight="Bold" Foreground="#d80f13" Background="White" />
-                        <TextBlock Text="{DynamicResource Initi_WaterCon_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
-                        <TextBlock Text="{DynamicResource Initi_RainWater_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
-                        <TextBlock Text="{DynamicResource Initi_RainWater_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
-                        <!--Image Row-->
-                        <Grid>
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="50*"/>
-                                <ColumnDefinition Width="96*"/>
-                            </Grid.ColumnDefinitions>
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="Sarvatra_Nagar" Stretch="Fill"/>
+                        </Border>
 
-                            <!--Image1-->
-                            <!--<Border Grid.Column="0" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
-                                <Image Source="pack://application:,,,/Images/feature.jpg" Stretch="Fill"/>
-                            </Border>-->
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="Garden_City" Stretch="Fill"/>
+                        </Border>
 
-                            <!--Image2-->
-                            <!--<Border Grid.Column="1" CornerRadius="20" Margin="10,10,220,10" ClipToBounds="True">
-                                <Image Source="pack://application:,,,/Images/Government.jpg" Stretch="Fill"/>
-                            </Border>-->
-                        </Grid>
-                        <TextBlock Text="{DynamicResource Initi_CentralRain_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
-                        <TextBlock Text="{DynamicResource Initi_CentralRain_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
-                        <Grid>
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="50*"/>
-                                <ColumnDefinition Width="96*"/>
-                            </Grid.ColumnDefinitions>
+                        <!--Image3-->
+                        <Border Grid.Row="1" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="Ashok_Nagar" Stretch="Fill"/>
+                        </Border>
 
-                            <!--<Border Grid.Column="0" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
-                                <Image Source="pack://application:,,,/Images/feature.jpg" Stretch="Fill"/>
-                            </Border>
+                        <!--Image4-->
+                        <Border Grid.Row="1" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="SHIVAJI_ENCLAVE" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+                    
+                    <!--CentralRain-->
+                    <TextBlock Text="{DynamicResource Initi_CentralRain_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_CentralRain_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
 
-                            <Border Grid.Column="1" CornerRadius="20" Margin="10,10,220,10" ClipToBounds="True">
-                                <Image Source="pack://application:,,,/Images/Government.jpg" Stretch="Fill"/>
-                            </Border>-->
-                        </Grid>
-                        <Grid Margin="10">
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="10*"/>
-                                <ColumnDefinition Width="20*"/>
-                                <ColumnDefinition Width="30*"/>
-                                <ColumnDefinition Width="30*"/>
-                            </Grid.ColumnDefinitions>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
 
-                            <Grid.RowDefinitions>
-                                <RowDefinition Height="25"/>
-                                <RowDefinition Height="25"/>
-                                <RowDefinition Height="25"/>
-                            </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
 
-                            <TextBlock Grid.Row="0" Grid.Column="0" Text="{DynamicResource Initi_CentralRain_C0R0}" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" TextAlignment="Center" Background="#FFF8E1" Width="82" Height="25"/>
-                            <TextBlock Grid.Column="1" Text="{DynamicResource Initi_CentralRain_C1R0}" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="152" Height="25"/>
-                            <TextBlock Grid.Column="2" Text="{DynamicResource Initi_CentralRain_C2R0}" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="234" Height="25"/>
-                            <TextBlock Grid.Column="3" Text="{DynamicResource Initi_CentralRain_C3R0}" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="235" Height="25"/>
-                            <TextBlock Grid.Row="1" Grid.Column="0" Text="{DynamicResource Initi_CentralRain_C0R1}" VerticalAlignment="Center" HorizontalAlignment="Center" Height="18"/>
-                            <TextBlock Grid.Row="1"  Grid.Column="1" Text="{DynamicResource Initi_CentralRain_C1R1}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="152" Height="18"/>
-                            <TextBlock Grid.Row="1"  Grid.Column="2" Text="{DynamicResource Initi_CentralRain_C2R1}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="234" Height="18"/>
-                            <TextBlock Grid.Row="1"  Grid.Column="3" Text="{DynamicResource Initi_CentralRain_C3R1}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="235" Height="18"/>
-                            <TextBlock Grid.Row="2" Grid.Column="0" Text="{DynamicResource Initi_CentralRain_C0R2}" VerticalAlignment="Center" HorizontalAlignment="Center" Height="18"/>
-                            <TextBlock Grid.Row="2"  Grid.Column="1" Text="{DynamicResource Initi_CentralRain_C1R2}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="152" Height="18"/>
-                            <TextBlock Grid.Row="2"  Grid.Column="2" Text="{DynamicResource Initi_CentralRain_C2R2}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="234" Height="18"/>
-                            <TextBlock Grid.Row="2"  Grid.Column="3" Text="{DynamicResource Initi_CentralRain_C3R2}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="235" Height="18"/>
-                        </Grid>
-                        <TextBlock Text="{DynamicResource Initi_AreaCov_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
-                        <TextBlock Text="{DynamicResource Initi_AreaCov_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
-                        <TextBlock Text="{DynamicResource Initi_AmritSarover_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
-                        <TextBlock Text="{DynamicResource Initi_AmritSarover_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
-                    </StackPanel>
-                </Border>
-            </StackPanel>
-        </ScrollViewer>
-    </Grid>
+                        <!--Image1-->
+                        <Border Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="RainWater_HF" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Column="2" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="RainWater_HS" Stretch="Fill"/>
+                        </Border>
+
+                    </Grid>
+                    
+                    <!--Area Covered by Rain Water Harvesting-->
+                    <TextBlock Text="{DynamicResource Initi_AreaCov_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_AreaCov_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <!--Table-->
+                    <Grid Margin="10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="20*"/>
+                            <ColumnDefinition Width="30*"/>
+                            <ColumnDefinition Width="30*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="25"/>
+                            <RowDefinition Height="25"/>
+                            <RowDefinition Height="25"/>
+                        </Grid.RowDefinitions>
+
+                        <TextBlock Grid.Row="0" Grid.Column="0" Text="{DynamicResource Initi_CentralRain_C0R0}" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" TextAlignment="Center" Background="#FFF8E1" Width="82" Height="25"/>
+                        <TextBlock Grid.Column="1" Text="{DynamicResource Initi_CentralRain_C1R0}" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="152" Height="25"/>
+                        <TextBlock Grid.Column="2" Text="{DynamicResource Initi_CentralRain_C2R0}" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="234" Height="25"/>
+                        <TextBlock Grid.Column="3" Text="{DynamicResource Initi_CentralRain_C3R0}" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Background="#FFF8E1" Width="235" Height="25"/>
+                        <TextBlock Grid.Row="1" Grid.Column="0" Text="{DynamicResource Initi_CentralRain_C0R1}" VerticalAlignment="Center" HorizontalAlignment="Center" Height="18"/>
+                        <TextBlock Grid.Row="1"  Grid.Column="1" Text="{DynamicResource Initi_CentralRain_C1R1}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="152" Height="18"/>
+                        <TextBlock Grid.Row="1"  Grid.Column="2" Text="{DynamicResource Initi_CentralRain_C2R1}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="234" Height="18"/>
+                        <TextBlock Grid.Row="1"  Grid.Column="3" Text="{DynamicResource Initi_CentralRain_C3R1}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="235" Height="18"/>
+                        <TextBlock Grid.Row="2" Grid.Column="0" Text="{DynamicResource Initi_CentralRain_C0R2}" VerticalAlignment="Center" HorizontalAlignment="Center" Height="18"/>
+                        <TextBlock Grid.Row="2"  Grid.Column="1" Text="{DynamicResource Initi_CentralRain_C1R2}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="152" Height="18"/>
+                        <TextBlock Grid.Row="2"  Grid.Column="2" Text="{DynamicResource Initi_CentralRain_C2R2}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="234" Height="18"/>
+                        <TextBlock Grid.Row="2"  Grid.Column="3" Text="{DynamicResource Initi_CentralRain_C3R2}" VerticalAlignment="Center" HorizontalAlignment="Center" Width="235" Height="18"/>
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_Title}" TextWrapping="Wrap" FontSize="15" FontWeight="Bold" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_List_1}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_List_2}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_List_3}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_List_4}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <!--Image Row-->
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="GardenCity" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="REGT" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image3-->
+                        <Border Grid.Row="1" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="FAD" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image4-->
+                        <Border Grid.Row="1" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="COD" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_List_Title}" FontWeight="Bold" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_List_2_1}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_List_2_2}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_List_2_3}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_List_2_4}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_AmritSarover_List_2_5}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <!--Image Row-->
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="CheckDam" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="SeatingArng" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image3-->
+                        <Border Grid.Row="1" Grid.Column="1"  CornerRadius="20" Margin="300,0,300,0" HorizontalAlignment="Center" ClipToBounds="True">
+                            <Image x:Name="BoatingFacilities" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Initi_Sewage_Title}" FontWeight="Bold" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_Sewage_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="STP_F" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="STP_S" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Initi_RO_Title}" FontWeight="Bold" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_RO_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="33*"/>
+                            <ColumnDefinition Width="33*"/>
+                            <ColumnDefinition Width="33*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="0" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="RO_F" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="RO_S" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image3-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="RO_T" Stretch="Fill"/>
+                        </Border>
+
+                    </Grid>
+                    
+                    <TextBlock Text="{DynamicResource Initi_WaterConv_Title}" FontWeight="Bold" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_WaterConv_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <TextBlock Text="{DynamicResource Initi_WaterConv_List_1}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_WaterConv_List_2}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_WaterConv_List_3}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_WaterConv_List_4}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="33*"/>
+                            <ColumnDefinition Width="33*"/>
+                            <ColumnDefinition Width="33*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="0" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="Water_Con_H_F" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="Water_Con_H_S" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image3-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="Water_Con_H_T" Stretch="Fill"/>
+                        </Border>
+
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Initi_Authorisation_Title}" FontWeight="Bold" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_Authorisation_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="300"/>
+                        </Grid.RowDefinitions>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="40*"/>
+                            <ColumnDefinition Width="10*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--Image1-->
+                        <Border Grid.Row="0" Grid.Column="1" CornerRadius="20" Margin="10,10,10,10" ClipToBounds="True">
+                            <Image x:Name="PumpHouse" Stretch="Fill"/>
+                        </Border>
+
+                        <!--Image2-->
+                        <Border Grid.Row="0" Grid.Column="2" CornerRadius="20" Margin="10,10,0,10" ClipToBounds="True">
+                            <Image x:Name="WaterIntake" Stretch="Fill"/>
+                        </Border>
+                    </Grid>
+
+                    <TextBlock Text="{DynamicResource Initi_Utilisation_Title}" FontWeight="Bold" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_Utilisation_Info}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    <TextBlock Text="{DynamicResource Initi_Utilisation_List_1}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_Utilisation_List_2}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_Utilisation_List_3}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+                    <TextBlock Text="{DynamicResource Initi_Utilisation_List_4}" TextWrapping="Wrap" FontSize="13" Margin="0,10,0,0"/>
+
+                    
+                    
+                </StackPanel>
+            </Border>
+
+        </StackPanel>
+        
+    </ScrollViewer>
 </Page>
